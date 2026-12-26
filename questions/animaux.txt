@@ -28,3 +28,33 @@
 3|Comment appelle-t-on un animal actif au crépuscule et à l'aube ?|Crépusculaire|Diurne|Nocturne|Saisonnier
 3|Quel animal est surnommé « loup de Tasmanie » ?|Le thylacine|Le dingo|Le quokka|Le wallaby
 3|De quel ordre font partie les scorpions, les araignées et les acariens ?|Les arachnides|Les insectes|Les crustacés|Les myriapodes
+1|Comment s'appelle le petit du chat ?|Le chaton|Le chiot|Le caneton|Le chevreau
+1|Quel animal dit « cocorico » ?|Le coq|Le canard|Le dindon|La poule
+1|Quel animal a une très longue trompe ?|L'éléphant|La girafe|Le rhinocéros|Le chameau
+1|Où vit un ours polaire ?|Dans l'Arctique|Dans la savane|Dans le désert|Dans la jungle
+1|Quel animal porte sa maison sur son dos ?|L'escargot|La limace|Le ver de terre|La grenouille
+1|Quel animal a des rayures noires et blanches ?|Le zèbre|Le lion|La panthère noire|L'hippopotame
+1|Que deviennent les têtards en grandissant ?|Des grenouilles|Des poissons|Des lézards|Des libellules
+1|Comment s'appelle la maison des abeilles ?|La ruche|Le terrier|La niche|Le nid
+1|Quel est le plus grand animal terrestre en hauteur ?|La girafe|L'éléphant|L'autruche|Le chameau
+1|Quel animal construit des barrages ?|Le castor|La loutre|Le ragondin|Le blaireau
+2|Combien de pattes a une abeille ?|6|4|8|10
+2|Comment appelle-t-on un groupe de loups ?|Une meute|Un troupeau|Un banc|Un essaim
+2|Quel est le cri de l'âne ?|Le braiment|Le hennissement|Le bêlement|Le grognement
+2|Quel est le plus grand oiseau du monde ?|L'autruche|L'aigle royal|Le condor|L'émeu
+2|Comment s'appelle le mâle de la chèvre ?|Le bouc|Le bélier|Le verrat|Le jars
+2|Quel animal est un marsupial australien qui mange de l'eucalyptus ?|Le koala|Le wombat|Le dingo|L'émeu
+2|Que fait l'ours en hiver ?|Il hiverne|Il migre|Il change d'espèce|Il pond
+2|Quel insecte transmet le paludisme ?|Le moustique|La mouche|La guêpe|La puce
+2|Comment s'appelle la femelle du cerf ?|La biche|La chevrette|La daine|La laie|La chevrette, c'est la femelle du chevreuil.
+2|Quel poisson remonte les rivières pour pondre là où il est né ?|Le saumon|Le thon|La sardine|La sole
+2|Quel reptile perd sa queue pour échapper à un prédateur ?|Le lézard|La tortue|Le crocodile|La vipère
+3|Quel oiseau est capable de voler à reculons ?|Le colibri|Le martinet|Le faucon|Le corbeau
+3|Comment s'appelle le petit du lièvre ?|Le levraut|Le lapereau|Le marcassin|Le louveteau
+3|Comment s'appelle le logis de l'écureuil ?|La hotte|La bauge|La catiche|L'aire
+3|Quel animal peut survivre dans le vide spatial pendant quelques jours ?|Le tardigrade|Le cafard|Le scorpion|La fourmi
+3|Quel est l'animal le plus rapide du monde en piqué ?|Le faucon pèlerin|Le guépard|L'espadon|L'aigle royal
+3|Quel métal donne sa couleur bleue au sang de la pieuvre ?|Le cuivre|Le fer|Le zinc|Le cobalt
+3|Comment s'appelle l'étude des oiseaux ?|L'ornithologie|L'entomologie|L'ichtyologie|L'herpétologie
+3|Quel animal a des empreintes digitales très proches des nôtres ?|Le koala|Le panda|La loutre|Le castor
+3|Comment appelle-t-on le terrier de la loutre ?|La catiche|La hotte|Le gîte|La ruche

@@ -50,6 +50,7 @@ const SONS = {
   jeton: () => { note(1400, 0, .06, { type: 'triangle', v: .25 }); note(1900, .06, .12, { type: 'triangle', v: .2 }); },
   question: () => { note(196, 0, .3, { type: 'triangle', v: .35 }); note(294, .15, .4, { type: 'triangle', v: .3 }); },
   top: () => { note(880, 0, .12, { type: 'square', v: .12 }); note(1175, .1, .25, { type: 'square', v: .12 }); },
+  tic: () => note(660, 0, .1, { type: 'square', v: .16 }),
   valide: () => note(700, 0, .08, { type: 'triangle', v: .25, vers: 1000 }),
   bien: () => { [523, 659, 784, 1047].forEach((f, i) => accord([f, f * 1.25], i * .09, i === 3 ? .7 : .12, .1)); bruit(.27, .9, { v: .08, f: 3000 }); },
   rate: () => { [392, 370, 349].forEach((f, i) => note(f, i * .22, .2, { type: 'sawtooth', v: .2, filtre: 1600 })); note(330, .66, .8, { type: 'sawtooth', v: .22, vers: 240, filtre: 1500 }); },

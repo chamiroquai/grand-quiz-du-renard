@@ -28,3 +28,33 @@
 3|Quel mangaka est surnommé le « dieu du manga » ?|Osamu Tezuka|Eiichirō Oda|Gō Nagai|Naoki Urasawa
 3|Comment appelle-t-on l'espace vide entre deux cases de BD ?|La gouttière|La marge|Le phylactère|Le cartouche
 3|Quel est le nom savant de la bulle de BD ?|Le phylactère|Le cartouche|La gouttière|L'encart
+1|Quel est le métier de Tintin ?|Reporter|Policier|Médecin|Pilote
+1|Que porte toujours Obélix sur son dos ?|Un menhir|Un sanglier|Un tonneau|Un bouclier
+1|Quel est le chien d'Obélix ?|Idéfix|Milou|Rantanplan|Bill
+1|Qui veut attraper les Schtroumpfs ?|Gargamel|Rastapopoulos|Joe Dalton|Olrik
+1|Comment s'appelle le cheval de Lucky Luke ?|Jolly Jumper|Tornado|Petit Tonnerre|Rossinante
+1|Quel savant distrait est l'ami de Tintin ?|Tournesol|Mortimer|Champignac|Septimus
+1|Quel garçon à la grande mèche blonde dit souvent « Tchô ! » ?|Titeuf|Cédric|Kid Paddle|Boule
+1|Quel canard riche se baigne dans ses pièces ?|Picsou|Donald|Daffy|Gontran
+1|Quel est le nom de l'amoureuse de Mickey ?|Minnie|Daisy|Clarabelle|Betty
+1|Que mange Popeye pour devenir fort ?|Des épinards|Des carottes|Du chocolat|Du fromage
+2|Dans « Naruto », quel animal géant est scellé en Naruto ?|Un renard à neuf queues|Un dragon|Un crapaud|Un loup|Un renard. Le meilleur choix, évidemment.
+2|Comment s'appelle le héros de « Dragon Ball » à la queue de singe ?|Son Goku|Vegeta|Krilin|Yamcha
+2|Quel est le vrai nom de Batman ?|Bruce Wayne|Clark Kent|Peter Parker|Tony Stark
+2|De quelle planète vient Superman ?|Krypton|Mars|Namek|Tatooine
+2|Comment s'appelle le château du capitaine Haddock ?|Moulinsart|Cheverny|Champignac|Kiltoch
+2|Quel dessinateur a créé Lucky Luke ?|Morris|Franquin|Uderzo|Hergé
+2|Quel garçon de « My Hero Academia » hérite du One For All ?|Izuku Midoriya|Katsuki Bakugo|Shoto Todoroki|Tenya Iida||-39
+2|Quel manga raconte la lutte contre les Titans derrière des murs ?|L'Attaque des Titans|Demon Slayer|Tokyo Ghoul|Fairy Tail||-39
+2|Dans « Les Chevaliers du Zodiaque », de quelle constellation est Seiya ?|Pégase|Le Dragon|Le Cygne|Andromède||40+
+2|Comment s'appelle le capitaine corsaire de l'espace au manteau noir ?|Albator|Goldorak|Cobra|Capitaine Flam||40+
+2|Qui pilote Goldorak ?|Actarus|Alcor|Albator|Procyon||40+
+3|Qui a créé Corto Maltese ?|Hugo Pratt|Milo Manara|Hermann|Jacques Tardi
+3|Qui a scénarisé « Watchmen » ?|Alan Moore|Frank Miller|Neil Gaiman|Grant Morrison
+3|Quel dessinateur a créé Blake et Mortimer ?|Edgar P. Jacobs|Jacques Martin|Hergé|Bob de Moor
+3|Qui a dessiné « La Trilogie Nikopol » ?|Enki Bilal|Moebius|Philippe Druillet|Jean-Claude Mézières
+3|Quel festival de BD se tient chaque année en Charente ?|Celui d'Angoulême|Celui de Saint-Malo|Celui de Blois|Celui de Lyon
+3|Qui dessine « Valérian et Laureline » ?|Jean-Claude Mézières|Enki Bilal|Moebius|François Schuiten
+3|Quel chat philosophe a été créé par Philippe Geluck ?|Le Chat|Garfield|Fritz|Blacksad
+3|Quel détective félin a été créé par Canales et Guarnido ?|Blacksad|Canardo|Fritz the Cat|Chaminou
+3|Dans « Bleach », comment s'appelle la dimension où vivent les Shinigami ?|La Soul Society|Le Hueco Mundo|Le Makai|Karakura

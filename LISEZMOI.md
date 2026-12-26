@@ -4,8 +4,11 @@ Un quiz télé de 1 à 6 joueurs. L'écran (PC branché à la télé, ou iPad) f
 
 ## Jouer
 1. Sur le PC, ouvre la page avec **Microsoft Edge** (c'est lui qui a les voix françaises les plus naturelles) et clique sur « Ouvrir le plateau ».
-2. Chacun scanne le code avec son téléphone, puis choisit nom, animal, bruit de buzz et niveau.
-3. Le premier arrivé est chef de plateau : il peut lancer la partie et la mettre en pause depuis son téléphone.
+2. Chacun scanne le code avec son téléphone, puis choisit nom, animal, bruit de buzz et tranche d'âge (elle sert à choisir ses questions).
+3. Le premier arrivé est chef de plateau : il peut lancer la partie, la mettre en pause, et passer à la suite avec le bouton « Suivant » de son téléphone. Le même bouton existe sur l'écran (ou la barre d'espace).
+4. On lit la télé. Le téléphone sert à choisir une carte avant la question, puis à répondre avec quatre boutons de couleur.
+
+Le type de partie choisi au début décide des épreuves que le renard peut tirer au sort : **Surprise** (toutes), **Famille** (sans buzzer ni pari), **Nerfs d'acier** (buzzer, paris et question solo). Le rythme règle le temps de réponse, compté une fois la question lue.
 
 Il faut Internet sur tous les appareils. Le jeu relie d'abord les téléphones à l'écran directement par le wifi ; si la box l'empêche, il passe par un relais public, avec des messages chiffrés.
 
@@ -23,7 +26,7 @@ Dépose un PNG au bon nom, rien d'autre à changer. Fond transparent, sauf le d�
 Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqués dans `js/scene3d.js`.
 
 ## Modifier le jeu
-- **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative`. Niveau 1 facile, 2 moyen, 3 difficile.
+- **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 1 facile, 2 moyen, 3 difficile. Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
 - **Règles, cartes, points, durées, répliques du renard** : `js/config.js`.
 - **Sons** : fabriqués par le code dans `js/audio.js`, donc aucun droit d'auteur.
 

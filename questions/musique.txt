@@ -28,3 +28,33 @@
 3|Combien de lignes compte une portée ?|5|4|6|7
 3|Quelle chanteuse a rendu « Feeling Good » célèbre en 1965 ?|Nina Simone|Aretha Franklin|Ella Fitzgerald|Etta James
 3|Quel personnage David Bowie incarne-t-il sur scène en 1972 ?|Ziggy Stardust|Major Tom|Mister Mojo|Captain Fantastic
+1|Quel instrument à cordes tient-on entre l'épaule et le menton ?|Le violon|La contrebasse|La harpe|Le banjo
+1|Avec quelle partie du corps joue-t-on de la flûte ?|La bouche et les doigts|Les pieds|Les coudes|Les genoux
+1|Combien de notes différentes y a-t-il de do à si ?|7|5|8|10
+1|Dans « Au clair de la lune », que demande-t-on à Pierrot ?|Une plume|Un gâteau|Un livre|Une pomme
+1|Qui a mis sa culotte à l'envers dans la chanson ?|Le roi Dagobert|Le roi Arthur|Louis XIV|Pierrot
+1|Quel instrument s'ouvre et se ferme comme un soufflet ?|L'accordéon|Le tambour|Le piano|Le triangle
+1|Quel est l'instrument typique de l'Écosse ?|La cornemuse|Le balafon|La balalaïka|Le bandonéon
+1|Comment appelle-t-on un groupe de personnes qui chantent ensemble ?|Une chorale|Une fanfare|Un duo|Une troupe
+1|Quel très grand instrument a 47 cordes que l'on pince ?|La harpe|Le violoncelle|Le clavecin|Le sitar
+1|Dans la chanson, qui a perdu son chat ?|La mère Michel|Le père Lustucru|Cadet Rousselle|Malbrough
+2|Qui était surnommé le « roi de la pop » ?|Michael Jackson|Prince|Elvis Presley|Stevie Wonder
+2|Quel groupe a chanté « Bohemian Rhapsody » ?|Queen|Genesis|ABBA|Led Zeppelin
+2|De quel pays vient le groupe ABBA ?|La Suède|La Norvège|Les Pays-Bas|Le Danemark
+2|Qui a chanté « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Charles Aznavour
+2|Quel groupe a sorti « Smells Like Teen Spirit » ?|Nirvana|Pearl Jam|Metallica|Oasis
+2|Qui chante « La Vie en rose » ?|Édith Piaf|Barbara|Dalida|Juliette Gréco
+2|Quel compositeur est devenu sourd mais a continué à écrire ?|Beethoven|Mozart|Chopin|Bach
+2|Qui a chanté « Alors on danse » ?|Stromae|Maître Gims|Soprano|Orelsan
+2|Quelle chanteuse a sorti « Bad Guy » en 2019 ?|Billie Eilish|Dua Lipa|Ariana Grande|Rihanna||-39
+2|Qui chantait « Les Démons de minuit » ?|Images|Indochine|Téléphone|Gold||40+
+2|Quel groupe français a chanté « L'Aventurier » ?|Indochine|Téléphone|Noir Désir|Niagara||40+
+2|Quel chanteur interprétait « Que je t'aime » ?|Johnny Hallyday|Eddy Mitchell|Claude François|Michel Sardou||40+
+3|Dans « Clair Obscur : Expédition 33 », qui a composé la bande originale ?|Lorien Testard|Nobuo Uematsu|Austin Wintory|Olivier Derivière
+3|Quel album de Pink Floyd montre un prisme sur sa pochette ?|The Dark Side of the Moon|The Wall|Animals|Wish You Were Here
+3|Quel groupe a enregistré « Stairway to Heaven » ?|Led Zeppelin|Deep Purple|The Who|Black Sabbath
+3|Combien de touches compte un piano moderne ?|88|76|92|64
+3|Quel guitariste a joué l'hymne américain à Woodstock ?|Jimi Hendrix|Eric Clapton|Jimmy Page|Carlos Santana
+3|Quel opéra de Bizet met en scène une cigarière de Séville ?|Carmen|La Traviata|Tosca|Aïda
+3|Quel titre des Rolling Stones contient un célèbre sitar ?|Paint It Black|Angie|Satisfaction|Start Me Up
+3|Quel instrument joue le chanteur Jack Johnson sur scène, le plus souvent ?|La guitare|Le piano|La batterie|Le violon

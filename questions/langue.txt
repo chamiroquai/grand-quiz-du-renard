@@ -28,3 +28,33 @@
 3|Quelle figure dit moins pour suggérer plus : « Va, je ne te hais point » ?|La litote|L'hyperbole|L'oxymore|La métaphore
 3|Que signifie « à brûle-pourpoint » ?|Brusquement|Avec passion|À la dernière mode|Très lentement
 3|Quel est le participe passé du verbe « moudre » ?|Moulu|Moudu|Mouillé|Moudré
+1|Quel est le contraire de « chaud » ?|Froid|Tiède|Sec|Doux
+1|Quel est le pluriel de « œil » ?|Yeux|Œils|Œil|Yeuxs
+1|Combien y a-t-il de voyelles dans l'alphabet, avec le y ?|6|5|7|8
+1|Que signifie « être dans la lune » ?|Être distrait|Être astronaute|Dormir debout|Être en colère
+1|Quel est le féminin de « roi » ?|Reine|Roie|Princesse|Royale
+1|Que signifie « avoir un chat dans la gorge » ?|Être enroué|Avoir mangé un chat|Ronronner|Avoir soif|Un chat. Toujours les chats.
+1|Quel mot est un synonyme de « content » ?|Joyeux|Triste|Fâché|Fatigué
+1|Comment dit-on « merci » en anglais ?|Thank you|Please|Sorry|Goodbye
+1|Comment dit-on « bonjour » en espagnol ?|Buenos días|Gracias|Por favor|Adiós
+1|Que signifie « dormir comme une marmotte » ?|Dormir profondément|Dormir en boule|Ronfler|Dormir dehors
+2|Que signifie « se jeter dans la gueule du loup » ?|Aller droit au danger|Adopter un chien|Crier très fort|Avoir faim
+2|Que signifie « avoir un poil dans la main » ?|Être paresseux|Être poilu|Être adroit|Être malade
+2|Que signifie « mettre les pieds dans le plat » ?|Faire une gaffe|Cuisiner|Prendre un bain|Être impoli à table
+2|Que signifie « tirer les vers du nez » ?|Faire parler quelqu'un|Se moucher|Aller à la pêche|Mentir
+2|Que signifie « chercher midi à quatorze heures » ?|Compliquer les choses|Être en retard|Avoir faim|Se tromper d'heure
+2|Quel est le participe passé du verbe « peindre » ?|Peint|Peindu|Peigné|Peindré
+2|Quel est le pluriel de « festival » ?|Festivals|Festivaux|Festival|Festivales
+2|Quel verbe est du premier groupe ?|Chanter|Finir|Prendre|Venir
+2|Comment dit-on « chat » en espagnol ?|Gato|Perro|Zorro|Lobo|Et « zorro » veut dire renard. Voilà un mot élégant.
+2|Quel mot vient d'un renard célèbre du Moyen Âge, alors qu'on disait « goupil » ?|Renard|Rusé|Rouquin|Terrier|Merci au « Roman de Renart ».
+2|En langage de jeune, que veut dire « avoir le seum » ?|Être dégoûté|Avoir faim|Être amoureux|Avoir de la chance||-39
+2|Que veut dire « avoir du blé », en argot ?|Avoir de l'argent|Être fermier|Avoir faim|Être bronzé
+3|Que signifie « à l'emporte-pièce » pour un jugement ?|Sans nuance|Très précis|Tardif|Secret
+3|Quel mot désigne la peur des araignées ?|Arachnophobie|Agoraphobie|Claustrophobie|Acrophobie
+3|Quel mot désigne la peur des espaces clos ?|Claustrophobie|Agoraphobie|Nyctophobie|Xénophobie
+3|Que signifie « pusillanime » ?|Qui manque de courage|Très petit|Très généreux|Plein de pus
+3|De quelle langue vient le mot « ski » ?|Du norvégien|De l'allemand|Du russe|De l'anglais
+3|De quelle langue vient le mot « café », à l'origine ?|De l'arabe|Du portugais|De l'espagnol|Du grec
+3|Quel mot désigne le mot « le » dans « le chat » ?|Un article défini|Un pronom relatif|Un adverbe|Une préposition
+3|Quel mot vient du nom d'un préfet de la Seine ?|Poubelle|Sandwich|Guillotine|Silhouette

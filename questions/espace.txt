@@ -28,3 +28,33 @@
 3|Comment les plantes fabriquent-elles leur matière grâce à la lumière ?|Par photosynthèse|Par fermentation|Par combustion|Par sublimation
 3|Quelle particule porte une charge électrique négative ?|L'électron|Le proton|Le neutron|Le photon
 3|Quelle mission a ramené son équipage après une explosion à bord, en 1970 ?|Apollo 13|Apollo 11|Gemini 8|Apollo 17
+1|Quel astre éclaire la nuit en réfléchissant la lumière du Soleil ?|La Lune|Mars|L'étoile Polaire|Vénus
+1|Comment appelle-t-on une personne qui voyage dans l'espace ?|Un astronaute|Un géologue|Un marin|Un pilote d'essai
+1|Quels sont les trois états de l'eau ?|Solide, liquide, gaz|Froid, tiède, chaud|Salé, doux, sucré|Mou, dur, lisse
+1|Quel instrument sert à observer les étoiles ?|Le télescope|Le microscope|Le stéthoscope|Le thermomètre
+1|À quelle température l'eau bout-elle au niveau de la mer ?|100 °C|50 °C|80 °C|200 °C
+1|Quel organe pompe le sang dans notre corps ?|Le cœur|Le foie|Le poumon|L'estomac
+1|Que mesure un thermomètre ?|La température|Le poids|La vitesse|La distance
+1|Sur quelle planète vivons-nous ?|La Terre|Mars|Vénus|Neptune
+1|Quelle couleur obtient-on en mélangeant de la peinture bleue et jaune ?|Du vert|De l'orange|Du violet|Du marron
+1|Combien de dents possède en général un adulte, dents de sagesse comprises ?|32|20|28|40
+2|Quelle est la planète la plus éloignée du Soleil ?|Neptune|Uranus|Saturne|Pluton
+2|Quelle est la formule chimique de l'eau ?|H2O|CO2|O2|NaCl
+2|Quel gaz est le plus présent dans l'air ?|L'azote|L'oxygène|Le gaz carbonique|L'hydrogène
+2|Combien d'os compte environ le corps d'un adulte ?|206|106|306|406
+2|Quelle force fait flotter un bateau ?|La poussée d'Archimède|La force centrifuge|Le magnétisme|La force de Coriolis
+2|Quel est le plus gros organe du corps humain ?|La peau|Le foie|Le cerveau|Le cœur
+2|Quel savant aurait compris la gravitation en voyant tomber une pomme ?|Isaac Newton|Albert Einstein|Galilée|Blaise Pascal
+2|Quelle mission a posé les premiers hommes sur la Lune ?|Apollo 11|Apollo 8|Apollo 13|Soyouz 1
+2|Quel Français a séjourné dans la Station spatiale internationale en 2016-2017 ?|Thomas Pesquet|Jean-Loup Chrétien|Patrick Baudry|Claudie Haigneré
+2|Qu'est-ce qu'une étoile filante ?|Une poussière qui brûle dans l'atmosphère|Une étoile qui tombe|Une petite planète|Un satellite cassé
+3|Quelle est l'étoile la plus proche du Soleil ?|Proxima du Centaure|Sirius|Bételgeuse|Véga
+3|Quelle est l'étoile la plus brillante du ciel nocturne ?|Sirius|L'étoile Polaire|Bételgeuse|Antarès|Beaucoup de gens répondent l'étoile Polaire.
+3|Quelle galaxie voisine devrait rencontrer la nôtre dans des milliards d'années ?|Andromède|Le Triangle|Le Sombrero|Le Tourbillon
+3|Quel est le symbole chimique du fer ?|Fe|Fr|F|Ir
+3|Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine B12
+3|Quel est le nom du télescope spatial lancé fin 2021 ?|James-Webb|Hubble|Kepler|Spitzer
+3|Quel chimiste a établi le tableau périodique en 1869 ?|Mendeleïev|Lavoisier|Pasteur|Bohr
+3|Quelle est la vitesse de la lumière dans le vide, environ ?|300 000 km/s|30 000 km/s|3 000 km/s|3 millions de km/s
+3|Quel os est le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le radius
+3|Comment appelle-t-on les deux petites lunes de Mars ?|Phobos et Déimos|Io et Europe|Titan et Rhéa|Castor et Pollux

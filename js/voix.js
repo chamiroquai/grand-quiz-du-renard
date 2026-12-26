@@ -19,21 +19,28 @@ export const choisie = () => { const l = voix(), n = stock('voix'); return l.fin
 export const choisir = n => stock('voix', n);
 S?.addEventListener?.('voiceschanged', () => abonnes.forEach(f => f()));
 
-export function taire() { tour++; clearTimeout(minuterie); S?.cancel(); parle?.(false); }
+// Les phrases attendent leur tour. Une phrase commencée va toujours au bout : seuls la pause et le bouton Son l'arrêtent.
+let file = [], enCours = null;
+export function taire() { tour++; clearTimeout(minuterie); file = []; enCours = null; S?.cancel(); parle?.(false); }
+// « Suivant » : on oublie ce qui n'est pas encore commencé, sans couper la phrase en cours.
+export function passer() { file = []; }
 let parle = null; export const surParole = f => parle = f;
 let pret = false;
 // iPad et iPhone n'autorisent la voix qu'après un premier toucher.
 export function preparer() { if (pret || !S) return; pret = true; const u = new SpeechSynthesisUtterance(' '); u.volume = 0; S.speak(u); }
 
-// Dit les phrases l'une après l'autre, puis appelle « fin ». Phrases courtes : Chrome se bloque au-delà de 14 secondes.
+// Ajoute des phrases à la file. Une phrase est un texte, ou { t, avant } pour agir quand elle commence. « fin » est appelé après la dernière.
 export function dire(phrases, fin) {
-  taire(); const moi = tour; phrases = [phrases].flat().filter(Boolean).map(p => p.replace(/[«»]/g, '').replace(/…/g, '...'));
-  const v = choisie(); if (!active || !S || !v) return false; parle?.(true);
-  const suite = i => {
-    if (moi !== tour) return; if (i >= phrases.length) { parle?.(false); return fin?.(); }
-    const u = new SpeechSynthesisUtterance(phrases[i]); u.voice = v; u.lang = v.lang; u.rate = 1.03; let vu = false;
-    const apres = () => { if (vu || moi !== tour) return; vu = true; clearTimeout(minuterie); suite(i + 1); };
-    u.onend = u.onerror = apres; dire.u = u; minuterie = setTimeout(apres, 3500 + phrases[i].length * 110); S.speak(u);
-  };
-  suite(0); return true;
+  if (!active || !S || !choisie()) return false;
+  const l = [phrases].flat().filter(Boolean).map(p => typeof p === 'string' ? { t: p } : p); if (!l.length) return false;
+  l[l.length - 1] = { ...l[l.length - 1], fin }; file.push(...l); if (!enCours) suite(); return true;
+}
+function suite() {
+  const p = file.shift(); enCours = p || null; if (!p) return parle?.(false); parle?.(true); const moi = tour, v = choisie(); p.avant?.();
+  const u = new SpeechSynthesisUtterance(p.t.replace(/[«»]/g, '').replace(/\s+/g, ' ').replace(/…/g, '...').trim()); if (v) { u.voice = v; u.lang = v.lang; } u.rate = .95; let vu = false;
+  // Petit silence après chaque phrase : certains navigateurs annoncent la fin un peu avant le dernier mot.
+  const apres = () => { if (vu || moi !== tour) return; vu = true; clearTimeout(minuterie); minuterie = setTimeout(() => { if (moi !== tour) return; p.fin?.(); suite(); }, 450); };
+  // Filet de sécurité si le navigateur oublie de prévenir.
+  let essais = 0; const garde = () => { if (S.speaking && essais++ < 4) minuterie = setTimeout(garde, 4000); else apres(); };
+  u.onend = u.onerror = apres; dire.u = u; minuterie = setTimeout(garde, 7000 + p.t.length * 150); S.speak(u);
 }

@@ -28,3 +28,33 @@
 3|Combien d'épreuves compte le décathlon ?|10|7|5|12
 3|Quel boxeur s'appelait à la naissance Cassius Clay ?|Mohamed Ali|Joe Frazier|George Foreman|Mike Tyson
 3|Quel art martial signifie « la voie de la souplesse » ?|Le judo|Le karaté|Le kendo|Le taekwondo
+1|Avec quoi frappe-t-on la balle au tennis ?|Une raquette|Une batte|Une crosse|Le pied
+1|Dans quel sport glisse-t-on sur la neige avec deux planches ?|Le ski|Le surf|Le patinage|La luge
+1|Combien de médailles différentes donne-t-on sur un podium olympique ?|3|2|4|5
+1|Quel sport pratique-t-on dans une piscine ?|La natation|L'escalade|L'équitation|Le tir à l'arc
+1|Avec quelle partie du corps le gardien de foot a-t-il seul le droit de jouer ?|Les mains|La tête|Le pied|Le genou
+1|Sur quel animal pratique-t-on l'équitation ?|Le cheval|Le chameau|L'âne|L'autruche
+1|Quel sport se joue sur glace avec un palet ?|Le hockey|Le golf|Le handball|Le cricket
+1|Combien de joueurs s'affrontent dans un simple au tennis ?|2|4|6|1
+1|Que fait tomber une boule au bowling ?|Des quilles|Des dominos|Des cônes|Des cartes
+1|Tous les combien d'années ont lieu les Jeux olympiques d'été ?|4 ans|2 ans|5 ans|10 ans
+2|Combien de joueurs une équipe de basket a-t-elle sur le terrain ?|5|6|7|11
+2|Combien de joueurs une équipe de handball a-t-elle sur le terrain, gardien compris ?|7|6|5|9
+2|Combien de temps dure un match de football, sans prolongations ?|90 minutes|80 minutes|60 minutes|100 minutes
+2|Quel maillot porte le meilleur grimpeur du Tour de France ?|Blanc à pois rouges|Jaune|Vert|Blanc
+2|Quel footballeur français a marqué deux buts en finale du Mondial 1998 ?|Zinédine Zidane|Thierry Henry|Didier Deschamps|Youri Djorkaeff
+2|Dans quelle ville se joue le tournoi de Wimbledon ?|Londres|Manchester|New York|Melbourne
+2|Quel joueur espagnol a gagné quatorze fois Roland-Garros ?|Rafael Nadal|Carlos Alcaraz|David Ferrer|Carlos Moyà
+2|Quel nageur français a brillé avec quatre titres individuels aux JO de Paris 2024 ?|Léon Marchand|Florent Manaudou|Alain Bernard|Camille Lacourt
+2|Qui a gagné la Coupe du monde de football 2018 ?|La France|La Croatie|L'Allemagne|Le Brésil
+2|Dans quel sport peut-on faire un « strike » ?|Le bowling|Le tennis|Le judo|La voile
+2|Quel cycliste français a remporté cinq Tours de France, le dernier en 1985 ?|Bernard Hinault|Laurent Fignon|Raymond Poulidor|Bernard Thévenet||40+
+3|Quel pays a remporté la première Coupe du monde de football, en 1930 ?|L'Uruguay|Le Brésil|L'Argentine|L'Italie
+3|Qui a remporté la finale du simple messieurs de Roland-Garros en 1983 ?|Yannick Noah|Mats Wilander|Ivan Lendl|Henri Leconte||40+
+3|Combien de points vaut un drop au rugby à XV ?|3|2|5|1
+3|Quelle est la longueur d'un bassin olympique ?|50 mètres|25 mètres|100 mètres|33 mètres
+3|Quel grand chelem de tennis se joue en janvier ?|L'Open d'Australie|L'US Open|Wimbledon|Roland-Garros
+3|Quelle course à la voile en solitaire part des Sables-d'Olonne ?|Le Vendée Globe|La Route du Rhum|La Transat Jacques Vabre|La Solitaire du Figaro
+3|Quel basketteur portait le numéro 23 des Chicago Bulls ?|Michael Jordan|Scottie Pippen|Magic Johnson|Larry Bird
+3|Quel est le poids du disque masculin en athlétisme ?|2 kg|1 kg|4 kg|7 kg
+3|Quelle gymnaste a obtenu le premier 10 olympique en 1976 ?|Nadia Comaneci|Olga Korbut|Simone Biles|Nellie Kim

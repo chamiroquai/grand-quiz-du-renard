@@ -28,3 +28,33 @@
 3|Quelle herbe domine dans la sauce béarnaise ?|L'estragon|Le basilic|La coriandre|L'aneth
 3|Quel instrument mesure la densité de sucre d'un sirop ?|Le pèse-sirop|Le baromètre|L'hygromètre|Le pH-mètre
 3|Quelle céréale sert à faire la polenta ?|Le maïs|Le blé|L'orge|L'avoine
+1|Avec quoi fait-on du chocolat ?|Des fèves de cacao|Des grains de café|Des noisettes|Des châtaignes
+1|Quel fruit est jaune, long et se pèle ?|La banane|Le citron|L'ananas|La mangue
+1|Que met-on dans un croque-monsieur ?|Du jambon et du fromage|Du poisson et du riz|De la confiture|Du chocolat
+1|Avec quel lait fait-on le plus souvent le beurre ?|Le lait de vache|Le lait d'amande|Le lait de coco|Le lait de soja
+1|De quelle forme est une baguette ?|Longue et fine|Ronde et plate|Carrée|En étoile
+1|Quel dessert glacé se mange dans un cornet ?|La glace|Le flan|La tarte|Le yaourt
+1|Quel légume orange aiment les lapins des dessins animés ?|La carotte|Le poireau|La courge|Le navet
+1|Avec quoi fait-on une omelette ?|Des œufs|De la semoule|Du pain|Des tomates
+1|Quel gâteau en forme de bûche mange-t-on à Noël ?|La bûche|Le fraisier|Le clafoutis|La brioche
+1|Quelle pâte à tartiner contient des noisettes et du cacao ?|Le Nutella|La confiture|Le tahini|La moutarde
+2|De quelle ville vient la bouillabaisse ?|Marseille|Bordeaux|Lyon|Nantes
+2|Quel fruit sec est à l'intérieur de la frangipane ?|L'amande|La noix|La pistache|La noisette
+2|Quel ingrédient donne sa couleur verte au pesto ?|Le basilic|Le persil|La menthe|L'épinard
+2|Quels fruits met-on traditionnellement dans le clafoutis ?|Des cerises|Des fraises|Des poires|Des abricots
+2|De quel pays vient la feta ?|La Grèce|L'Italie|La Turquie|La Bulgarie
+2|Quel plat alsacien est une fine pâte avec crème, oignons et lardons ?|La flammekueche|La quiche|La pissaladière|Le baeckeoffe
+2|Dans quel pays est né le hamburger moderne ?|Les États-Unis|Le Royaume-Uni|Le Mexique|Le Canada
+2|Quelle sorte de pâtes signifie « petits papillons » en italien ?|Les farfalle|Les penne|Les fusilli|Les rigatoni
+2|Quel est l'ingrédient principal du caramel ?|Le sucre|Le miel|Le lait|La farine
+2|Quel fromage a de grands trous et vient de Suisse ?|L'emmental|Le gruyère suisse|Le brie|Le cantal|Le vrai gruyère suisse n'a presque pas de trous.
+3|Quelle viande utilise-t-on pour l'osso buco ?|Le jarret de veau|La joue de bœuf|L'épaule d'agneau|Le filet de porc
+3|Comment appelle-t-on la cuisson lente d'une viande dans sa propre graisse ?|Le confit|Le braisage|Le pochage|Le rôtissage
+3|Quelle pâte japonaise de soja fermenté sert à faire une soupe ?|Le miso|Le mirin|Le nori|Le wasabi
+3|Quelle est la spécialité de Montélimar ?|Le nougat|Le calisson|La bêtise|La praline
+3|De quelle ville viennent les bêtises ?|Cambrai|Montélimar|Aix-en-Provence|Nancy
+3|De quelle ville viennent les calissons ?|Aix-en-Provence|Montélimar|Avignon|Nîmes
+3|De quel arbre vient la cannelle ?|Du cannelier|Du muscadier|Du giroflier|Du poivrier
+3|Qu'est-ce que le kimchi ?|Du chou fermenté|Du poisson cru|Une soupe de nouilles|Un gâteau de riz
+3|Quel dessert porte le nom d'une ballerine russe ?|La pavlova|Le saint-honoré|La charlotte|Le savarin
+3|Quel alcool entre dans la recette des crêpes Suzette ?|Une liqueur d'orange|Du rhum|Du kirsch|Du calvados||18+

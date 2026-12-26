@@ -41,7 +41,7 @@ function manette(c, f) {
   });
   tel = new Telephone(c, {
     onMsg: m => { if (m.t === 'vue') maj = false; mt.recevoir(m); },
-    onEtat: (e, x) => { mt.etat(e, x); if (e === 'ok') { const { nom, avatar, buzz, profil } = f; tel.envoyer({ t: 'moi', id, nom, avatar, buzz, profil, maj }); } },
+    onEtat: (e, x) => { mt.etat(e, x); if (e === 'ok') { const { nom, avatar, buzz, age, expert } = f; tel.envoyer({ t: 'moi', id, nom, avatar, buzz, age, expert, maj }); } },
   });
   // L'écran du téléphone reste allumé pendant la partie.
   const eveil = () => { if (!document.hidden) navigator.wakeLock?.request('screen').catch(() => {}); }; eveil(); document.addEventListener('visibilitychange', eveil);
@@ -50,5 +50,5 @@ function manette(c, f) {
 
 const salle = stock('salle'), profil = stock('profil');
 // Page rechargée en pleine partie : on se rebranche sans rien redemander.
-if (code && profil && salle?.code === code && Date.now() - salle.t < 3 * 3600e3) manette(code, profil);
+if (code && profil?.age && salle?.code === code && Date.now() - salle.t < 3 * 3600e3) manette(code, profil);
 else if (code) inscription(); else accueil();

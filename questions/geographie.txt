@@ -28,3 +28,33 @@
 3|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
 3|Sur quelle île se trouve le volcan Etna ?|La Sicile|La Sardaigne|La Crète|La Corse
 3|Quel pays possède la ville de Tombouctou ?|Le Mali|Le Niger|Le Tchad|Le Sénégal
+1|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Hambourg|Vienne
+1|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Dublin|Liverpool
+1|Quelle est la plus haute montagne de France ?|Le mont Blanc|Le mont Ventoux|Le puy de Dôme|Le Canigou
+1|Dans quelle ville se trouve la tour Eiffel ?|Paris|Lyon|Lille|Nice
+1|Combien y a-t-il de continents si l'on compte l'Antarctique et une seule Amérique ?|6|4|8|10
+1|Quel animal est le symbole de l'Australie ?|Le kangourou|Le panda|Le lion|L'ours
+1|Quel pays est célèbre pour ses tulipes et ses moulins ?|Les Pays-Bas|L'Espagne|La Grèce|La Pologne
+1|Dans quelle direction le soleil se lève-t-il ?|À l'est|À l'ouest|Au nord|Au sud
+1|Quel pays a la forme d'un hexagone ?|La France|L'Italie|Le Japon|Le Chili
+1|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Madrid|Faro
+2|Quelle est la capitale de la Grèce ?|Athènes|Sparte|Corinthe|Salonique
+2|Quelle est la capitale du Japon ?|Tokyo|Kyoto|Osaka|Séoul
+2|Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès
+2|Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador
+2|Quelle est la capitale de la Suisse, siège du gouvernement ?|Berne|Genève|Zurich|Lausanne
+2|Quel est le plus grand océan du monde ?|Le Pacifique|L'Atlantique|L'Indien|L'Arctique
+2|Quelle ville est traversée par le Grand Canal et ses gondoles ?|Venise|Florence|Bruges|Amsterdam
+2|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges
+2|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|L'Iran|La Turquie
+2|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Sardaigne|La Corse|La Crète
+3|Quelle est la capitale du Sénégal ?|Dakar|Bamako|Abidjan|Conakry
+3|Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Bangkok|Phnom Penh
+3|Quelle est la capitale de la Croatie ?|Zagreb|Split|Ljubljana|Belgrade
+3|Combien de pays ont une frontière commune avec la France métropolitaine ?|8|6|7|5|Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Espagne, Andorre.
+3|Quel fleuve traverse Vienne, Budapest et Belgrade ?|Le Danube|Le Rhin|L'Elbe|La Volga
+3|Quelle est la plus grande île du monde, hors continent australien ?|Le Groenland|Madagascar|Bornéo|Sumatra
+3|Dans quel pays se trouve le Kilimandjaro ?|La Tanzanie|Le Kenya|L'Éthiopie|L'Ouganda
+3|Quelle ville est la préfecture du Finistère ?|Quimper|Brest|Vannes|Saint-Brieuc
+3|Quel désert est considéré comme l'un des plus secs du monde, au Chili ?|L'Atacama|Le Gobi|Le Namib|Le Néguev
+3|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Bichkek|Lhassa
