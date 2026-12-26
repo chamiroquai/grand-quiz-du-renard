@@ -58,7 +58,7 @@ export const TYPES = {
   nerfs:    { nom: 'Nerfs d\'acier', detail: 'buzzer, paris et question solo', epreuves: ['buzzer', 'mise', 'gril'] },
 };
 
-// Temps pour répondre, une fois la question et les réponses entièrement lues (millisecondes)
+// Temps pour répondre, une fois la question lue et les réponses affichées (millisecondes)
 export const RYTHMES = {
   pose:    { nom: 'Posé', detail: '30 s pour répondre', ms: 30000 },
   normal:  { nom: 'Normal', detail: '20 s', ms: 20000 },
@@ -85,7 +85,7 @@ export const MAIN_MAX = 4;
 export const JOUEURS_MAX = 6;
 
 // Durées en millisecondes. Les autres étapes n'ont pas de chrono : on avance avec le bouton « Suivant ».
-export const TEMPS = { decompte: 3000, risque: 15000, buzz: 20000, reponseBuzz: 15000, revelation: 4000, verdict: 4000 };
+export const TEMPS = { decompte: 3000, risque: 15000, devoile: 5000, buzz: 20000, reponseBuzz: 15000, revelation: 4000, verdict: 4000 };
 export const CARTES_DEPART = 2;
 
 // attaque et joker : avant la question. defense : en réponse à une attaque. eclair : à l'instant où la carte peut servir.

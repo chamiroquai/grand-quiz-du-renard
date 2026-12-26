@@ -30,7 +30,7 @@ Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqu
 ## Modifier le jeu
 - **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 1 facile, 2 moyen, 3 difficile. Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
 - **Règles, cartes, points, durées, répliques du renard** : `js/config.js`.
-- **Sons** : fabriqués par le code dans `js/audio.js`, donc aucun droit d'auteur.
+- **Sons** : fabriqués par le code dans `js/audio.js`, et `js/foule.js` pour le public, donc aucun droit d'auteur.
 
 ## Vérifier
 `npm test` joue des parties complètes de 1 à 6 joueurs.

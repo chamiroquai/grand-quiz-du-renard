@@ -125,3 +125,9 @@ test('les cartes éclair ne marchent qu\'au bon moment, une par question', () =>
   const k = pret('adulte', 'adulte'), [d, e] = k.g.joueurs; k.g.programme = ['buzzer', 'finale']; k.g.theme = 'sport'; d.score = e.score = 500; d.main = [{ u: 1, k: 'assurance' }]; e.main = [{ u: 2, k: 'oeil' }]; k.lancerQuestion(); k.finir(); k.g.repond = k.g.risque = 'j0'; k.devoiler();
   d.main = []; k.action('j1', { a: 'eclair', u: 2 }); k.finir(); k.action('j0', { a: 'rep', i: (k.g.qs.tous.bon + 1) % 4 }); assert.deepEqual([d.score, e.score], [200, 650]); k.solution(true); d.main = [{ u: 1, k: 'assurance' }]; k.action('j0', { a: 'eclair', u: 1 }); assert.equal(d.score, 500); k.detruire();
 });
+test('les réponses restent cachées pendant la question, puis arrivent toutes ensemble', () => {
+  const j = pret('adulte', 'enfant'); j.g.theme = 'sport';
+  for (const id of ['echauffement', 'mise', 'buzzer']) { j.g.programme = [id, 'finale']; j.preparer(); j.lancerQuestion(); assert.equal(j.g.phase, 'lecture'); assert.ok(j.g.masque); assert.equal(j.vue('j0').q, null); j.finir(); if (id === 'buzzer') j.finir(); assert.ok(!j.g.masque); assert.ok(j.vue('j0').q); }
+  // Au buzzer, la voix ne raccourcit pas le temps laissé pour lire les réponses.
+  assert.equal(j.g.phase, 'lecture'); j.finLecture(); assert.equal(j.g.phase, 'lecture'); j.detruire();
+});

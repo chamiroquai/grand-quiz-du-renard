@@ -217,14 +217,14 @@ export class Jeu {
       g.qs.tous = this.tirer(g.theme, niv, g.joueurs);
     }
     g.replique = this.phrase('question');
-    // On lit tout avant de lancer le chrono. Avec la voix, c'est elle qui dit quand elle a fini (finLecture).
-    // Au buzzer, on lit d'abord la question seule : les réponses restent cachées pour ceux qui veulent tenter leur chance.
-    g.masque = m.type === 'buzz'; const l = Object.values(g.qs).map(q => (q.q + (g.masque ? '' : q.opts.join(' '))).length).reduce((a, b) => a + b, 0);
+    // On lit la question avant de lancer le chrono. Avec la voix, c'est elle qui dit quand elle a fini (finLecture).
+    // Les réponses restent cachées pendant ce temps, puis apparaissent toutes d'un coup.
+    g.masque = true; const l = Object.values(g.qs).map(q => q.q.length).reduce((a, b) => a + b, 0);
     this.onFx('question');
     this.phase('lecture', this.voix ? 0 : 3000 + l * 60, () => m.type === 'buzz' ? this.ouvrirRisque() : this.ouvrirReponses());
   }
   ouvrirReponses() {
-    const g = this.g; g.ouverture++; const max = Math.max(5000, ...this.repondeurs.map(j => this.temps(j, this.tempsReponse)));
+    const g = this.g; g.masque = false; g.ouverture++; const max = Math.max(5000, ...this.repondeurs.map(j => this.temps(j, this.tempsReponse)));
     this.onFx('top'); this.phase('question', max * this.vitesse, () => this.revelation());
   }
   get tempsReponse() { return RYTHMES[this.g.rythme].ms; }
@@ -234,10 +234,10 @@ export class Jeu {
     g.repond = null; g.ouverture++; this.cands = []; g.replique = this.phrase('risque');
     this.onFx('mise'); this.phase('risque', TEMPS.risque, () => this.devoiler());
   }
-  // Les réponses apparaissent et sont lues. Ensuite, celui qui a pris le risque répond, sinon le buzzer s'ouvre pour tous.
+  // Les réponses apparaissent, avec un instant pour les lire (et pour parier contre celui qui a pris le risque). Ensuite, celui qui a pris le risque répond, sinon le buzzer s'ouvre pour tous.
   devoiler() {
     const g = this.g; g.masque = false; g.ouverture++; g.replique = this.phrase('question');
-    this.phase('lecture', this.voix ? 0 : 1500 + g.qs.tous.opts.join(' ').length * 60, () => { const w = this.joueur(g.repond); if (w?.enLigne) this.repondre(w); else this.decompte(); });
+    this.phase('lecture', TEMPS.devoile, () => { const w = this.joueur(g.repond); if (w?.enLigne) this.repondre(w); else this.decompte(); });
   }
   repondre(w) { this.phase('reponse', this.temps(w, TEMPS.reponseBuzz) * this.vitesse, () => this.jugerBuzz(null)); }
   decompte() {
@@ -246,7 +246,7 @@ export class Jeu {
   }
   // D'abord qui a répondu quoi, ensuite la bonne réponse et les points.
   revelation() { this.phase('revelation', TEMPS.revelation, () => this.solution()); }
-  finLecture() { if (this.g.phase === 'lecture' && !this.g.pause) this.finir(); }
+  finLecture() { if (this.g.phase === 'lecture' && !this.g.duree && !this.g.pause) this.finir(); }
 
   // ---------- buzzer ----------
   ouvrirBuzz(ms) {

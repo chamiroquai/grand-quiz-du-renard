@@ -2,7 +2,7 @@
 import { TITRE, THEMES, AVATARS, CARTES, EQUIPES, PROFILS, POINTS, DIFFICULTES, LONGUEURS, JOUEURS_MAX, RYTHMES, TYPES } from './config.js';
 import { Jeu, lireQuestions } from './engine.js';
 import { Salle, nouveauCode } from './net.js';
-import { jouer, ambiance, reveiller, couper, muet, baisser } from './audio.js';
+import { jouer, foule, preparerFoule, ambiance, reveiller, couper, muet, baisser } from './audio.js';
 import * as V from './voix.js';
 import { esc, LETTRE, nb, dessin, poser, stock, surDessin } from './ui.js';
 import { creerManette, formulaire } from './manette.js';
@@ -57,11 +57,13 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (nom === 'eclair') { scene?.animer(d.id, 'saut'); if (d.vers !== d.id) scene?.animer(d.vers, 'choc'); if (!muet) { const a = jeu.joueur(d.de)?.nom, b = jeu.joueur(d.vers)?.nom; V.dire([{ copieur: `${a} copie sur ${b} !`, oeil: `${a} parie que ${b} va se tromper !`, racket: `Racket ! ${a} prend ${d.pts} points à ${b}.`, assurance: `${a} était assuré. Points remboursés !` }[d.k]]); } }
     if (nom === 'miroir' || nom === 'bouclier' || nom === 'joker') scene?.animer(d.id, 'saut');
     if (nom === 'faux') scene?.animer(d.id, 'triste');
-    if (nom === 'bien') { d.gagnants.forEach(id => scene?.animer(id, 'joie')); scene?.animer('renard', 'saut'); jeu.g.joueurs.filter(j => !d.gagnants.includes(j.id)).forEach(j => scene?.animer(j.id, 'triste')); }
+    // Les vivas sont pour les gros coups : 300 points ou plus.
+    if (nom === 'bien') { foule(jeu.g.joueurs.some(j => j.gain >= 300) ? 2 : 1); d.gagnants.forEach(id => scene?.animer(id, 'joie')); scene?.animer('renard', 'saut'); jeu.g.joueurs.filter(j => !d.gagnants.includes(j.id)).forEach(j => scene?.animer(j.id, 'triste')); }
     if (nom === 'rate') { jeu.g.joueurs.forEach(j => scene?.animer(j.id, 'triste')); scene?.animer('renard', 'vexe'); }
     if (nom === 'vanne') scene?.animer(d.id, 'saut');
     if (nom === 'tomate') { scene?.animer(d.id, 'choc'); lancerTomate(d.id); }
-    if (nom === 'fin') { scene?.fete(); jeu.g.joueurs.filter(j => jeu.rang(j) === 1).forEach(j => scene?.animer(j.id, 'joie')); stock('partie', null); }
+    if (nom === 'scores') foule(1);
+    if (nom === 'fin') { foule(3); scene?.fete(); jeu.g.joueurs.filter(j => jeu.rang(j) === 1).forEach(j => scene?.animer(j.id, 'joie')); stock('partie', null); }
   }
 
   function lancerTomate(id) {
@@ -77,9 +79,8 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   const choix = (k, o, v) => `<div class="choix" role="group">${Object.entries(o).map(([id, x]) => `<button data-reglage="${k}" data-v="${id}" aria-pressed="${v === id}">${x.nom}${x.detail ? `<small>${x.detail}</small>` : ''}</button>`).join('')}</div>`;
   const grille = (q, cls = '') => `<div class="propositions ${cls}">${q.opts.map((t, i) => {
     const g = jeu.g, sol = g.phase === 'solution', montre = sol || g.phase === 'revelation', qui = montre ? g.joueurs.filter(j => jeu.questionDe(j) === q && j.rep && j.rep.i === i) : [];
-    return `<div class="prop c${i} ${sol ? (i === q.bon ? 'bonne' : 'mauvaise') : ''} ${g.masque || (g.phase === 'lecture' && jeu.voix && !lues.has(q.id + i)) ? 'muette' : ''}"><b>${LETTRE[i]}</b><span>${esc(t)}</span>${qui.length ? `<em>${qui.map(j => `<i>${dessin('avatars', j.avatar, AVATARS[j.avatar].icone)} ${esc(j.nom)}</i>`).join('')}</em>` : ''}</div>`;
+    return `<div class="prop c${i} ${sol ? (i === q.bon ? 'bonne' : 'mauvaise') : ''} ${g.masque ? 'muette' : ''}"><b>${LETTRE[i]}</b><span>${esc(t)}</span>${qui.length ? `<em>${qui.map(j => `<i>${dessin('avatars', j.avatar, AVATARS[j.avatar].icone)} ${esc(j.nom)}</i>`).join('')}</em>` : ''}</div>`;
   }).join('')}</div>`;
-  const lues = new Set(); // réponses déjà lues à voix haute
   const suivant = t => `<button class="bouton suivant-tele" data-r="suivant">${t || 'Suivant'} ▸</button>`;
   const attente = () => { const l = jeu.attendus(); return l.length ? `<p class="attente">On attend ${l.map(j => esc(j.nom)).join(', ')}</p>` : ''; };
   const choixVoix = () => { const l = V.voix(), c = V.choisie(); return `<label class="voix">Voix du présentateur ${l.length ? `<select data-voix>${l.slice(0, 14).map(v => `<option value="${esc(v.name)}" ${v === c ? 'selected' : ''}>${esc(V.nomVoix(v))}</option>`).join('')}</select>` : '<span>aucune voix française sur ce navigateur</span>'}</label>`; };
@@ -145,14 +146,12 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (cle === cleDite) return; const avant = cleDite; cleDite = cle; const qs = g.qs ? Object.entries(g.qs) : [], n = id => jeu.joueur(id)?.nom || '';
     if (g.pause || !avant) return V.taire();
     if (avant === 'pause' && g.phase !== 'lecture') return;
-    if (['scores', 'fin'].includes(g.phase) && g.vannes.length) { const x = g.vannes.at(-1); if (!muet) V.dire([`${n(x.de)} : ${x.texte}`]); return; }
-    // Chaque réponse apparaît à l'écran au moment où elle est lue.
-    const lireReponses = q => q.opts.map((o, i) => ({ t: `${LETTRE[i]}. ${o}.`, avant: () => { lues.add(q.id + i); dessiner(); } })), lire = q => [q.q, ...(g.masque ? [] : lireReponses(q))];
+    if (['scores', 'fin'].includes(g.phase) && g.vannes.length) { const x = g.vannes.at(-1); if (!muet) V.dire([`${n(x.de)} a dit : ${x.texte}`]); return; }
     const t = {
       lobby: () => [g.replique], intro: () => [`${g.manche === g.programme.length - 1 ? 'Dernière épreuve' : `Épreuve ${g.manche + 1}`} : ${jeu.manche.nom}.`, jeu.manche.regle], tuto: () => [g.replique],
       theme: () => [{ vote: 'Votez pour un thème !', joueur: `${n(g.vedette)}, à toi de choisir le thème.`, gril: `${n(g.vedette)} passe sur le gril. Les autres, imposez-lui un thème !` }[jeu.manche.theme]], verdict: () => [`Ce sera : ${THEMES[g.theme].nom}.`],
       cartes: () => [jeu.manche.theme ? '' : `Prochain thème : ${THEMES[g.theme].nom}.`, g.num === 0 ? 'Choisissez une carte, ou gardez-la.' : ''], mise: () => [`${THEMES[g.theme].nom}. Combien pariez-vous ?`],
-      lecture: () => { lues.clear(); if (jeu.manche.type === 'buzz' && !g.masque) return [g.risque ? `${n(g.risque)} prend le risque !` : 'Voici les réponses.', ...lireReponses(qs[0][1])]; return [/^(cartes|mise|verdict|pause)/.test(avant) ? '' : `Thème : ${THEMES[g.theme].nom}.`, ...qs.flatMap(([p, q]) => [qs.length > 1 ? `Question ${PROFILS[p].nom}.` : '', ...lire(q)])]; },
+      lecture: () => { if (!g.masque) return [g.risque ? `${n(g.risque)} prend le risque !` : 'Voici les réponses.']; return [/^(cartes|mise|verdict|pause)/.test(avant) ? '' : `Thème : ${THEMES[g.theme].nom}.`, ...qs.flatMap(([p, q]) => [qs.length > 1 ? `Question ${PROFILS[p].nom}.` : '', q.q])]; },
       question: () => [jeu.manche.type === 'gril' ? `À toi, ${n(g.vedette)} !` : 'À vous !'], risque: () => [g.replique], reponse: () => [g.risque ? `À toi, ${n(g.repond)} !` : `${n(g.repond)} !`], decompte: () => g.exclus.length ? [g.replique] : [], revelation: () => [jeu.manche.type === 'gril' ? 'Voyons ça.' : 'Voyons vos réponses.'],
       solution: () => [...(qs.length > 1 ? qs.map(([p, q]) => `Question ${PROFILS[p].nom} : ${q.opts[q.bon]}.`) : [`La bonne réponse : ${qs[0][1].opts[qs[0][1].bon]}.`]), qs.length > 1 ? '' : qs[0][1].info || g.replique],
       scores: () => { const l = [...g.joueurs].sort((a, b) => b.score - a.score); return [g.replique, !g.cible && l.length > 1 && l[0].score > l[1].score ? `${l[0].nom} est en tête.` : '']; },
@@ -181,7 +180,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   function avancer(f) { V.passer(); f(); }
   document.addEventListener('keydown', e => { if (!fini && !e.repeat && [' ', 'Enter', 'ArrowRight', 'PageDown'].includes(e.key) && !e.target.closest('button, input, select') && jeu.peutAvancer()) { e.preventDefault(); avancer(() => jeu.avancer()); } });
   racine.onclick = e => {
-    if (e.target.closest('.manette-locale')) return; reveiller(); V.preparer(); const q = s => e.target.closest(s); let b;
+    if (e.target.closest('.manette-locale')) return; reveiller(); setTimeout(preparerFoule, 200); V.preparer(); const q = s => e.target.closest(s); let b;
     if ((b = q('[data-reglage]'))) return jeu.reglage(b.dataset.reglage, b.dataset.v);
     if (q('[data-demarrer]')) return jeu.demarrer();
     if (q('[data-salon]')) return jeu.salon();

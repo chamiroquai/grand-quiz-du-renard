@@ -1,11 +1,13 @@
 // Tous les sons sont fabriqués par le code : aucun fichier, donc aucun droit d'auteur à gérer.
-let ctx, sortie, musique, tempsM = 0, pas = 0, boucle, morceau = null;
+import { applaudissements, vivas, TAUX } from './foule.js';
+let ctx, sortie, salle, musique, tempsM = 0, pas = 0, boucle, morceau = null;
 export let muet = false;
 export function reveiller() {
   if (!ctx) {
     const A = window.AudioContext || window.webkitAudioContext; if (!A) return;
     ctx = new A(); const comp = ctx.createDynamicsCompressor(); sortie = ctx.createGain(); sortie.gain.value = muet ? 0 : .8; sortie.connect(comp).connect(ctx.destination);
     musique = ctx.createGain(); musique.gain.value = .32; musique.connect(sortie);
+    salle = ctx.createGain(); salle.gain.value = .55; salle.connect(sortie);
   }
   if (ctx.state !== 'running') ctx.resume().catch(() => {});
 }
@@ -88,5 +90,19 @@ function programmer() {
 }
 export function ambiance(nom) { if (nom === morceau) return; morceau = nom; pas = 0; tempsM = 0; boucle ||= setInterval(programmer, 90); }
 
-// La musique baisse quand le présentateur parle.
-export function baisser(oui) { musique?.gain.setTargetAtTime(oui ? .09 : .32, ctx.currentTime, .12); }
+// Le public. force : 1 = quelques applaudissements, 2 = applaudissements et vivas, 3 = ovation.
+let foules = null;
+export function preparerFoule() {
+  if (foules || !ctx) return; const tampon = c => { const b = ctx.createBuffer(2, c[0].length, TAUX); c.forEach((x, i) => b.getChannelData(i).set(x)); return b; };
+  foules = { clap: tampon(applaudissements(4)), ovation: null, viva: null }; setTimeout(() => { foules.ovation = tampon(applaudissements(8, 110)); }, 300); setTimeout(() => { foules.viva = tampon(vivas()); }, 600);
+}
+export function foule(force = 1) {
+  if (!ctx || ctx.state !== 'running') return; preparerFoule();
+  // Une vitesse un peu différente à chaque fois, pour ne pas entendre toujours la même foule.
+  const joue = (b, t, v) => { if (!b) return; const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.playbackRate.value = .93 + Math.random() * .14; g.gain.value = v; s.connect(g).connect(salle); s.start(ctx.currentTime + t); };
+  joue(force > 2 ? foules.ovation || foules.clap : foules.clap, .15, force > 1 ? .8 : .55);
+  if (force > 1) joue(foules.viva, .1, .7); if (force > 2) { joue(foules.viva, 2.2, .6); joue(foules.viva, 4.6, .45); }
+}
+
+// La musique et le public baissent quand le présentateur parle.
+export function baisser(oui) { salle?.gain.setTargetAtTime(oui ? .22 : .55, ctx.currentTime, .15); musique?.gain.setTargetAtTime(oui ? .09 : .32, ctx.currentTime, .12); }
