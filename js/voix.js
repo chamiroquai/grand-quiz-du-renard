@@ -2,6 +2,8 @@
 // Les plus naturelles sont celles de Microsoft Edge sur PC (il leur faut Internet).
 import { stock } from './ui.js';
 const S = window.speechSynthesis;
+// DEBIT : vitesse de parole (1 = normale). SILENCE : pause après chaque phrase, en millisecondes.
+const DEBIT = 1.07, SILENCE = 350;
 let tour = 0, minuterie = null; const abonnes = new Set();
 export const surVoix = f => abonnes.add(f);
 export let active = stock('voix-active') ?? true;
@@ -37,9 +39,9 @@ export function dire(phrases, fin) {
 }
 function suite() {
   const p = file.shift(); enCours = p || null; if (!p) return parle?.(false); parle?.(true); const moi = tour, v = choisie(); p.avant?.();
-  const u = new SpeechSynthesisUtterance(p.t.replace(/[«»]/g, '').replace(/\s+/g, ' ').replace(/…/g, '...').trim()); if (v) { u.voice = v; u.lang = v.lang; } u.rate = .95; let vu = false;
+  const u = new SpeechSynthesisUtterance(p.t.replace(/[«»]/g, '').replace(/\s+/g, ' ').replace(/…/g, '...').trim()); if (v) { u.voice = v; u.lang = v.lang; } u.rate = DEBIT; let vu = false;
   // Petit silence après chaque phrase : certains navigateurs annoncent la fin un peu avant le dernier mot.
-  const apres = () => { if (vu || moi !== tour) return; vu = true; clearTimeout(minuterie); minuterie = setTimeout(() => { if (moi !== tour) return; p.fin?.(); suite(); }, 450); };
+  const apres = () => { if (vu || moi !== tour) return; vu = true; clearTimeout(minuterie); minuterie = setTimeout(() => { if (moi !== tour) return; p.fin?.(); suite(); }, SILENCE); };
   // Filet de sécurité si le navigateur oublie de prévenir.
   let essais = 0; const garde = () => { if (S.speaking && essais++ < 4) minuterie = setTimeout(garde, 4000); else apres(); };
   u.onend = u.onerror = apres; dire.u = u; minuterie = setTimeout(garde, 7000 + p.t.length * 150); S.speak(u);
