@@ -1,0 +1,60 @@
+1|Quelles sont les couleurs du drapeau français ?|Bleu, blanc, rouge|Vert, blanc, rouge|Noir, jaune, rouge|Bleu, jaune, rouge
+1|Quel animal est un emblème de la France ?|Le coq|L'aigle|Le lion|L'ours|Un coq. Le renard a un avis sur la question.
+1|Quel monument parisien mesure plus de 300 mètres ?|La tour Eiffel|L'Arc de triomphe|Notre-Dame|Le Panthéon
+1|Quel est l'hymne national français ?|La Marseillaise|La Parisienne|Le Chant du départ|Frère Jacques
+1|Dans quel musée peut-on voir la Joconde ?|Le Louvre|Le musée d'Orsay|Le Centre Pompidou|Le musée Grévin
+1|Quel train français roule à 300 km/h ?|Le TGV|Le tramway|Le métro|Le funiculaire
+1|Quelle région est célèbre pour ses menhirs de Carnac ?|La Bretagne|L'Alsace|La Corse|La Provence
+1|Dans quelle ville se trouve la cathédrale Notre-Dame qui a brûlé en 2019 ?|Paris|Reims|Rouen|Lyon
+1|Quelle ville est célèbre pour son Vieux-Port ?|Marseille|Toulouse|Lille|Dijon
+1|Quel mont entouré par la mer porte une abbaye ?|Le Mont-Saint-Michel|Le mont Blanc|Le mont Ventoux|Le mont Dore
+1|Quelle fleur violette voit-on partout en Provence l'été ?|La lavande|Le muguet|La jonquille|Le coquelicot
+1|Quel parc d'attractions se trouve à Marne-la-Vallée ?|Disneyland Paris|Le parc Astérix|Le Puy du Fou|Le Futuroscope
+1|Quel oiseau est le symbole de l'Alsace ?|La cigogne|Le flamant rose|La mouette|Le canard
+1|Où voit-on des flamants roses et des chevaux blancs ?|En Camargue|En Savoie|En Picardie|En Champagne
+1|Quelle avenue parisienne mène à l'Arc de triomphe ?|Les Champs-Élysées|La Canebière|La Croisette|La rue de Rivoli
+1|Comment s'appelle la femme au bonnet, symbole de la République ?|Marianne|Jeanne|Louise|Marie
+1|Quelle course cycliste fait le tour du pays en juillet ?|Le Tour de France|Le Giro|La Vuelta|Paris-Roubaix
+1|Quel fromage rond normand est vendu dans une boîte en bois ?|Le camembert|Le comté|Le roquefort|Le reblochon
+1|Où habite le président de la République ?|À l'Élysée|Au Louvre|À Versailles|À Matignon
+1|Quelle est la devise de la France ?|Liberté, Égalité, Fraternité|Honneur et Patrie|Unis dans la diversité|Travail, Famille, Patrie
+2|Quelle ville est surnommée la Ville rose ?|Toulouse|Montpellier|Albi|Nice
+2|Dans quelle ville se trouve le palais des Papes ?|Avignon|Nîmes|Arles|Orange
+2|Quel pont romain enjambe le Gardon ?|Le pont du Gard|Le pont d'Avignon|Le pont Valentré|Le pont Neuf
+2|Quelle ville est surnommée la capitale des Gaules ?|Lyon|Bordeaux|Reims|Nantes
+2|Dans quelle ville mange-t-on dans des « bouchons » ?|Lyon|Strasbourg|Rennes|Marseille
+2|Quel est le plus grand château de la Loire ?|Chambord|Chenonceau|Azay-le-Rideau|Cheverny
+2|Quelle dune géante borde le bassin d'Arcachon ?|La dune du Pilat|La dune de Bouctouche|La dune Marchand|La dune de Biville
+2|Quelle ville accueille un célèbre festival de cinéma en mai ?|Cannes|Deauville|Annecy|Biarritz
+2|Quelle ville organise un marché de Noël réputé depuis 1570 ?|Strasbourg|Lille|Metz|Grenoble
+2|Quel parc de Vendée propose de grands spectacles historiques ?|Le Puy du Fou|Le Futuroscope|Vulcania|Nigloland
+2|Quelle ville est célèbre pour son carnaval aux géants, dans le Nord ?|Dunkerque|Nice|Granville|Chalon-sur-Saône
+2|Dans quelle ville se trouve la place Stanislas ?|Nancy|Metz|Besançon|Dijon
+2|Combien de régions compte la France métropolitaine depuis 2016 ?|13|22|18|10
+2|Quelle île de l'océan Indien est un département français ?|La Réunion|Madagascar|Maurice|Les Maldives
+2|De quelle ville vient la moutarde la plus connue ?|Dijon|Meaux|Orléans|Reims
+2|Quelle ville est célèbre pour ses porcelaines ?|Limoges|Tours|Pau|Troyes
+2|Quel fromage du Jura met-on souvent dans la fondue ?|Le comté|Le brie|Le chaource|Le maroilles
+2|Dans quelle ville se déroule la célèbre braderie de septembre ?|Lille|Amiens|Le Havre|Caen
+2|Quelle appellation désigne un vin pétillant de la région de Reims ?|Le champagne|Le crémant|La clairette|Le cidre||18+
+2|Quel tunnel relie la France à l'Angleterre ?|Le tunnel sous la Manche|Le tunnel du Mont-Blanc|Le tunnel du Fréjus|Le tunnel de l'Alma
+2|Quel avion supersonique franco-britannique a volé jusqu'en 2003 ?|Le Concorde|L'Airbus A380|La Caravelle|Le Mirage||40+
+3|Quel viaduc de l'Aveyron est l'un des plus hauts du monde ?|Le viaduc de Millau|Le viaduc de Garabit|Le pont de Normandie|Le viaduc des Fades
+3|Quelle est la préfecture de la Dordogne ?|Périgueux|Bergerac|Sarlat|Brive
+3|Quel architecte a fortifié les frontières de Louis XIV ?|Vauban|Le Nôtre|Mansart|Le Vau
+3|Quel jardinier a dessiné les jardins de Versailles ?|André Le Nôtre|Vauban|Charles Le Brun|Jules Hardouin-Mansart
+3|Quelle tapisserie raconte la conquête de l'Angleterre par Guillaume ?|Celle de Bayeux|Celle d'Angers|La Dame à la licorne|Celle d'Aubusson
+3|Quel peintre a vécu et peint à Giverny ?|Claude Monet|Paul Cézanne|Vincent van Gogh|Edgar Degas
+3|Dans quelle ville Van Gogh a-t-il partagé une maison avec Gauguin ?|Arles|Nîmes|Aix-en-Provence|Collioure
+3|Quelle ville est réputée pour ses parfums ?|Grasse|Menton|Antibes|Gap
+3|Quelle ville est réputée pour ses couteaux ?|Thiers|Vichy|Aurillac|Moulins
+3|Quel volcan éteint domine Clermont-Ferrand ?|Le puy de Dôme|Le puy Mary|Le ballon d'Alsace|Le pic du Midi
+3|Combien de départements compte la France, outre-mer compris ?|101|95|96|100
+3|Quelle est la plus grande ville de Corse ?|Ajaccio|Bastia|Calvi|Porto-Vecchio
+3|Quelle ville accueille un grand festival de théâtre en juillet ?|Avignon|Orange|Aurillac|La Rochelle
+3|Quelle commune du Lot est bâtie à flanc de falaise et attire les pèlerins ?|Rocamadour|Conques|Lourdes|Vézelay
+3|Quelle est la plus longue rivière qui se jette dans la Seine ?|La Marne|L'Oise|L'Yonne|L'Eure
+3|Quelle ville d'eaux de l'Allier a donné son nom à une pastille ?|Vichy|Vittel|Évian|Aix-les-Bains
+3|Qui a dessiné la pyramide du Louvre ?|Ieoh Ming Pei|Jean Nouvel|Renzo Piano|Le Corbusier
+3|Dans quel département se trouve la grotte de Lascaux ?|La Dordogne|L'Ardèche|Le Lot|L'Ariège
+3|Comment appelle-t-on les habitants de Saint-Étienne ?|Les Stéphanois|Les Étiennais|Les Santois|Les Bisontins

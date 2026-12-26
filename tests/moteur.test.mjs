@@ -101,7 +101,7 @@ test('sur le gril : les autres votent, seule la vedette répond, les piégeurs m
 });
 test('les questions de génération ne vont qu\'aux bons âges, et aucune ne revient avant épuisement', () => {
   const j = pret('a12', 'a59'), [e, a] = j.g.joueurs, vu = new Set(); let vises = 0;
-  for (let i = 0; i < 300; i++) for (const pour of [[e], [a], [e, a]]) { const t = Object.keys(THEMES)[i % 12], r = j.tirer(t, [1, 2, 3], pour), q = questions.find(x => x.id === r.id); for (const p of pour) assert.ok(j.age(p) >= q.min && j.age(p) <= q.max, q.q); if (q.vise) vises++; }
+  for (let i = 0; i < 300; i++) for (const pour of [[e], [a], [e, a]]) { const t = Object.keys(THEMES)[i % Object.keys(THEMES).length], r = j.tirer(t, [1, 2, 3], pour), q = questions.find(x => x.id === r.id); for (const p of pour) assert.ok(j.age(p) >= q.min && j.age(p) <= q.max, q.q); if (q.vise) vises++; }
   assert.ok(vises > 5); const k = pret('a59'); for (let i = 0; i < 40; i++) { const r = k.tirer('sport', [1, 2, 3], k.g.joueurs); assert.ok(!vu.has(r.id)); vu.add(r.id); }
 });
 test('quatre profils à la Mise tiennent en trois questions', () => {

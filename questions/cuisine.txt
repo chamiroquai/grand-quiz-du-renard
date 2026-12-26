@@ -36,7 +36,7 @@
 1|Quel dessert glacé se mange dans un cornet ?|La glace|Le flan|La tarte|Le yaourt
 1|Quel légume orange aiment les lapins des dessins animés ?|La carotte|Le poireau|La courge|Le navet
 1|Avec quoi fait-on une omelette ?|Des œufs|De la semoule|Du pain|Des tomates
-1|Quel gâteau en forme de bûche mange-t-on à Noël ?|La bûche|Le fraisier|Le clafoutis|La brioche
+1|Quel gâteau roulé mange-t-on traditionnellement à Noël ?|La bûche|Le fraisier|Le clafoutis|La brioche
 1|Quelle pâte à tartiner contient des noisettes et du cacao ?|Le Nutella|La confiture|Le tahini|La moutarde
 2|De quelle ville vient la bouillabaisse ?|Marseille|Bordeaux|Lyon|Nantes
 2|Quel fruit sec est à l'intérieur de la frangipane ?|L'amande|La noix|La pistache|La noisette

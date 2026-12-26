@@ -8,53 +8,53 @@
 1|Dans la comptine, que danse-t-on sur le pont d'Avignon ?|On y danse tous en rond|On y danse en carré|On y danse la valse|On y dort
 1|Quel groupe anglais comptait John, Paul, George et Ringo ?|Les Beatles|Les Rolling Stones|Queen|ABBA
 1|Combien de musiciens y a-t-il dans un trio ?|3|2|4|5
-2|Qui chante « Space Oddity » ?|David Bowie|Elton John|Mick Jagger|Freddie Mercury
-2|Quel groupe a sorti « Virtual Insanity » ?|Jamiroquai|Daft Punk|Muse|Blur|Le clip au sol qui bouge est devenu culte.
-2|Quel groupe joue « New Born » ?|Muse|Radiohead|Coldplay|Placebo
-2|Qui était le chanteur de Queen ?|Freddie Mercury|Roger Daltrey|Robert Plant|Bono
-2|De quel groupe Sting était-il le chanteur ?|The Police|The Cure|Genesis|Dire Straits
-2|Qui a composé « La Flûte enchantée » ?|Mozart|Beethoven|Bach|Vivaldi
-2|Quel duo français casqué a signé « Get Lucky » ?|Daft Punk|Justice|Air|Cassius
-2|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Chopin|Verdi|Haydn
-2|Quel groupe a chanté « In the End » ?|Linkin Park|Green Day|Evanescence|Nirvana
-2|Quel accessoire est la signature de Jay Kay, chanteur de Jamiroquai ?|Le couvre-chef|La cravate|Les gants blancs|Le monocle
-3|Sur quel album de Muse trouve-t-on « New Born » ?|Origin of Symmetry|Absolution|Showbiz|Black Holes and Revelations
-3|Sur quel album de Jamiroquai trouve-t-on « Cosmic Girl » ?|Travelling Without Moving|Synkronized|Emergency on Planet Earth|A Funk Odyssey
-3|Combien de symphonies numérotées Beethoven a-t-il achevées ?|9|5|7|12
-3|Quel instrument jouait surtout Miles Davis ?|La trompette|Le saxophone|Le piano|La contrebasse
-3|Qui a composé « Le Boléro » en 1928 ?|Maurice Ravel|Claude Debussy|Erik Satie|Gabriel Fauré
-3|Que signifie le mot « piano » sur une partition ?|Jouer doucement|Jouer vite|Jouer fort|Répéter
-3|Quel bassiste a fondé Pink Floyd avec Syd Barrett, entre autres ?|Roger Waters|John Entwistle|Flea|Geddy Lee
-3|Combien de lignes compte une portée ?|5|4|6|7
-3|Quelle chanteuse a rendu « Feeling Good » célèbre en 1965 ?|Nina Simone|Aretha Franklin|Ella Fitzgerald|Etta James
-3|Quel personnage David Bowie incarne-t-il sur scène en 1972 ?|Ziggy Stardust|Major Tom|Mister Mojo|Captain Fantastic
 1|Quel instrument à cordes tient-on entre l'épaule et le menton ?|Le violon|La contrebasse|La harpe|Le banjo
-1|Avec quelle partie du corps joue-t-on de la flûte ?|La bouche et les doigts|Les pieds|Les coudes|Les genoux
-1|Combien de notes différentes y a-t-il de do à si ?|7|5|8|10
 1|Dans « Au clair de la lune », que demande-t-on à Pierrot ?|Une plume|Un gâteau|Un livre|Une pomme
 1|Qui a mis sa culotte à l'envers dans la chanson ?|Le roi Dagobert|Le roi Arthur|Louis XIV|Pierrot
 1|Quel instrument s'ouvre et se ferme comme un soufflet ?|L'accordéon|Le tambour|Le piano|Le triangle
 1|Quel est l'instrument typique de l'Écosse ?|La cornemuse|Le balafon|La balalaïka|Le bandonéon
 1|Comment appelle-t-on un groupe de personnes qui chantent ensemble ?|Une chorale|Une fanfare|Un duo|Une troupe
-1|Quel très grand instrument a 47 cordes que l'on pince ?|La harpe|Le violoncelle|Le clavecin|Le sitar
 1|Dans la chanson, qui a perdu son chat ?|La mère Michel|Le père Lustucru|Cadet Rousselle|Malbrough
+1|Dans la chanson, qui dort encore alors que sonnent les matines ?|Frère Jacques|Petit Papa Noël|Le fermier|Le meunier
+1|Que plume-t-on dans une chanson pour enfants ?|Une alouette|Une autruche|Un dindon|Un canari
+1|Quel chant entonne-t-on quand on souffle ses bougies ?|Joyeux anniversaire|La Marseillaise|Petit Papa Noël|Frère Jacques
+2|Qui était le chanteur de Queen ?|Freddie Mercury|Roger Daltrey|Robert Plant|Bono
+2|Qui a composé « La Flûte enchantée » ?|Mozart|Beethoven|Bach|Vivaldi
+2|Quel duo français casqué a signé « Get Lucky » ?|Daft Punk|Justice|Air|Cassius
+2|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Chopin|Verdi|Haydn
 2|Qui était surnommé le « roi de la pop » ?|Michael Jackson|Prince|Elvis Presley|Stevie Wonder
-2|Quel groupe a chanté « Bohemian Rhapsody » ?|Queen|Genesis|ABBA|Led Zeppelin
 2|De quel pays vient le groupe ABBA ?|La Suède|La Norvège|Les Pays-Bas|Le Danemark
 2|Qui a chanté « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Charles Aznavour
-2|Quel groupe a sorti « Smells Like Teen Spirit » ?|Nirvana|Pearl Jam|Metallica|Oasis
 2|Qui chante « La Vie en rose » ?|Édith Piaf|Barbara|Dalida|Juliette Gréco
 2|Quel compositeur est devenu sourd mais a continué à écrire ?|Beethoven|Mozart|Chopin|Bach
 2|Qui a chanté « Alors on danse » ?|Stromae|Maître Gims|Soprano|Orelsan
 2|Quelle chanteuse a sorti « Bad Guy » en 2019 ?|Billie Eilish|Dua Lipa|Ariana Grande|Rihanna||-39
+2|Quelle chanteuse française interprète « Djadja » ?|Aya Nakamura|Angèle|Clara Luciani|Louane||-39
 2|Qui chantait « Les Démons de minuit » ?|Images|Indochine|Téléphone|Gold||40+
-2|Quel groupe français a chanté « L'Aventurier » ?|Indochine|Téléphone|Noir Désir|Niagara||40+
 2|Quel chanteur interprétait « Que je t'aime » ?|Johnny Hallyday|Eddy Mitchell|Claude François|Michel Sardou||40+
-3|Dans « Clair Obscur : Expédition 33 », qui a composé la bande originale ?|Lorien Testard|Nobuo Uematsu|Austin Wintory|Olivier Derivière
-3|Quel album de Pink Floyd montre un prisme sur sa pochette ?|The Dark Side of the Moon|The Wall|Animals|Wish You Were Here
-3|Quel groupe a enregistré « Stairway to Heaven » ?|Led Zeppelin|Deep Purple|The Who|Black Sabbath
+2|Qui a chanté « Alexandrie Alexandra » ?|Claude François|Joe Dassin|Michel Polnareff|Julien Clerc||40+
+2|Quel chanteur se promenait sur « Les Champs-Élysées » ?|Joe Dassin|Yves Montand|Charles Trenet|Serge Lama
+2|Qui a écrit et chanté « Quand la musique est bonne » ?|Jean-Jacques Goldman|Francis Cabrel|Renaud|Daniel Balavoine
+2|Quelle chanteuse québécoise interprète « My Heart Will Go On » ?|Céline Dion|Lynda Lemay|Isabelle Boulay|Diane Dufresne
+2|Quelle chanteuse belge interprète « Balance ton quoi » ?|Angèle|Axelle Red|Lara Fabian|Louane
+2|Quel style de musique a rendu célèbre Bob Marley ?|Le reggae|Le jazz|La salsa|Le disco
+2|Qui chantait « La Bohème » ?|Charles Aznavour|Georges Moustaki|Gilbert Bécaud|Yves Montand
+3|Combien de symphonies numérotées Beethoven a-t-il achevées ?|9|5|7|12
+3|Qui a composé « Le Boléro » en 1928 ?|Maurice Ravel|Claude Debussy|Erik Satie|Gabriel Fauré
+3|Que signifie le mot « piano » sur une partition ?|Jouer doucement|Jouer vite|Jouer fort|Répéter
+3|Combien de lignes compte une portée ?|5|4|6|7
 3|Combien de touches compte un piano moderne ?|88|76|92|64
-3|Quel guitariste a joué l'hymne américain à Woodstock ?|Jimi Hendrix|Eric Clapton|Jimmy Page|Carlos Santana
 3|Quel opéra de Bizet met en scène une cigarière de Séville ?|Carmen|La Traviata|Tosca|Aïda
-3|Quel titre des Rolling Stones contient un célèbre sitar ?|Paint It Black|Angie|Satisfaction|Start Me Up
-3|Quel instrument joue le chanteur Jack Johnson sur scène, le plus souvent ?|La guitare|Le piano|La batterie|Le violon
+3|Quelle danse accompagne traditionnellement la guitare et les castagnettes en Andalousie ?|Le flamenco|Le tango|La samba|Le fado
+3|De quel pays vient le tango ?|L'Argentine|Le Brésil|Cuba|L'Espagne|L'Uruguay voisin le revendique aussi.
+3|Qui a composé le ballet « Le Lac des cygnes » ?|Tchaïkovski|Prokofiev|Stravinsky|Chopin
+3|Qui a écrit les paroles et la musique de « La Marseillaise » ?|Rouget de Lisle|Hector Berlioz|Victor Hugo|La Fayette
+3|Quelle est la voix féminine la plus aiguë ?|Soprano|Alto|Mezzo-soprano|Contralto
+3|Quel trompettiste américain chantait « What a Wonderful World » ?|Louis Armstrong|Miles Davis|Dizzy Gillespie|Chet Baker
+3|Quel chanteur sétois fumait la pipe et chantait « Les Copains d'abord » ?|Georges Brassens|Jacques Brel|Léo Ferré|Jean Ferrat
+3|Quelle chanteuse a remporté l'Eurovision pour la France en 1977 ?|Marie Myriam|France Gall|Isabelle Aubret|Frida Boccara||40+
+3|Avec quelle chanson France Gall gagne-t-elle l'Eurovision en 1965 ?|Poupée de cire, poupée de son|Ella, elle l'a|Résiste|Sacré Charlemagne||40+
+3|Quel instrument Jean-Michel Jarre a-t-il rendu célèbre dans ses concerts géants ?|Le synthétiseur|La harpe|L'orgue d'église|La flûte de Pan
+3|Quel compositeur polonais est célèbre pour ses nocturnes au piano ?|Chopin|Liszt|Schubert|Schumann
+3|Quel instrument Django Reinhardt jouait-il ?|La guitare|Le violon|L'accordéon|La clarinette
+3|Quel groupe a enregistré « Hotel California » ?|Eagles|Fleetwood Mac|Dire Straits|Supertramp

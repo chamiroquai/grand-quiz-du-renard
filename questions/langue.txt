@@ -47,7 +47,7 @@
 2|Quel est le pluriel de « festival » ?|Festivals|Festivaux|Festival|Festivales
 2|Quel verbe est du premier groupe ?|Chanter|Finir|Prendre|Venir
 2|Comment dit-on « chat » en espagnol ?|Gato|Perro|Zorro|Lobo|Et « zorro » veut dire renard. Voilà un mot élégant.
-2|Quel mot vient d'un renard célèbre du Moyen Âge, alors qu'on disait « goupil » ?|Renard|Rusé|Rouquin|Terrier|Merci au « Roman de Renart ».
+2|Quel animal s'appelait autrefois « goupil » ?|Le renard|Le loup|Le blaireau|Le lièvre|Il a changé de nom grâce au « Roman de Renart ».
 2|En langage de jeune, que veut dire « avoir le seum » ?|Être dégoûté|Avoir faim|Être amoureux|Avoir de la chance||-39
 2|Que veut dire « avoir du blé », en argot ?|Avoir de l'argent|Être fermier|Avoir faim|Être bronzé
 3|Que signifie « à l'emporte-pièce » pour un jugement ?|Sans nuance|Très précis|Tardif|Secret

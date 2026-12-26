@@ -8,26 +8,6 @@
 1|Quel empereur français portait un célèbre bicorne ?|Napoléon Ier|Charlemagne|Louis XV|Jules César
 1|Qui combattait dans les arènes romaines ?|Les gladiateurs|Les mousquetaires|Les pirates|Les cow-boys
 1|Quelle jeune femme a aidé à délivrer Orléans des Anglais ?|Jeanne d'Arc|Marie-Antoinette|Cléopâtre|Aliénor d'Aquitaine
-2|En quelle année a eu lieu la prise de la Bastille ?|1789|1799|1689|1815
-2|En quelle année Christophe Colomb atteint-il l'Amérique ?|1492|1515|1453|1610
-2|Quelle bataille François Ier remporte-t-il en 1515 ?|Marignan|Waterloo|Azincourt|Bouvines
-2|En quelle année est tombé le mur de Berlin ?|1989|1991|1979|1968
-2|Pour quel événement la tour Eiffel a-t-elle été construite ?|L'Exposition universelle de 1889|Les Jeux olympiques de 1900|Le sacre de Napoléon III|Le centenaire de Paris
-2|Quel volcan a enseveli Pompéi ?|Le Vésuve|L'Etna|Le Stromboli|Le Krakatoa
-2|Quel roi de France a été assassiné par Ravaillac ?|Henri IV|Henri III|Louis XIII|Charles IX
-2|Quelle bataille met fin au règne de Napoléon en 1815 ?|Waterloo|Austerlitz|Iéna|Trafalgar
-2|Quel jour célèbre-t-on l'armistice de la Première Guerre mondiale ?|Le 11 novembre|Le 8 mai|Le 14 juillet|Le 6 juin
-2|Qui a perfectionné l'imprimerie à caractères mobiles en Europe vers 1450 ?|Gutenberg|Léonard de Vinci|Galilée|Copernic
-3|En quelle année Charlemagne est-il couronné empereur ?|800|732|987|1066
-3|Quel traité, en 843, partage l'empire carolingien ?|Le traité de Verdun|Le traité de Troyes|Le traité de Versailles|Le traité de Tordesillas
-3|En quelle année les femmes obtiennent-elles le droit de vote en France ?|1944|1918|1936|1968
-3|Quelle reine d'Égypte fut l'alliée de Marc Antoine ?|Cléopâtre VII|Néfertiti|Hatchepsout|Néfertari
-3|Qui a fondé la dynastie des Capétiens en 987 ?|Hugues Capet|Pépin le Bref|Clovis|Philippe Auguste
-3|Quel édit de 1598 accorde des droits aux protestants ?|L'édit de Nantes|L'édit de Milan|L'édit de Fontainebleau|L'édit de Villers-Cotterêts
-3|Dans quelle ville l'archiduc François-Ferdinand est-il assassiné en 1914 ?|Sarajevo|Vienne|Belgrade|Budapest
-3|Quelle ville s'appelait autrefois Constantinople ?|Istanbul|Athènes|Alexandrie|Ankara
-3|Quel ministre a porté l'abolition de la peine de mort en France en 1981 ?|Robert Badinter|Simone Veil|Jack Lang|Pierre Mauroy
-3|Où se trouve le mur que fit bâtir l'empereur Hadrien ?|Dans l'actuelle Angleterre|Dans l'actuelle Suède|Dans l'actuelle Pologne|Dans l'actuelle Irlande
 1|Quel animal préhistorique ressemblait à un éléphant très poilu ?|Le mammouth|Le tricératops|Le mégalodon|Le ptérodactyle
 1|Que portait un chevalier pour se protéger ?|Une armure|Un pyjama|Un kimono|Une cape de pluie
 1|Dans quoi enterrait-on les pharaons les plus célèbres ?|Des pyramides|Des igloos|Des châteaux|Des tipis
@@ -38,6 +18,16 @@
 1|Quel métier combattait au Japon avec un sabre ?|Les samouraïs|Les gladiateurs|Les mousquetaires|Les chevaliers
 1|Comment écrivait-on dans l'Égypte antique ?|En hiéroglyphes|En morse|En braille|En alphabet cyrillique
 1|Quel jour fête-t-on la fin de la Seconde Guerre mondiale en Europe ?|Le 8 mai|Le 1er mai|Le 14 juillet|Le 11 novembre
+2|En quelle année a eu lieu la prise de la Bastille ?|1789|1799|1689|1815
+2|En quelle année Christophe Colomb atteint-il l'Amérique ?|1492|1515|1453|1610
+2|Quelle bataille François Ier remporte-t-il en 1515 ?|Marignan|Waterloo|Azincourt|Bouvines
+2|En quelle année est tombé le mur de Berlin ?|1989|1991|1979|1968
+2|Pour quel événement la tour Eiffel a-t-elle été construite ?|L'Exposition universelle de 1889|Les Jeux olympiques de 1900|Le sacre de Napoléon III|Le centenaire de Paris
+2|Quel volcan a enseveli Pompéi ?|Le Vésuve|L'Etna|Le Stromboli|Le Krakatoa
+2|Quel roi de France a été assassiné par Ravaillac ?|Henri IV|Henri III|Louis XIII|Charles IX
+2|Quelle bataille met fin au règne de Napoléon en 1815 ?|Waterloo|Austerlitz|Iéna|Trafalgar
+2|Quel jour célèbre-t-on l'armistice de la Première Guerre mondiale ?|Le 11 novembre|Le 8 mai|Le 14 juillet|Le 6 juin
+2|Qui a perfectionné l'imprimerie à caractères mobiles en Europe vers 1450 ?|Gutenberg|Léonard de Vinci|Galilée|Copernic
 2|Quel roi de France fut guillotiné en 1793 ?|Louis XVI|Louis XIV|Henri IV|Charles X
 2|Quel général lança l'appel du 18 juin 1940 ?|De Gaulle|Pétain|Leclerc|Foch
 2|En quelle année l'homme a-t-il marché pour la première fois sur la Lune ?|1969|1961|1975|1957
@@ -48,13 +38,23 @@
 2|Dans quelle grotte française trouve-t-on de célèbres peintures préhistoriques ?|Lascaux|Padirac|Lourdes|Armand
 2|Qui a peint la Joconde ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli
 2|Quel homme a mené l'Inde à l'indépendance par la non-violence ?|Gandhi|Nehru|Mandela|Bouddha
+2|Quelle monnaie utilisait-on en France avant l'euro ?|Le franc|Le mark|La lire|La peseta||40+
+2|Quelle reine de France aimait se retirer au hameau de Trianon ?|Marie-Antoinette|Catherine de Médicis|Anne d'Autriche|Marie Leszczynska
+2|En quelle année les Français ont-ils eu leurs premiers congés payés ?|1936|1945|1968|1914
+2|Quel surnom donnait-on aux soldats français de 14-18 ?|Les poilus|Les grognards|Les maquisards|Les hussards
+3|En quelle année Charlemagne est-il couronné empereur ?|800|732|987|1066
+3|En quelle année les femmes obtiennent-elles le droit de vote en France ?|1944|1918|1936|1968
+3|Quelle reine d'Égypte fut l'alliée de Marc Antoine ?|Cléopâtre VII|Néfertiti|Hatchepsout|Néfertari
+3|Quel édit de 1598 accorde des droits aux protestants ?|L'édit de Nantes|L'édit de Milan|L'édit de Fontainebleau|L'édit de Villers-Cotterêts
+3|Dans quelle ville l'archiduc François-Ferdinand est-il assassiné en 1914 ?|Sarajevo|Vienne|Belgrade|Budapest
+3|Quelle ville s'appelait autrefois Constantinople ?|Istanbul|Athènes|Alexandrie|Ankara
+3|Quel ministre a porté l'abolition de la peine de mort en France en 1981 ?|Robert Badinter|Simone Veil|Jack Lang|Pierre Mauroy
 3|Quel cardinal fut le principal ministre de Louis XIII ?|Richelieu|Mazarin|Fleury|Dubois
-3|En quelle année l'Empire romain d'Occident prend-il fin, selon la tradition ?|476|313|800|1054
-3|En quelle année Constantinople tombe-t-elle aux mains des Ottomans ?|1453|1492|1348|1204
 3|Quel président français a succédé à Georges Pompidou ?|Valéry Giscard d'Estaing|François Mitterrand|Jacques Chirac|René Coty
 3|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|Le Royaume-Uni|L'Italie|L'Espagne
-3|Quelle guerre a opposé les maisons d'York et de Lancastre ?|La guerre des Deux-Roses|La guerre de Cent Ans|La guerre de Trente Ans|La Fronde
 3|Quel explorateur portugais a atteint l'Inde par la mer en 1498 ?|Vasco de Gama|Magellan|Cabral|Bartolomeu Dias
-3|En quelle année commence la guerre de Cent Ans ?|1337|1415|1285|1453
 3|Quel ministre a donné son nom à la loi de 1975 sur l'avortement ?|Simone Veil|Robert Badinter|Françoise Giroud|Édith Cresson
-2|Quelle monnaie utilisait-on en France avant l'euro ?|Le franc|Le mark|La lire|La peseta||40+
+3|Quel tsar a fondé la ville de Saint-Pétersbourg ?|Pierre le Grand|Ivan le Terrible|Nicolas II|Alexandre Ier
+3|Quelle aviatrice américaine traversa l'Atlantique en solitaire en 1932 ?|Amelia Earhart|Hélène Boucher|Maryse Bastié|Jacqueline Auriol
+3|Quel président sud-africain a passé vingt-sept ans en prison ?|Nelson Mandela|Desmond Tutu|Frederik de Klerk|Thabo Mbeki
+3|Quelle courtisane fut la favorite officielle de Louis XV ?|Madame de Pompadour|Madame de Maintenon|Diane de Poitiers|Gabrielle d'Estrées

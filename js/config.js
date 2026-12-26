@@ -4,17 +4,20 @@ export const TITRE = 'Le Grand Quiz du Renard';
 
 export const THEMES = {
   animaux:    { nom: 'Animaux', icone: '🐾' },
-  espace:     { nom: 'Espace et sciences', icone: '🚀' },
+  espace:     { nom: 'Sciences et corps humain', icone: '🔬' },
   geographie: { nom: 'Géographie', icone: '🌍' },
   histoire:   { nom: 'Histoire', icone: '🏰' },
   ecrans:     { nom: 'Films et séries', icone: '🎬' },
   musique:    { nom: 'Musique', icone: '🎸' },
-  jeuxvideo:  { nom: 'Jeux vidéo', icone: '🎮' },
-  bd:         { nom: 'BD, mangas, dessins animés', icone: '💥' },
+  jeuxvideo:  { nom: 'Jeux et jouets', icone: '🎲' },
+  bd:         { nom: 'BD et dessins animés', icone: '💥' },
   livres:     { nom: 'Livres et contes', icone: '📚' },
   cuisine:    { nom: 'Cuisine', icone: '🍳' },
   sport:      { nom: 'Sport', icone: '🏅' },
   langue:     { nom: 'Mots et expressions', icone: '💬' },
+  france:     { nom: 'La France', icone: '🥖' },
+  quotidien:  { nom: 'Vie quotidienne et fêtes', icone: '🏠' },
+  tele:       { nom: 'Télé et célébrités', icone: '📺' },
 };
 
 // choix = nombre de réponses proposées ; temps = multiplicateur ; niveaux = difficultés des questions personnelles ; max = niveau maximal des questions communes

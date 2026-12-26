@@ -1,60 +1,60 @@
+1|Combien de faces a un dé classique ?|6|4|8|12
+1|Au jeu des 7 familles, combien de cartes forment une famille complète ?|6|4|7|10|Grand-père, grand-mère, père, mère, fils et fille.
+1|De quelle couleur sont les cases d'un échiquier traditionnel ?|Noires et blanches|Rouges et bleues|Vertes et jaunes|Grises et roses
+1|Dans quel jeu achète-t-on des rues et des hôtels ?|Le Monopoly|Le Cluedo|Le Scrabble|La Bonne Paye
+1|Avec quoi joue-t-on à la pétanque ?|Des boules|Des quilles|Des palets|Des osselets
+1|Que doit-on crier quand il ne reste qu'une carte à ce jeu coloré ?|Uno !|Bingo !|Bataille !|Pouilleux !
+1|Dans quel jeu forme-t-on des mots avec des lettres ?|Le Scrabble|Les dames|Le Memory|Les petits chevaux
+1|Quel jeu consiste à retrouver des paires d'images identiques ?|Le Memory|Le Mikado|Le Puissance 4|Le Jenga
+1|Avec quelles petites briques en plastique construit-on des mondes entiers ?|Les Lego|Les Playmobil|Les Kapla|Les billes
+1|Quel jouet monte et descend au bout d'une ficelle ?|Le yo-yo|La toupie|Le cerceau|Le bilboquet
+1|Que cherche-t-on à former au Puissance 4 ?|Une ligne de 4 jetons|Un carré de 9 jetons|Un mot de 4 lettres|Une tour
+1|Dans « pierre, feuille, ciseaux », que bat la feuille ?|La pierre|Les ciseaux|Tout|Rien
 1|Quel est le métier d'origine de Mario ?|Plombier|Boulanger|Pompier|Pilote|Il fut même charpentier à ses tout débuts.
 1|De quelle couleur est Sonic ?|Bleu|Rouge|Jaune|Vert
 1|Quel Pokémon jaune lance des éclairs ?|Pikachu|Bulbizarre|Salamèche|Carapuce
-1|Dans quel jeu construit-on tout avec des blocs cubiques ?|Minecraft|Tetris|Pong|FIFA
-1|Que mange Pac-Man ?|Des pastilles|Des étoiles|Des champignons|Des briques
-1|Comment s'appelle le frère de Mario ?|Luigi|Wario|Toad|Yoshi
+1|Dans quel jeu vidéo construit-on tout avec des blocs cubiques ?|Minecraft|Tetris|Pong|Mario Kart
+1|Dans quel jeu vidéo empile-t-on des pièces qui tombent ?|Tetris|Pac-Man|Mario Kart|Snake
 1|Dans Mario Kart, que fait la peau de banane ?|Elle fait déraper|Elle fait voler|Elle rend invisible|Elle donne des pièces
-1|Quel explosif vert et silencieux hante Minecraft ?|Le Creeper|Le Zombie|Le Squelette|Le Cochon
-1|Dans quel jeu empile-t-on des pièces qui tombent ?|Tetris|Zelda|Doom|Snake
-1|Quel héros porte une tunique verte et une épée à Hyrule ?|Link|Kirby|Samus|Crash
+1|Dans Among Us, comment s'appelle le traître ?|L'imposteur|Le fantôme|Le capitaine|Le pirate||-39
+1|Quel jeu consiste à retirer des bâtonnets sans faire bouger les autres ?|Le Mikado|Le Jenga|Les dominos|Le croquet
+2|Combien de cartes compte un jeu complet sans les jokers ?|52|32|48|54
+2|Combien de cartes compte un jeu de belote ?|32|52|40|78
+2|Combien de cartes compte un jeu de tarot français ?|78|52|32|72
+2|Quelle pièce est la plus puissante aux échecs ?|La dame|Le roi|La tour|Le cavalier
+2|Quelle pièce des échecs se déplace en L ?|Le cavalier|Le fou|La tour|Le pion
+2|Au Cluedo, que doit-on découvrir en plus du lieu et de l'arme ?|Le coupable|Le mobile|L'heure|Le trésor
+2|Quelle rue est la plus chère du Monopoly français classique ?|La rue de la Paix|Les Champs-Élysées|Le boulevard des Capucines|L'avenue Foch
+2|Combien de points vaut la lettre E au Scrabble français ?|1|2|3|0
+2|À la pétanque, comment s'appelle la petite boule qu'on vise ?|Le cochonnet|Le palet|Le but d'or|Le bouchonnet
+2|Combien de boules le tireur lance-t-il dans une partie de pétanque en triplette ?|2|3|1|4
+2|Quelle carte est la plus forte à la bataille ?|L'as|Le roi|Le valet|Le dix
+2|Combien de points rapporte au mieux une fléchette ?|60|50|100|20|Le triple 20 bat le centre de la cible.
+2|Quel jouet carré aux faces de couleur a été inventé par un architecte hongrois ?|Le Rubik's Cube|Le Tangram|Le Lego|Le Simon
+2|Dans quel jeu de société fait-on deviner des mots en dessinant ?|Le Pictionary|Le Trivial Pursuit|Le Risk|Le Rami
+2|Quelle poupée célèbre est née en 1959 aux États-Unis ?|Barbie|Corolle|Bécassine|Polly Pocket
+2|Quel jeu de plateau propose de conquérir le monde avec des armées ?|Le Risk|Le Monopoly|Les Aventuriers du rail|Le Trivial Pursuit
+2|Dans quel jeu un village élimine-t-il un suspect chaque jour ?|Les Loups-Garous de Thiercelieux|Dixit|Time's Up!|Mille Bornes
 2|Quelle entreprise a créé la PlayStation ?|Sony|Sega|Nintendo|Microsoft
-2|Quel studio français a créé « Clair Obscur : Expédition 33 » ?|Sandfall Interactive|Arkane|Quantic Dream|Dontnod
-2|Dans « Assassin's Creed II », quel héros incarne-t-on ?|Ezio Auditore|Altaïr|Bayek|Edward Kenway
-2|Quel studio a développé « No Man's Sky » ?|Hello Games|Bethesda|Bungie|CD Projekt
-2|Comment s'appelle la princesse d'Hyrule ?|Zelda|Peach|Daisy|Midna
-2|Quelle archéologue explore des tombeaux ?|Lara Croft|Jill Valentine|Samus Aran|Ellie
-2|Quel jeu de Sega met en scène un hérisson ?|Sonic|Streets of Rage|Shinobi|Crazy Taxi
-2|Dans « The Witcher », comment s'appelle le héros aux cheveux blancs ?|Geralt|Vesemir|Jaskier|Lambert
-2|Dans quel jeu explore-t-on des planètes en remodelant le sol avec un outil ?|Astroneer|Rocket League|Among Us|Portal
-2|Quelle console de Nintendo se jouait avec une télécommande à mouvements ?|La Wii|La NES|La GameCube|La Switch 2
+2|Quel jeu de simulation permet de gérer la vie de petits personnages parlant le simlish ?|Les Sims|Animal Crossing|SimCity|Stardew Valley
+2|Quel jeu célèbre faisait grandir un serpent sur les téléphones Nokia ?|Snake|Pong|Arkanoid|Tetris||40+
+2|Dans quel jeu 100 joueurs sautent-ils d'un bus volant ?|Fortnite|Minecraft|Rocket League|Splatoon||-39
+3|Combien de pions possède chaque joueur au début d'une partie d'échecs ?|8|10|6|16
+3|Combien de cases compte un échiquier ?|64|100|81|49
+3|Combien de cases compte un damier de dames international ?|100|64|81|144
+3|Combien de points faut-il pour gagner une partie de pétanque ?|13|11|15|21
+3|Aux échecs, comment appelle-t-on le mouvement combiné du roi et de la tour ?|Le roque|Le gambit|La fourchette|La promotion
+3|Quelle est la combinaison la plus forte au poker classique ?|La quinte flush royale|Le carré d'as|Le full|La couleur
+3|Combien de dominos compte un jeu classique allant jusqu'au double six ?|28|21|36|32
+3|Combien de numéros compte une roulette de casino européenne, zéro compris ?|37|36|38|40
+3|De quel pays vient le jeu de go ?|La Chine|Le Japon|L'Inde|La Corée
+3|Quel jeu de cartes se joue avec un « petit », un « 21 » et une « excuse » ?|Le tarot|La belote|Le bridge|Le rami
+3|Au bridge, comment appelle-t-on celui dont les cartes sont étalées sur la table ?|Le mort|Le dormeur|Le muet|Le donneur
+3|Au jeu de la Dame de pique, combien de points de pénalité vaut cette dame ?|13|1|10|26
+3|Dans quel pays la marque Lego a-t-elle été créée ?|Le Danemark|La Suède|L'Allemagne|Les Pays-Bas
+3|Combien de points valent les lettres K, W, X, Y et Z au Scrabble français ?|10|8|5|12
+3|Quel jeu de société récompense les bonnes réponses par des camemberts ?|Le Trivial Pursuit|Le Burger Quiz|Le Cranium|Le Time's Up!
 3|Qui a créé Mario et Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Yuji Naka
 3|En quelle année est sorti le premier « Pong » en salle ?|1972|1962|1980|1985
-3|Qui a inventé Tetris ?|Alekseï Pajitnov|Nolan Bushnell|Gunpei Yokoi|Will Wright
-3|Comment s'appelle le chasseur de primes en armure de la série Metroid ?|Samus Aran|Master Chief|Doom Slayer|Commander Shepard
-3|Dans « Portal », quelle récompense promet GLaDOS ?|Un gâteau|Une médaille|La liberté|Une pizza|« The cake is a lie. »
-3|Dans quelle ville sous-marine se déroule « BioShock » ?|Rapture|Columbia|Atlantis|Dunwall
-3|Qui a imaginé « Metal Gear Solid » ?|Hideo Kojima|Shinji Mikami|Fumito Ueda|Hidetaka Miyazaki
-3|Quel personnage efface les vies dans « Clair Obscur : Expédition 33 » ?|La Peintresse|La Sculptrice|La Tisseuse|La Musicienne
-3|Dans quelle ville se déroule « Assassin's Creed Unity » ?|Paris|Londres|Venise|Boston
-3|Quel studio a créé « Another World » en 1991 ?|Delphine Software|Infogrames|Ubisoft|Cryo Interactive
-1|Quel dinosaure vert accompagne Mario ?|Yoshi|Bowser|Toad|Birdo
-1|Quel est le grand méchant à carapace que Mario affronte ?|Bowser|Wario|Ganon|Robotnik
-1|Dans Pokémon, avec quoi capture-t-on les créatures ?|Des Poké Balls|Des filets|Des cages|Des lassos
-1|De quelle couleur est le champignon qui fait grandir Mario ?|Rouge|Bleu|Noir|Violet
-1|Quelle boule rose avale ses ennemis ?|Kirby|Pac-Man|Rondoudou|Yoshi
-1|Que ramasse Sonic en courant ?|Des anneaux|Des pièces|Des bananes|Des diamants
-1|Dans Among Us, comment s'appelle le traître ?|L'imposteur|Le fantôme|Le capitaine|Le pirate||-39
-1|Dans Minecraft, quel outil sert à creuser la pierre ?|La pioche|L'épée|La houe|La canne à pêche
-1|Dans quel jeu 100 joueurs sautent-ils d'un bus volant ?|Fortnite|Minecraft|Rocket League|Splatoon||-39
-1|Quel gorille lance des tonneaux ?|Donkey Kong|Diddy Kong|King Kong|Winston
-2|Quelle entreprise fabrique la Xbox ?|Microsoft|Sony|Nintendo|Sega
-2|Quelle console portable de Nintendo est sortie en 1989 ?|La Game Boy|La DS|La PSP|La Game Gear
-2|Dans quel jeu joue-t-on au football avec des voitures ?|Rocket League|Gran Turismo|Trackmania|Burnout
-2|Comment s'appelle l'épée légendaire de Link ?|Master Sword|Excalibur|Buster Sword|Keyblade
-2|Quel jeu de simulation permet de gérer la vie de petits personnages parlant le simlish ?|Les Sims|Animal Crossing|SimCity|Stardew Valley
-2|Dans « Animal Crossing », quel raton laveur prête de l'argent ?|Tom Nook|Kéké|Marie|Rounard|Rounard, c'est le renard. Un faussaire. Aucun lien de parenté.
-2|Quel chasseur de trésors explore des ruines dans « Uncharted » ?|Nathan Drake|Marcus Fenix|Joel|Ezio
-2|Quel bloc de Tetris permet de faire quatre lignes d'un coup ?|La barre|Le carré|Le T|Le L
-2|Quel mammifère à baskets rouges tourne sur lui-même et casse des caisses ?|Crash Bandicoot|Sonic|Spyro|Rayman
-2|Quel héros sans bras ni jambes a été créé par Michel Ancel ?|Rayman|Globox|Kirby|Mega Man
-2|Quel jeu célèbre faisait grandir un serpent sur les téléphones Nokia ?|Snake|Pong|Arkanoid|Tetris||40+
-3|Dans « Clair Obscur : Expédition 33 », quelle ville habitent les héros ?|Lumière|Midgar|Dunwall|Rapture
-3|Quelle entreprise a créé « Half-Life » et « Portal » ?|Valve|Epic Games|id Software|Blizzard
-3|Dans « Final Fantasy VII », qui est l'ennemi juré de Cloud ?|Sephiroth|Kefka|Kuja|Seymour
-3|Dans « The Last of Us », quel champignon transforme les humains ?|Le cordyceps|L'amanite|Le bolet|La truffe
-3|Quel studio polonais a développé « The Witcher 3 » ?|CD Projekt Red|Techland|11 bit studios|People Can Fly
-3|Quel est le nom du célèbre chasseur de démons de « Devil May Cry » ?|Dante|Vergil|Kratos|Alucard
-3|Dans « Skyrim », quel titre porte le héros ?|L'Enfant de dragon|Le Héraut|Le Champion|Le Sorceleur
-3|Quel micro-ordinateur de Thomson équipait les écoles françaises dans les années 1980 ?|Le TO7|Le ZX81|L'Amiga|Le C64||40+
-3|Comment s'appelle le monde de « Dark Souls » ?|Lordran|Yharnam|Hyrule|Tamriel
+3|Quel jeu de mains occupait déjà les enfants de l'Antiquité avec des os de mouton ?|Les osselets|Les billes|Le mikado|La marelle
+3|Quel jeu de cartes routier demande de parcourir 1 000 kilomètres ?|Le Mille Bornes|Le Monopoly|Le 6 qui prend !|Le Rami

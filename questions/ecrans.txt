@@ -4,57 +4,57 @@
 1|Comment s'appelle le lionceau du « Roi lion » ?|Simba|Scar|Mufasa|Timon
 1|Quelle est la couleur de Shrek ?|Vert|Bleu|Rouge|Violet
 1|Quel animal est Rémy, le cuisinier de « Ratatouille » ?|Un rat|Une souris|Un hamster|Un chat
-1|Quelle arme utilisent les Jedi ?|Le sabre laser|L'arc|La hache|Le marteau
 1|Quel personnage a le nez qui s'allonge quand il ment ?|Pinocchio|Peter Pan|Aladdin|Dumbo
 1|Qui sont les petites créatures jaunes de « Moi, moche et méchant » ?|Les Minions|Les Schtroumpfs|Les Trolls|Les Lutins
 1|Quel super-héros a été mordu par une araignée ?|Spider-Man|Batman|Superman|Iron Man
-2|Qui a réalisé « Interstellar » ?|Christopher Nolan|Ridley Scott|Steven Spielberg|James Cameron
-2|Dans « Matrix », quelle pilule Neo choisit-il ?|La rouge|La bleue|La verte|La blanche
-2|Quel métier exerce Walter White au début de « Breaking Bad » ?|Professeur de chimie|Pharmacien|Avocat|Policier
-2|Qui incarne l'astronaute de « Seul sur Mars » ?|Matt Damon|Matthew McConaughey|Brad Pitt|Tom Hanks
-2|Dans « Game of Thrones », quelle est la devise des Stark ?|L'hiver vient|Feu et sang|Nôtre est la fureur|Je rugis
-2|Quel aliment Mark Watney cultive-t-il dans « Seul sur Mars » ?|Des pommes de terre|Des tomates|Du blé|Des carottes
-2|Dans quel film un parc abrite-t-il des dinosaures clonés ?|Jurassic Park|King Kong|Godzilla|Avatar
-2|Qui a réalisé « Kill Bill » ?|Quentin Tarantino|Martin Scorsese|Tim Burton|David Fincher
-2|Quelle maladie revient en blague récurrente dans les diagnostics de « Dr House » ?|Le lupus|La grippe|La varicelle|Le scorbut
-2|Quel studio a créé « Mon voisin Totoro » ?|Ghibli|Pixar|DreamWorks|Aardman
-3|Dans « Rogue One », que cherche à voler l'équipe de Jyn Erso ?|Les plans de l'Étoile de la mort|Un cristal Kyber géant|Le Faucon Millenium|Un holocron Sith
-3|Comment s'appelle le vaisseau principal des héros de « The Expanse » ?|Le Rossinante|Le Serenity|Le Nostromo|Le Galactica
-3|Dans quelle ville se déroule « Dexter », à l'origine ?|Miami|Los Angeles|New York|Chicago
-3|Quel ordinateur dérape dans « 2001, l'Odyssée de l'espace » ?|HAL 9000|Skynet|Mother|TARS|Dans la version française, il s'appelle CARL 500.
-3|Qui a composé la musique d'« Interstellar » ?|Hans Zimmer|John Williams|Howard Shore|Ennio Morricone
-3|Comment s'appelle le vaisseau du premier « Alien » ?|Le Nostromo|Le Sulaco|Le Prometheus|L'Endurance
-3|Qui a réalisé « Le Voyage dans la Lune » en 1902 ?|Georges Méliès|Louis Lumière|Charlie Chaplin|Abel Gance
-3|Quel réalisateur français a signé « Le Cinquième Élément » ?|Luc Besson|Jean-Pierre Jeunet|Michel Gondry|Mathieu Kassovitz
-3|Dans « Blade Runner », comment appelle-t-on les androïdes ?|Les réplicants|Les synthétiques|Les cylons|Les hôtes
-3|Quel film a reçu l'Oscar du meilleur film à la cérémonie de 2020 ?|Parasite|1917|Joker|Green Book
-1|Quel robot de « Star Wars » est rond, blanc et bleu, et parle en sifflant ?|R2-D2|C-3PO|BB-8|Wall-E
 1|Dans quel film une petite fille nommée Boo effraie-t-elle les monstres ?|Monstres et Cie|Shrek|Cars|Là-haut
 1|Quel est le métier d'Indiana Jones ?|Archéologue|Pompier|Pilote|Cuisinier
-1|Comment s'appelle la sœur d'Elsa dans « La Reine des neiges » ?|Anna|Raiponce|Vaiana|Ariel
 1|Dans « Là-haut », avec quoi la maison s'envole-t-elle ?|Des ballons|Des oiseaux|Une fusée|Des hélices
 1|Quel petit personnage vert et ridé parle à l'envers dans « Star Wars » ?|Yoda|Jabba|Chewbacca|Greedo
 1|Quel panda devient maître de kung-fu ?|Po|Shifu|Baloo|Tigresse
 1|Dans « Vice-versa », de quelle couleur est Colère ?|Rouge|Bleu|Vert|Jaune||-17
 1|Quel est le nom de la sirène de Disney aux cheveux rouges ?|Ariel|Aurore|Jasmine|Belle
-1|Quel superhéros porte un marteau nommé Mjöllnir ?|Thor|Hulk|Captain America|Iron Man
+1|Dans « Maman, j'ai raté l'avion », qui est oublié à la maison ?|Kevin|Oscar|Matilda|Charlie
+1|Quel petit éléphant vole grâce à ses grandes oreilles ?|Dumbo|Babar|Bambi|Horton
+1|Combien de dalmatiens y a-t-il dans le titre du dessin animé de Disney ?|101|99|100|200
+1|Dans « Les Aristochats », quel animal est Duchesse ?|Une chatte|Une souris|Une oie|Une jument|Toujours les chats. Les renards ont pourtant « Rox et Rouky ».
+2|Dans quel film un parc abrite-t-il des dinosaures clonés ?|Jurassic Park|King Kong|Godzilla|Avatar
 2|Qui a réalisé « E.T., l'extra-terrestre » ?|Steven Spielberg|George Lucas|Robert Zemeckis|Ridley Scott
 2|Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ?|La DeLorean|La Mustang|La Coccinelle|La Cadillac
-2|Qui est le père de Luke Skywalker ?|Dark Vador|Obi-Wan Kenobi|Han Solo|L'empereur Palpatine
 2|Dans quel film Leonardo DiCaprio joue-t-il Jack, un passager de troisième classe ?|Titanic|Inception|The Revenant|Aviator
-2|Quel est le nom de la planète des Na'vi dans « Avatar » ?|Pandora|Endor|Arrakis|Naboo
 2|Dans quelle série des élèves de Hawkins affrontent-ils le Démogorgon ?|Stranger Things|Mercredi|Dark|Riverdale||-39
-2|Quelle famille habite au 742 Evergreen Terrace, à Springfield ?|Les Simpson|Les Griffin|Les Pierrafeu|Les Addams
 2|Quel acteur joue le chef d'orchestre de « La Grande Vadrouille » ?|Louis de Funès|Bourvil|Fernandel|Jean Gabin||40+
-2|Dans quelle série le policier en imperméable dit-il toujours « encore une petite question » ?|Columbo|Derrick|Kojak|Maigret||40+
-2|Quel héros bricoleur s'en sort avec un couteau suisse et du chewing-gum ?|MacGyver|Magnum|Mike Hammer|Starsky||40+
-2|Comment s'appelle la voiture qui parle dans « K 2000 » ?|KITT|Herbie|Christine|Bumblebee||40+
-3|Qui a réalisé « 2001, l'Odyssée de l'espace » ?|Stanley Kubrick|Andreï Tarkovski|Ridley Scott|George Lucas
+2|Quel agent secret porte le matricule 007 ?|James Bond|Jason Bourne|Ethan Hunt|Austin Powers
+2|Dans « Bienvenue chez les Ch'tis », où le héros est-il muté ?|À Bergues|À Lille|À Dunkerque|À Calais
+2|Qui joue Driss, l'auxiliaire de vie d'« Intouchables » ?|Omar Sy|Jamel Debbouze|Gad Elmaleh|Kad Merad
+2|Quel personnage du film « Les Visiteurs » est joué par Jean Reno ?|Godefroy de Montmirail|Jacquouille la Fripouille|Jacquard|Edgar
+2|Quel film réunit Popeye, Gigi et Jérôme sur les pistes de ski ?|Les Bronzés font du ski|Les Randonneurs|Camping|Le Père Noël est une ordure
+2|Quel métier exerce Amélie Poulain à Montmartre ?|Serveuse|Fleuriste|Libraire|Couturière
+2|Dans « Astérix et Obélix : Mission Cléopâtre », qui joue Cléopâtre ?|Monica Bellucci|Laetitia Casta|Sophie Marceau|Audrey Tautou
+2|Quel acteur muet porte un chapeau melon, une canne et une petite moustache ?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel
+2|Dans quel film Patrick Swayze apprend-il à danser à Bébé ?|Dirty Dancing|Footloose|Grease|Flashdance
+2|Dans « Forrest Gump », à quoi la mère de Forrest compare-t-elle la vie ?|À une boîte de chocolats|À un long fleuve|À une course|À un bouquet
+2|Dans quelle ville vivent les héros de la série « Friends » ?|New York|Los Angeles|Chicago|Boston
+2|Dans « Le Dîner de cons », comment s'appelle l'invité passionné de maquettes en allumettes ?|François Pignon|Pierre Brochant|Marlène Sasseur|Just Leblanc
+2|Quelle nounou volante arrive avec un parapluie ?|Mary Poppins|Nanny McPhee|Madame Doubtfire|La fée Clochette
+2|Dans quel film Louis de Funès se déguise-t-il en rabbin ?|Les Aventures de Rabbi Jacob|L'Aile ou la Cuisse|La Soupe aux choux|Le Corniaud||40+
+2|Quelle série se passe à l'école Nevermore, avec une fille aux nattes noires ?|Mercredi|Élite|Heartstopper|Gossip Girl||-39
 3|Qui a réalisé « Les Dents de la mer » ?|Steven Spielberg|Brian De Palma|John Carpenter|James Cameron
-3|Dans « Pulp Fiction », comment s'appelle le personnage joué par John Travolta ?|Vincent Vega|Jules Winnfield|Butch Coolidge|Marsellus Wallace
-3|Quel film de Bong Joon-ho se passe dans un train ?|Snowpiercer|Okja|The Host|Memories of Murder
-3|Dans « Inception », quel objet Cobb fait-il tourner ?|Une toupie|Une pièce|Un dé|Une bague
-3|Quel réalisateur a signé « Alien, le huitième passager » ?|Ridley Scott|James Cameron|David Fincher|John Carpenter
-3|Dans « Breaking Bad », quel pseudonyme utilise Walter White ?|Heisenberg|Einstein|Oppenheimer|Fermi
-3|Comment s'appelle le robot humoristique d'« Interstellar » ?|TARS|HAL|Bishop|Gerty
+3|Qui a réalisé « Le Voyage dans la Lune » en 1902 ?|Georges Méliès|Louis Lumière|Charlie Chaplin|Abel Gance
+3|Quel film a reçu l'Oscar du meilleur film à la cérémonie de 2020 ?|Parasite|1917|Joker|Green Book
 3|Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?|Jean-Pierre Jeunet|Luc Besson|Cédric Klapisch|François Ozon
+3|Qui a réalisé « Psychose » et « Les Oiseaux » ?|Alfred Hitchcock|Orson Welles|Billy Wilder|Fritz Lang
+3|Quelle actrice joue la princesse dans « Vacances romaines » ?|Audrey Hepburn|Grace Kelly|Ingrid Bergman|Elizabeth Taylor
+3|Quelle récompense le Festival de Cannes remet-il au meilleur film ?|La Palme d'or|Le Lion d'or|L'Ours d'or|Le César
+3|Quel acteur français a reçu un Oscar pour « The Artist » ?|Jean Dujardin|Gérard Depardieu|Vincent Cassel|Omar Sy
+3|Quelle actrice a reçu un Oscar pour son rôle d'Édith Piaf dans « La Môme » ?|Marion Cotillard|Juliette Binoche|Isabelle Huppert|Audrey Tautou
+3|Quels frères ont organisé la célèbre première séance payante de cinéma à Paris, en 1895 ?|Les frères Lumière|Les frères Montgolfier|Les frères Pathé|Les frères Dardenne
+3|Qui joue Don Vito Corleone dans « Le Parrain » ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan
+3|Quel dessin animé de Disney fut son premier long métrage, en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Cendrillon
+3|Quel studio japonais a produit « Mon voisin Totoro » ?|Ghibli|Toei|Madhouse|Gainax
+3|Dans « Autant en emporte le vent », comment s'appelle l'héroïne ?|Scarlett O'Hara|Melanie Hamilton|Rose DeWitt|Holly Golightly
+3|Dans quel pays se déroule la série « Downton Abbey » ?|L'Angleterre|L'Irlande|Les États-Unis|L'Australie
+3|Qui a composé la musique du film « Le Bon, la Brute et le Truand » ?|Ennio Morricone|Nino Rota|Vladimir Cosma|John Williams
+3|Quel réalisateur a signé « Jean de Florette » en 1986 ?|Claude Berri|Yves Robert|Marcel Pagnol|Claude Sautet||40+
+3|Dans « Les Tontons flingueurs », qui joue Fernand Naudin ?|Lino Ventura|Bernard Blier|Jean Gabin|Francis Blanche||40+
+3|Quelle comédie musicale fait chanter à Gene Kelly une averse mémorable ?|Chantons sous la pluie|Un Américain à Paris|West Side Story|Le Magicien d'Oz

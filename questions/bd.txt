@@ -8,53 +8,53 @@
 1|Quelle éponge vit dans un ananas sous la mer ?|Bob l'éponge|Patrick|Carlo|Sandy
 1|Qui poursuit toujours la souris Jerry ?|Tom|Titi|Garfield|Pluto
 1|Combien y a-t-il de frères Dalton face à Lucky Luke ?|4|2|3|6
-2|Quel capitaine crie « Mille sabords ! » ?|Haddock|Crochet|Nemo|Achab
-2|Dans « Dragon Ball », combien faut-il réunir de boules de cristal ?|7|5|9|12
-2|Quel est le rêve de Luffy dans « One Piece » ?|Devenir le roi des pirates|Devenir Hokage|Devenir samouraï|Devenir empereur du Japon
-2|Dans « Bleach », comment s'appelle le héros aux cheveux orange ?|Ichigo Kurosaki|Naruto Uzumaki|Light Yagami|Eren Jäger
-2|Qui a créé Tintin ?|Hergé|Franquin|Uderzo|Peyo
-2|Dans « Rick et Morty », quel est le lien entre Rick et Morty ?|Grand-père et petit-fils|Père et fils|Frères|Oncle et neveu
-2|Qui a créé Gaston Lagaffe ?|André Franquin|Morris|Peyo|Hergé
-2|Dans « Death Note », de quoi se sert Light ?|D'un carnet|D'un sabre|D'un miroir|D'une bague
-2|Dans quel sens lit-on un manga japonais ?|De droite à gauche|De gauche à droite|De bas en haut|En diagonale
-2|Comment s'appelle le barde du village d'Astérix ?|Assurancetourix|Ordralfabétix|Cétautomatix|Agecanonix
-3|De quoi s'occupe l'équipage de « Planetes » ?|Des débris spatiaux|De mines sur Mars|De fret militaire|De terraformation
-3|Dans « Basilisk », quels clans de ninjas s'affrontent ?|Kôga et Iga|Uchiha et Senju|Taira et Minamoto|Fûma et Hattori
-3|Qui a dessiné « Akira » ?|Katsuhiro Ōtomo|Akira Toriyama|Masamune Shirow|Osamu Tezuka
-3|Quel dessinateur signait « Arzach » ?|Moebius|Druillet|Bilal|Tardi
-3|Qui a écrit et dessiné « Maus » ?|Art Spiegelman|Will Eisner|Alan Moore|Frank Miller
-3|Dans « Bleach », comment s'appelle le sabre d'un Shinigami ?|Un zanpakutō|Un shuriken|Un kunai|Un katana maudit
-3|Dans quel album Tintin marche-t-il sur la Lune ?|On a marché sur la Lune|Objectif Lune|L'Étoile mystérieuse|Vol 714 pour Sydney
-3|Quel mangaka est surnommé le « dieu du manga » ?|Osamu Tezuka|Eiichirō Oda|Gō Nagai|Naoki Urasawa
-3|Comment appelle-t-on l'espace vide entre deux cases de BD ?|La gouttière|La marge|Le phylactère|Le cartouche
-3|Quel est le nom savant de la bulle de BD ?|Le phylactère|Le cartouche|La gouttière|L'encart
-1|Quel est le métier de Tintin ?|Reporter|Policier|Médecin|Pilote
 1|Que porte toujours Obélix sur son dos ?|Un menhir|Un sanglier|Un tonneau|Un bouclier
-1|Quel est le chien d'Obélix ?|Idéfix|Milou|Rantanplan|Bill
 1|Qui veut attraper les Schtroumpfs ?|Gargamel|Rastapopoulos|Joe Dalton|Olrik
-1|Comment s'appelle le cheval de Lucky Luke ?|Jolly Jumper|Tornado|Petit Tonnerre|Rossinante
-1|Quel savant distrait est l'ami de Tintin ?|Tournesol|Mortimer|Champignac|Septimus
 1|Quel garçon à la grande mèche blonde dit souvent « Tchô ! » ?|Titeuf|Cédric|Kid Paddle|Boule
 1|Quel canard riche se baigne dans ses pièces ?|Picsou|Donald|Daffy|Gontran
 1|Quel est le nom de l'amoureuse de Mickey ?|Minnie|Daisy|Clarabelle|Betty
 1|Que mange Popeye pour devenir fort ?|Des épinards|Des carottes|Du chocolat|Du fromage
-2|Dans « Naruto », quel animal géant est scellé en Naruto ?|Un renard à neuf queues|Un dragon|Un crapaud|Un loup|Un renard. Le meilleur choix, évidemment.
-2|Comment s'appelle le héros de « Dragon Ball » à la queue de singe ?|Son Goku|Vegeta|Krilin|Yamcha
+1|Quel animal est Peppa ?|Un cochon|Un lapin|Un mouton|Un chien
+1|Quels chiots secouristes accompagnent le jeune Ryder ?|La Pat' Patrouille|Les 101 Dalmatiens|Les Bisounours|Les Octonauts
+1|Quel lapin demande toujours « Quoi d'neuf, docteur ? » ?|Bugs Bunny|Roger Rabbit|Pan-Pan|Jeannot
+1|Dans « Miraculous », en quel insecte Marinette se transforme-t-elle ?|Une coccinelle|Une abeille|Un papillon|Une libellule||-39
+2|Quel capitaine crie « Mille sabords ! » ?|Haddock|Crochet|Nemo|Achab
+2|Qui a créé Tintin ?|Hergé|Franquin|Uderzo|Peyo
+2|Qui a créé les Schtroumpfs ?|Peyo|Morris|Hergé|Roba
+2|Quelle famille habite Springfield ?|Les Simpson|Les Griffin|Les Pierrafeu|Les Barbapapa
+2|Comment s'appelle le barde du village d'Astérix ?|Assurancetourix|Ordralfabétix|Cétautomatix|Agecanonix
 2|Quel est le vrai nom de Batman ?|Bruce Wayne|Clark Kent|Peter Parker|Tony Stark
-2|De quelle planète vient Superman ?|Krypton|Mars|Namek|Tatooine
-2|Comment s'appelle le château du capitaine Haddock ?|Moulinsart|Cheverny|Champignac|Kiltoch
-2|Quel dessinateur a créé Lucky Luke ?|Morris|Franquin|Uderzo|Hergé
-2|Quel garçon de « My Hero Academia » hérite du One For All ?|Izuku Midoriya|Katsuki Bakugo|Shoto Todoroki|Tenya Iida||-39
-2|Quel manga raconte la lutte contre les Titans derrière des murs ?|L'Attaque des Titans|Demon Slayer|Tokyo Ghoul|Fairy Tail||-39
-2|Dans « Les Chevaliers du Zodiaque », de quelle constellation est Seiya ?|Pégase|Le Dragon|Le Cygne|Andromède||40+
-2|Comment s'appelle le capitaine corsaire de l'espace au manteau noir ?|Albator|Goldorak|Cobra|Capitaine Flam||40+
+2|De quelle planète vient Superman ?|Krypton|Mars|Pluton|Saturne
+2|Comment s'appelle le château du capitaine Haddock ?|Moulinsart|Cheverny|Champignac|Chambord
+2|Quel employé de bureau de Franquin est le roi de la sieste et des gaffes ?|Gaston Lagaffe|Achille Talon|Spirou|Fantasio
+2|Dans quel pays est né le manga ?|Le Japon|La Chine|La Corée du Sud|La Thaïlande
+2|Combien de boules de cristal faut-il réunir dans « Dragon Ball » ?|7|5|9|12
+2|Quel est le rêve de Luffy dans « One Piece » ?|Devenir le roi des pirates|Devenir président|Devenir samouraï|Devenir cuisinier||-39
 2|Qui pilote Goldorak ?|Actarus|Alcor|Albator|Procyon||40+
+2|Quel petit ours chanteur était la vedette d'une émission des années 1970 ?|Colargol|Nounours|Winnie|Paddington||40+
+2|Quelle famille colorée change de forme à volonté ?|Les Barbapapa|Les Moomins|Les Télétubbies|Les Bisounours
+2|Quel chien bête accompagne parfois Lucky Luke ?|Rantanplan|Idéfix|Milou|Pluto
+2|Quelle Bretonne en robe verte est une pionnière de la BD française ?|Bécassine|Fifi Brindacier|Yoko Tsuno|Natacha
+2|Comment s'appellent les deux policiers moustachus de « Tintin » ?|Dupond et Dupont|Tif et Tondu|Blake et Mortimer|Quick et Flupke
+2|Quelle orpheline vit dans les montagnes suisses avec son grand-père ?|Heidi|Candy|Rémi|Princesse Sarah
+2|Dans « Scooby-Doo », comment s'appelle le maître affamé du chien ?|Sammy|Fred|Hector|Gaspard
+2|Quel oiseau file dans le désert en échappant au Coyote ?|Bip Bip|Titi|Daffy|Woody Woodpecker
+3|Comment appelle-t-on l'espace vide entre deux cases de BD ?|La gouttière|La marge|Le phylactère|Le cartouche
+3|Quel est le nom savant de la bulle de BD ?|Le phylactère|Le cartouche|La gouttière|L'encart
+3|Qui a écrit et dessiné « Maus » ?|Art Spiegelman|Will Eisner|Alan Moore|Frank Miller
 3|Qui a créé Corto Maltese ?|Hugo Pratt|Milo Manara|Hermann|Jacques Tardi
-3|Qui a scénarisé « Watchmen » ?|Alan Moore|Frank Miller|Neil Gaiman|Grant Morrison
 3|Quel dessinateur a créé Blake et Mortimer ?|Edgar P. Jacobs|Jacques Martin|Hergé|Bob de Moor
-3|Qui a dessiné « La Trilogie Nikopol » ?|Enki Bilal|Moebius|Philippe Druillet|Jean-Claude Mézières
-3|Quel festival de BD se tient chaque année en Charente ?|Celui d'Angoulême|Celui de Saint-Malo|Celui de Blois|Celui de Lyon
-3|Qui dessine « Valérian et Laureline » ?|Jean-Claude Mézières|Enki Bilal|Moebius|François Schuiten
-3|Quel chat philosophe a été créé par Philippe Geluck ?|Le Chat|Garfield|Fritz|Blacksad
-3|Quel détective félin a été créé par Canales et Guarnido ?|Blacksad|Canardo|Fritz the Cat|Chaminou
-3|Dans « Bleach », comment s'appelle la dimension où vivent les Shinigami ?|La Soul Society|Le Hueco Mundo|Le Makai|Karakura
+3|Quelle ville de Charente est connue pour son festival de BD ?|Angoulême|Cognac|Saint-Malo|Blois
+3|Qui a créé Le Chat, ce félin philosophe en costume ?|Philippe Geluck|Joann Sfar|Zep|Jean Roba
+3|Quel dessinateur a créé Lucky Luke ?|Morris|Franquin|Uderzo|Peyo
+3|Qui dessinait les albums d'Astérix écrits par Goscinny ?|Albert Uderzo|Jean Tabary|Sempé|Morris
+3|Quel vizir veut devenir calife à la place du calife ?|Iznogoud|Jafar|Haroun el Poussah|Olrik
+3|Qui a écrit et dessiné « Persepolis » ?|Marjane Satrapi|Pénélope Bagieu|Claire Bretécher|Catherine Meurisse
+3|Quelle dessinatrice a créé Agrippine et Les Frustrés ?|Claire Bretécher|Florence Cestac|Marjane Satrapi|Chantal Montellier
+3|Dans quel journal des années 1960 lisait-on Astérix et Achille Talon ?|Pilote|Le Journal de Mickey|Fluide glacial|Pif Gadget
+3|Quel petit Sioux créé par Derib et Job a pour cheval Petit Tonnerre ?|Yakari|Oumpah-Pah|Petit-Renard|Buddy Longway
+3|Dans quel pays Tintin rencontre-t-il le Yéti ?|Le Tibet|Le Népal|La Mongolie|Le Pérou
+3|De quel pays viennent Hergé, Franquin et Peyo ?|La Belgique|La France|La Suisse|Le Luxembourg
+3|Comment s'appelle la cantatrice qui poursuit le capitaine Haddock ?|Bianca Castafiore|Maria Callas|Falbala|Irma
+3|Dans « Mafalda », de quel pays vient la petite fille qui déteste la soupe ?|L'Argentine|L'Espagne|Le Mexique|L'Italie
+3|Quel animal jaune à la queue immense Franquin a-t-il inventé ?|Le Marsupilami|Le Schtroumpfeur|Le Gaffophone|Le Fantacoptère

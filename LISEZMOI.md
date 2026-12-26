@@ -29,6 +29,7 @@ Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqu
 
 ## Modifier le jeu
 - **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 1 facile, 2 moyen, 3 difficile. Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
+  Quinze thèmes de 60 questions. Le contenu vise une tablée familiale : culture populaire de toutes les générations, vie quotidienne, France ; éviter les sujets de spécialistes.
 - **Règles, cartes, points, durées, répliques du renard** : `js/config.js`.
 - **Sons** : les bruitages et la musique sont fabriqués par le code dans `js/audio.js`. Le public vient de vrais enregistrements CC0, dans `sons/` (origines dans `sons/SOURCES.md`). Pour en changer un, remplace le MP3 en gardant son nom.
 

@@ -8,26 +8,6 @@
 1|Sur quel continent vivent les lions sauvages en grand nombre ?|L'Afrique|L'Europe|L'Océanie|L'Antarctique
 1|Quel fleuve traverse Paris ?|La Seine|La Loire|Le Rhône|La Garonne
 1|Quelle est la capitale de l'Italie ?|Rome|Venise|Milan|Naples
-2|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
-2|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne
-2|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Malte|Andorre
-2|Dans quelle ville se trouve la Sagrada Família ?|Barcelone|Madrid|Lisbonne|Florence
-2|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
-2|Quel désert couvre une grande partie du nord de l'Afrique ?|Le Sahara|Le Gobi|L'Atacama|Le Kalahari
-2|Quel pays a une feuille d'érable sur son drapeau ?|Le Canada|La Norvège|Le Liban|La Suisse
-2|Quelle mer borde Marseille ?|La Méditerranée|La Manche|La mer du Nord|La mer Noire
-2|Dans quel pays se trouve le Machu Picchu ?|Le Pérou|Le Mexique|Le Chili|La Colombie
-2|Quel est le plus vaste pays du monde ?|La Russie|Le Canada|La Chine|Les États-Unis
-3|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Hamilton
-3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Victoria|Le lac Supérieur|Le lac Titicaca
-3|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
-3|Quel détroit sépare l'Espagne du Maroc ?|Gibraltar|Le Bosphore|Béring|Ormuz
-3|De quel pays Reykjavik est-elle la capitale ?|L'Islande|La Finlande|Le Groenland|L'Estonie
-3|Quel pays d'Afrique s'appelait autrefois l'Abyssinie ?|L'Éthiopie|Le Soudan|Le Kenya|La Somalie
-3|Quel est le chef-lieu du département du Cantal ?|Aurillac|Saint-Flour|Rodez|Mende
-3|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
-3|Sur quelle île se trouve le volcan Etna ?|La Sicile|La Sardaigne|La Crète|La Corse
-3|Quel pays possède la ville de Tombouctou ?|Le Mali|Le Niger|Le Tchad|Le Sénégal
 1|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Hambourg|Vienne
 1|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Dublin|Liverpool
 1|Quelle est la plus haute montagne de France ?|Le mont Blanc|Le mont Ventoux|Le puy de Dôme|Le Canigou
@@ -38,6 +18,16 @@
 1|Dans quelle direction le soleil se lève-t-il ?|À l'est|À l'ouest|Au nord|Au sud
 1|Quel pays a la forme d'un hexagone ?|La France|L'Italie|Le Japon|Le Chili
 1|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Madrid|Faro
+2|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+2|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne
+2|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Malte|Andorre
+2|Dans quelle ville se trouve la Sagrada Família ?|Barcelone|Madrid|Lisbonne|Florence
+2|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+2|Quel désert couvre une grande partie du nord de l'Afrique ?|Le Sahara|Le Gobi|L'Atacama|Le Kalahari
+2|Quel pays a une feuille d'érable sur son drapeau ?|Le Canada|La Norvège|Le Liban|La Suisse
+2|Quelle mer borde Marseille ?|La Méditerranée|La Manche|La mer du Nord|La mer Noire
+2|Dans quel pays se trouve le Machu Picchu ?|Le Pérou|Le Mexique|Le Chili|La Colombie
+2|Quel est le plus vaste pays du monde ?|La Russie|Le Canada|La Chine|Les États-Unis
 2|Quelle est la capitale de la Grèce ?|Athènes|Sparte|Corinthe|Salonique
 2|Quelle est la capitale du Japon ?|Tokyo|Kyoto|Osaka|Séoul
 2|Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès
@@ -48,6 +38,14 @@
 2|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges
 2|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|L'Iran|La Turquie
 2|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Sardaigne|La Corse|La Crète
+3|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Hamilton
+3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Victoria|Le lac Supérieur|Le lac Titicaca
+3|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
+3|Quel détroit sépare l'Espagne du Maroc ?|Gibraltar|Le Bosphore|Béring|Ormuz
+3|De quel pays Reykjavik est-elle la capitale ?|L'Islande|La Finlande|Le Groenland|L'Estonie
+3|Quel pays d'Afrique s'appelait autrefois l'Abyssinie ?|L'Éthiopie|Le Soudan|Le Kenya|La Somalie
+3|Quel est le chef-lieu du département du Cantal ?|Aurillac|Saint-Flour|Rodez|Mende
+3|Sur quelle île se trouve le volcan Etna ?|La Sicile|La Sardaigne|La Crète|La Corse
 3|Quelle est la capitale du Sénégal ?|Dakar|Bamako|Abidjan|Conakry
 3|Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Bangkok|Phnom Penh
 3|Quelle est la capitale de la Croatie ?|Zagreb|Split|Ljubljana|Belgrade
@@ -57,4 +55,6 @@
 3|Dans quel pays se trouve le Kilimandjaro ?|La Tanzanie|Le Kenya|L'Éthiopie|L'Ouganda
 3|Quelle ville est la préfecture du Finistère ?|Quimper|Brest|Vannes|Saint-Brieuc
 3|Quel désert est considéré comme l'un des plus secs du monde, au Chili ?|L'Atacama|Le Gobi|Le Namib|Le Néguev
-3|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Bichkek|Lhassa
+3|Quelle est la capitale de l'Argentine ?|Buenos Aires|Montevideo|Santiago|Lima
+3|Quel canal relie la mer Rouge à la Méditerranée ?|Le canal de Suez|Le canal de Panama|Le canal de Corinthe|Le canal du Midi
+3|Quelle île française est surnommée l'île de Beauté ?|La Corse|La Martinique|Belle-Île|La Réunion

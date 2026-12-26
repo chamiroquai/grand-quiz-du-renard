@@ -6,55 +6,55 @@
 1|Quel garçon ne veut pas grandir ?|Peter Pan|Pinocchio|Oliver Twist|Mowgli
 1|En quoi est faite la maison de la sorcière de Hansel et Gretel ?|En friandises|En paille|En briques|En glace
 1|Dans la fable, que tient le corbeau dans son bec ?|Un fromage|Une noisette|Un poisson|Une pomme
-1|Qui a écrit les fables « Le Corbeau et le Renard » et « La Cigale et la Fourmi » ?|Jean de La Fontaine|Charles Perrault|Molière|Victor Hugo
+1|Qui a écrit « Le Corbeau et le Renard » ?|Jean de La Fontaine|Charles Perrault|Molière|Victor Hugo
 1|Combien de nains vivent avec Blanche-Neige ?|7|6|8|5
-2|Qui a écrit « Le Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Philip Pullman
-2|Qui a écrit « Les Fourmis » ?|Bernard Werber|René Barjavel|Pierre Bordage|Maxime Chattam
-2|Quel clown terrifiant hante « Ça » de Stephen King ?|Grippe-Sou|Bozo|Le Joker|Pierrot|Pennywise en version originale.
-2|Qui a écrit « Vingt Mille Lieues sous les mers » ?|Jules Verne|Alexandre Dumas|Émile Zola|H. G. Wells
-2|Dans « Fahrenheit 451 », que brûlent les pompiers ?|Les livres|Les maisons vides|Les forêts|Les voitures
-2|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|Isaac Asimov
-2|Dans « Les Misérables », comment s'appelle le gamin de Paris ?|Gavroche|Marius|Cosette|Javert
-2|Quel détective habite au 221B Baker Street ?|Sherlock Holmes|Hercule Poirot|Arsène Lupin|Maigret
-2|Dans quel hôtel se déroule « Shining » ?|L'Overlook|Le Bates Motel|Le Grand Budapest|Le Continental
-2|Quel roman raconte la traque d'une baleine blanche ?|Moby Dick|Robinson Crusoé|L'Île au trésor|Le Vieil Homme et la Mer
-3|Qui a écrit « La Horde du Contrevent » ?|Alain Damasio|Bernard Werber|Pierre Bottero|Serge Brussolo
-3|Qui a écrit « La Nuit des temps » ?|René Barjavel|Pierre Boulle|Jules Verne|Robert Merle
-3|Qui a écrit « La Planète des singes » ?|Pierre Boulle|René Barjavel|Philip K. Dick|Ray Bradbury
-3|Quel est le vrai nom de Gollum ?|Sméagol|Déagol|Gríma|Bilbon
-3|Qui a écrit « Fondation » ?|Isaac Asimov|Frank Herbert|Arthur C. Clarke|Dan Simmons
-3|Comment s'appelle la planète des sables dans « Dune » ?|Arrakis|Caladan|Giedi Prime|Trantor
-3|Dans « La Horde du Contrevent », contre quoi la Horde avance-t-elle ?|Le vent|La marée|La nuit|Une armée
-3|Qui a écrit « Frankenstein » ?|Mary Shelley|Bram Stoker|Edgar Allan Poe|Emily Brontë
-3|Sous quel pseudonyme Stephen King a-t-il publié plusieurs romans ?|Richard Bachman|Robert Galbraith|Émile Ajar|Peter Straub
-3|Dans quelle ville fictive du Maine Stephen King situe-t-il « Ça » ?|Derry|Castle Rock|Jerusalem's Lot|Haven
-1|Quel petit garçon part en vacances et à l'école sous la plume de Goscinny ?|Le Petit Nicolas|Le Petit Prince|Oliver Twist|Tom Sawyer
+1|Quel petit écolier est né sous la plume de Goscinny et le crayon de Sempé ?|Le Petit Nicolas|Le Petit Prince|Oliver Twist|Tom Sawyer
 1|Qui vit dans la jungle avec Baloo et Bagheera ?|Mowgli|Tarzan|Robinson|Peter Pan
 1|Combien de petits cochons construisent une maison ?|3|2|4|7
-1|Que doit éviter de toucher la Belle au bois dormant ?|Un fuseau|Une pomme|Une rose|Un miroir
-1|Quel chat rusé porte des bottes ?|Le Chat botté|Le chat du Cheshire|Azraël|Grosminet
+1|Quel animal porte des bottes dans un conte de Perrault ?|Un chat|Un loup|Un âne|Un renard|Un chat, évidemment. Le renard aurait pourtant eu fière allure.
 1|Quel meilleur ami de Harry Potter a les cheveux roux ?|Ron|Drago|Neville|Seamus
-1|Qui sème des cailloux pour retrouver son chemin ?|Le Petit Poucet|Hansel seul|Boucle d'or|Pinocchio
+1|Qui sème des cailloux pour retrouver son chemin ?|Le Petit Poucet|Le Petit Chaperon rouge|Boucle d'or|Pinocchio
 1|Dans quel pays Alice tombe-t-elle en suivant un lapin ?|Le Pays des merveilles|Le Pays imaginaire|Narnia|Le Pays d'Oz
 1|Quel ours en peluche adore le miel ?|Winnie l'ourson|Paddington|Petit Ours Brun|Baloo|Paddington, lui, préfère la marmelade.
 1|Dans la fable, qui gagne la course contre le lièvre ?|La tortue|L'escargot|Le renard|Le hérisson
+1|Chez quels animaux Boucle d'or entre-t-elle sans permission ?|Les trois ours|Les trois loups|Les sept chevreaux|Les deux renards
+2|Qui a écrit « Vingt Mille Lieues sous les mers » ?|Jules Verne|Alexandre Dumas|Émile Zola|H. G. Wells
+2|Dans « Les Misérables », comment s'appelle le gamin de Paris ?|Gavroche|Marius|Enjolras|Javert
+2|Quel détective habite au 221B Baker Street ?|Sherlock Holmes|Hercule Poirot|Arsène Lupin|Maigret
+2|Quel roman raconte la traque d'une baleine blanche ?|Moby Dick|Robinson Crusoé|L'Île au trésor|Le Vieil Homme et la Mer
 2|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Gustave Flaubert|Honoré de Balzac
 2|Qui a écrit la série « Harry Potter » ?|J. K. Rowling|Roald Dahl|Philip Pullman|Suzanne Collins
 2|Qui a écrit « Charlie et la chocolaterie » ?|Roald Dahl|Lewis Carroll|J. M. Barrie|C. S. Lewis
-2|Quel objet Frodon doit-il détruire ?|Un anneau|Une épée|Une couronne|Un livre
 2|Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry|Marcel Pagnol|Jules Verne|Jacques Prévert
 2|Dans « Hunger Games », comment s'appelle l'héroïne ?|Katniss Everdeen|Tris Prior|Bella Swan|Hermione Granger||-39
 2|Qui a créé Hercule Poirot ?|Agatha Christie|Arthur Conan Doyle|Georges Simenon|Mary Higgins Clark
 2|Qui a écrit « Le Malade imaginaire » ?|Molière|Racine|Corneille|Marivaux
 2|Quel gentleman cambrioleur a été créé par Maurice Leblanc ?|Arsène Lupin|Fantômas|Rouletabille|Zorro
-2|Quelle collection de livres pour enfants racontait les aventures de Claude, Dagobert et leurs cousins ?|Le Club des cinq|Les Six Compagnons|Fantômette|Alice||40+
-2|Dans le roman de Stephen King, qu'est-ce que Christine ?|Une voiture possédée|Une infirmière|Une chienne enragée|Une poupée
+2|Dans quelle série de livres trouve-t-on Claude, François, Mick, Annie et le chien Dagobert ?|Le Club des cinq|Les Six Compagnons|Fantômette|Alice||40+
+2|Qui a créé le commissaire Maigret ?|Georges Simenon|Agatha Christie|Fred Vargas|Frédéric Dard
+2|Dans quelle ville italienne vivent Roméo et Juliette ?|Vérone|Venise|Rome|Florence
+2|Quel héros au grand nez aime en secret sa cousine Roxane ?|Cyrano de Bergerac|D'Artagnan|Don Juan|Quasimodo
+2|Qui a écrit « La Gloire de mon père » ?|Marcel Pagnol|Jean Giono|Alphonse Daudet|Maurice Genevoix
+2|Qui a écrit « Les Lettres de mon moulin » ?|Alphonse Daudet|Marcel Pagnol|Émile Zola|George Sand
+2|Quel bossu sonne les cloches de Notre-Dame de Paris ?|Quasimodo|Frollo|Phœbus|Gringoire
+2|Quel naufragé rencontre Vendredi sur son île ?|Robinson Crusoé|Gulliver|Sindbad|Le capitaine Nemo
+2|Quel chevalier espagnol se bat contre des moulins à vent ?|Don Quichotte|Le Cid|Zorro|Lancelot
+3|Qui a écrit « Frankenstein » ?|Mary Shelley|Bram Stoker|Edgar Allan Poe|Emily Brontë
 3|Qui a écrit « L'Étranger » ?|Albert Camus|Jean-Paul Sartre|André Gide|Boris Vian
-3|Qui a écrit « Le Meilleur des mondes » ?|Aldous Huxley|George Orwell|Ray Bradbury|H. G. Wells
 3|Qui a écrit « Madame Bovary » ?|Gustave Flaubert|Stendhal|Guy de Maupassant|Émile Zola
-3|Dans quel roman de Barjavel l'électricité disparaît-elle ?|Ravage|La Nuit des temps|Le Grand Secret|L'Enchanteur
-3|Dans « Misery » de Stephen King, comment s'appelle l'infirmière ?|Annie Wilkes|Carrie White|Wendy Torrance|Beverly Marsh
-3|Quel est le premier tome du cycle des Thanatonautes ?|Les Thanatonautes|L'Empire des anges|Nous les dieux|Le Papillon des étoiles
-3|Qui a écrit « Hypérion » ?|Dan Simmons|Isaac Asimov|Iain M. Banks|Frank Herbert
-3|Qui a écrit « Le Trône de fer » ?|George R. R. Martin|Robin Hobb|J. R. R. Tolkien|Terry Pratchett
-3|Quel écrivain a inventé Cthulhu ?|H. P. Lovecraft|Edgar Allan Poe|Bram Stoker|Robert E. Howard
+3|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|Isaac Asimov
+3|Qui a écrit « Bonjour tristesse » à dix-huit ans ?|Françoise Sagan|Marguerite Duras|Colette|Simone de Beauvoir
+3|Quel prix littéraire français est remis chez Drouant à l'automne ?|Le prix Goncourt|Le prix Femina|Le prix Médicis|Le Grand prix du roman
+3|Qui a écrit « Germinal » ?|Émile Zola|Victor Hugo|Honoré de Balzac|Jules Vallès
+3|Qui a écrit « Les Fleurs du mal » ?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Stéphane Mallarmé
+3|Qui a écrit « Orgueil et Préjugés » ?|Jane Austen|Charlotte Brontë|Virginia Woolf|Agatha Christie
+3|Quel gâteau rappelle son enfance au narrateur de Marcel Proust ?|La madeleine|Le financier|Le macaron|La brioche
+3|Qui a écrit « Le Deuxième Sexe » ?|Simone de Beauvoir|Marguerite Yourcenar|Colette|George Sand
+3|Qui a écrit « L'Odyssée » selon la tradition ?|Homère|Virgile|Sophocle|Platon
+3|Qui a écrit « L'Élégance du hérisson » ?|Muriel Barbery|Anna Gavalda|Amélie Nothomb|Katherine Pancol
+3|Quelle romancière belge a écrit « Stupeur et Tremblements » ?|Amélie Nothomb|Fred Vargas|Anna Gavalda|Delphine de Vigan
+3|Quel poète a écrit le recueil « Paroles » ?|Jacques Prévert|Paul Éluard|Louis Aragon|Robert Desnos
+3|Quel surnom porte Edmond Dantès après son évasion ?|Le comte de Monte-Cristo|Le Bossu|Le Masque de fer|Le Capitan
+3|Qui est l'auteur du « Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Philip Pullman
+3|Quel roman d'Umberto Eco se passe dans une abbaye ?|Le Nom de la rose|Da Vinci Code|Les Piliers de la terre|Le Parfum
+3|Dans quel roman Phileas Fogg parie-t-il qu'il sera rentré à temps ?|Le Tour du monde en 80 jours|Michel Strogoff|L'Île mystérieuse|Cinq semaines en ballon

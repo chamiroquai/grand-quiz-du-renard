@@ -1,0 +1,60 @@
+1|Que cherche-t-on dans le jardin à Pâques ?|Des œufs en chocolat|Des citrouilles|Des sapins|Des crêpes
+1|Que met-on sous le sapin de Noël ?|Des cadeaux|Des chaussettes sales|Des parapluies|Des valises
+1|Quelle fête se célèbre déguisé le 31 octobre ?|Halloween|Pâques|La Chandeleur|La fête des Mères
+1|Qui passe chercher la dent sous l'oreiller en France ?|La petite souris|Le Père Noël|Le lapin de Pâques|Le marchand de sable
+1|À quelle couleur du feu les voitures doivent-elles s'arrêter ?|Rouge|Vert|Bleu|Blanc
+1|Combien de jours compte une semaine ?|7|5|6|10
+1|Combien de minutes y a-t-il dans une heure ?|60|100|50|24
+1|Avec quoi se brosse-t-on les dents ?|Une brosse et du dentifrice|Un peigne et du gel|Une éponge et du savon|Un gant de toilette
+1|Quel appareil garde les aliments au froid ?|Le réfrigérateur|Le four|Le grille-pain|Le micro-ondes
+1|Quel mois vient juste après juillet ?|Août|Juin|Septembre|Octobre
+1|Quelle blague colle-t-on dans le dos le 1er avril ?|Un poisson|Un cœur|Une étoile|Un trèfle
+1|Quelle fleur porte bonheur le 1er mai ?|Le muguet|La rose|Le tournesol|La tulipe
+1|Combien de saisons y a-t-il dans l'année en France ?|4|2|3|6
+1|Où jette-t-on une bouteille en verre vide ?|Dans le conteneur à verre|Dans l'évier|Dans la boîte aux lettres|Dans le compost
+1|Quel objet protège de la pluie ?|Le parapluie|L'éventail|Le parasol|Le cerf-volant
+1|Quelle fête célèbre les amoureux ?|La Saint-Valentin|La Saint-Nicolas|Mardi gras|La Toussaint
+1|Combien de centimes y a-t-il dans un euro ?|100|10|50|1 000
+1|Quel jour de la semaine suit le mercredi ?|Jeudi|Mardi|Vendredi|Samedi
+1|Quel métier éteint les incendies ?|Pompier|Facteur|Boulanger|Coiffeur
+1|Qui distribue le courrier ?|Le facteur|Le plombier|Le jardinier|Le libraire
+2|Quel numéro appelle-t-on pour les urgences dans toute l'Europe ?|Le 112|Le 911|Le 118|Le 100
+2|Quel numéro joint les pompiers en France ?|Le 18|Le 15|Le 17|Le 12
+2|Quel numéro joint le SAMU en France ?|Le 15|Le 18|Le 17|Le 16
+2|Combien de jours compte une année bissextile ?|366|365|364|360
+2|Que fait-on des montres au passage à l'heure d'été ?|On avance d'une heure|On recule d'une heure|On avance de deux heures|On ne touche à rien
+2|Quelles noces fête-t-on après cinquante ans de mariage ?|Les noces d'or|Les noces d'argent|Les noces de diamant|Les noces de coton
+2|Quelle est la vitesse maximale par temps sec sur autoroute en France ?|130 km/h|110 km/h|120 km/h|150 km/h
+2|Quel produit de cuisine enlève le calcaire d'une bouilloire ?|Le vinaigre blanc|L'huile|Le sucre|La farine
+2|Quel ustensile sert à égoutter les pâtes ?|La passoire|Le fouet|La louche|Le rouleau
+2|Quelle clé en forme de L accompagne souvent les meubles à monter ?|La clé Allen|La clé à molette|La clé de sol|La clé anglaise
+2|De quel pays vient la marque de meubles IKEA ?|La Suède|Le Danemark|L'Allemagne|La Finlande
+2|Comment dit-on « chocolatine » à Paris ?|Pain au chocolat|Éclair|Pain aux raisins|Croissant|Le renard refuse de prendre parti.
+2|Quel jour tombe la Saint-Sylvestre ?|Le 31 décembre|Le 24 décembre|Le 1er janvier|Le 6 décembre
+2|Combien de grammes y a-t-il dans un kilo ?|1 000|100|500|10 000
+2|Que signifie un triangle de panneau routier bordé de rouge, pointe en haut ?|Un danger|Une interdiction|Une obligation|Un parking
+2|Quel est le signe astrologique d'une personne née le 1er janvier ?|Capricorne|Verseau|Sagittaire|Poissons
+2|Combien de signes compte le zodiaque occidental ?|12|10|7|13
+2|Quel tissu est fabriqué avec la toison du mouton ?|La laine|Le coton|Le lin|La soie
+2|Quel animal fabrique le fil de soie ?|Une chenille|Un ver de terre|Un mouton|Une abeille|On l'appelle « ver à soie », mais c'est bien une chenille.
+2|Quelle appli affiche de courtes vidéos avec un logo en note de musique ?|TikTok|WhatsApp|Waze|Spotify||-39
+2|Sur quel support rembobinait-on un film avant de le rendre au vidéoclub ?|La cassette VHS|Le DVD|Le vinyle|La disquette||40+
+3|Quelles noces fête-t-on après vingt-cinq ans de mariage ?|Les noces d'argent|Les noces de perle|Les noces de bois|Les noces de rubis
+3|À quelle température lave-t-on en général un pull en laine en machine ?|30 °C|60 °C|90 °C|75 °C
+3|Que signifie le sigle « TVA » ?|Taxe sur la valeur ajoutée|Taxe sur les ventes annuelles|Total des valeurs acquises|Tarif de vente autorisé
+3|Quel appareil utilisait-on pour taper « 3615 » ?|Le Minitel|Le télégraphe|Le magnétoscope|Le fax||40+
+3|Quel inventeur suisse a eu l'idée du Velcro après une promenade avec son chien ?|George de Mestral|Henri Nestlé|Hans Wilsdorf|Auguste Piccard
+3|Quelle couturière a popularisé la petite robe noire ?|Coco Chanel|Sonia Rykiel|Jeanne Lanvin|Nina Ricci
+3|De quelle ville de Provence vient un savon célèbre à 72 % d'huile ?|Marseille|Nice|Arles|Avignon
+3|Que mesure-t-on en « pouces » sur un téléviseur ?|La diagonale|La largeur|La hauteur|L'épaisseur
+3|Combien de centimètres mesure un pouce ?|2,54|1,5|3|10
+3|Quelle pierre précieuse est verte ?|L'émeraude|Le rubis|Le saphir|L'améthyste
+3|Quelle fête tombe un jeudi, environ quarante jours après Pâques ?|L'Ascension|La Pentecôte|La Toussaint|L'Assomption
+3|Quel jour fête-t-on l'Épiphanie, traditionnellement ?|Le 6 janvier|Le 2 février|Le 25 décembre|Le 1er novembre
+3|Quelle plante donne le tissu appelé jean ?|Le coton|Le lin|Le chanvre|La laine
+3|Combien d'heures de décalage y a-t-il entre Paris et New York, en général ?|6|3|9|12
+3|Quelle plante aux feuilles à trois folioles porte bonheur quand elle en a quatre ?|Le trèfle|La fougère|Le lierre|L'ortie
+3|Quel parfum de Chanel porte un simple numéro célèbre ?|Le N° 5|Le N° 7|Le N° 1|Le N° 12
+3|Quel arbre donne les glands ?|Le chêne|Le hêtre|Le marronnier|Le bouleau
+3|Que fait-on quand on « pend la crémaillère » ?|On fête son nouveau logement|On étend le linge|On change les rideaux|On répare le toit
+3|Quel arbre donne les marrons glacés ?|Le châtaignier|Le marronnier d'Inde|Le noyer|Le noisetier|Les marrons du marronnier d'Inde sont toxiques.
