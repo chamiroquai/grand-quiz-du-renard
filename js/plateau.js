@@ -2,7 +2,7 @@
 import { TITRE, THEMES, AVATARS, CARTES, EQUIPES, PROFILS, POINTS, DIFFICULTES, LONGUEURS, JOUEURS_MAX, RYTHMES, TYPES } from './config.js';
 import { Jeu, lireQuestions } from './engine.js';
 import { Salle, nouveauCode } from './net.js';
-import { jouer, foule, preparerFoule, ambiance, reveiller, couper, muet, baisser } from './audio.js';
+import { jouer, publicFait, chargerPublic, ambiance, reveiller, couper, muet, baisser } from './audio.js';
 import * as V from './voix.js';
 import { esc, LETTRE, nb, dessin, poser, stock, surDessin } from './ui.js';
 import { creerManette, formulaire } from './manette.js';
@@ -48,7 +48,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
 
   // ---------- sons et animations ----------
   function effet(nom, d = {}) {
-    if (nom === 'buzz') { jouer(d.son); scene?.animer(d.id, 'saut'); return; }
+    if (nom === 'buzz') { jouer(d.son); if (jeu.g.phase === 'risque') publicFait('ooh', .5); scene?.animer(d.id, 'saut'); return; }
     jouer(nom);
     if (nom === 'arrivee') { scene?.animer(d.id, 'saut'); setTimeout(() => { if (jeu.g.phase === 'lobby' && !muet) V.dire([`Bienvenue ${jeu.joueur(d.id)?.nom || ''} !`]); }, 500); }
     if (['intro', 'cartes', 'mise', 'scores'].includes(nom)) scene?.animer('renard', 'parle');
@@ -57,13 +57,14 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (nom === 'eclair') { scene?.animer(d.id, 'saut'); if (d.vers !== d.id) scene?.animer(d.vers, 'choc'); if (!muet) { const a = jeu.joueur(d.de)?.nom, b = jeu.joueur(d.vers)?.nom; V.dire([{ copieur: `${a} copie sur ${b} !`, oeil: `${a} parie que ${b} va se tromper !`, racket: `Racket ! ${a} prend ${d.pts} points à ${b}.`, assurance: `${a} était assuré. Points remboursés !` }[d.k]]); } }
     if (nom === 'miroir' || nom === 'bouclier' || nom === 'joker') scene?.animer(d.id, 'saut');
     if (nom === 'faux') scene?.animer(d.id, 'triste');
-    // Les vivas sont pour les gros coups : 300 points ou plus.
-    if (nom === 'bien') { foule(jeu.g.joueurs.some(j => j.gain >= 300) ? 2 : 1); d.gagnants.forEach(id => scene?.animer(id, 'joie')); scene?.animer('renard', 'saut'); jeu.g.joueurs.filter(j => !d.gagnants.includes(j.id)).forEach(j => scene?.animer(j.id, 'triste')); }
+    // Les hourras sont pour les gros coups : 300 points ou plus. Les « ooouh » pour les ratés et les coups bas.
+    if (nom === 'rate' || nom === 'faux' || (nom === 'eclair' && d.k === 'racket')) publicFait('ooh', .3);
+    if (nom === 'bien') { publicFait('applaudir', .15, .8); if (jeu.g.joueurs.some(j => j.gain >= 300)) publicFait('hourra', .1); d.gagnants.forEach(id => scene?.animer(id, 'joie')); scene?.animer('renard', 'saut'); jeu.g.joueurs.filter(j => !d.gagnants.includes(j.id)).forEach(j => scene?.animer(j.id, 'triste')); }
     if (nom === 'rate') { jeu.g.joueurs.forEach(j => scene?.animer(j.id, 'triste')); scene?.animer('renard', 'vexe'); }
     if (nom === 'vanne') scene?.animer(d.id, 'saut');
     if (nom === 'tomate') { scene?.animer(d.id, 'choc'); lancerTomate(d.id); }
-    if (nom === 'scores') foule(1);
-    if (nom === 'fin') { foule(3); scene?.fete(); jeu.g.joueurs.filter(j => jeu.rang(j) === 1).forEach(j => scene?.animer(j.id, 'joie')); stock('partie', null); }
+    if (nom === 'scores') publicFait('applaudir', .15, .8);
+    if (nom === 'fin') { publicFait('ovation', .1); publicFait('hourra', .3); publicFait('hourra', 4, .8); scene?.fete(); jeu.g.joueurs.filter(j => jeu.rang(j) === 1).forEach(j => scene?.animer(j.id, 'joie')); stock('partie', null); }
   }
 
   function lancerTomate(id) {
@@ -180,7 +181,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   function avancer(f) { V.passer(); f(); }
   document.addEventListener('keydown', e => { if (!fini && !e.repeat && [' ', 'Enter', 'ArrowRight', 'PageDown'].includes(e.key) && !e.target.closest('button, input, select') && jeu.peutAvancer()) { e.preventDefault(); avancer(() => jeu.avancer()); } });
   racine.onclick = e => {
-    if (e.target.closest('.manette-locale')) return; reveiller(); setTimeout(preparerFoule, 200); V.preparer(); const q = s => e.target.closest(s); let b;
+    if (e.target.closest('.manette-locale')) return; reveiller(); chargerPublic(); V.preparer(); const q = s => e.target.closest(s); let b;
     if ((b = q('[data-reglage]'))) return jeu.reglage(b.dataset.reglage, b.dataset.v);
     if (q('[data-demarrer]')) return jeu.demarrer();
     if (q('[data-salon]')) return jeu.salon();

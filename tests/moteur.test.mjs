@@ -52,7 +52,7 @@ function partie(nb, { mode = 'solo', longueur = 'courte', absents = [] } = {}) {
 for (let nb = 1; nb <= 6; nb++) test(`partie complète à ${nb}`, async () => { const r = await partie(nb, { longueur: 'longue' }); if (nb > 1) for (const p of ['theme', 'verdict']) assert.ok(r.phases.has(p), p); for (const p of ['tuto', 'decompte', 'revelation', 'cartes', 'mise', 'question', 'buzz', 'reponse', 'solution', 'scores']) assert.ok(r.phases.has(p), p); if (nb === 1) assert.deepEqual([...r.usages].filter(u => u !== 'eclair:assurance'), []); });
 test('partie en équipes', async () => { const r = await partie(5, { mode: 'equipes', longueur: 'normale' }); assert.equal(r.jeu.scoresEquipes().length, 2); });
 test('le chef peut ne plus attendre un joueur muet', () => {
-  const j = pret('adulte', 'adulte'); j.demarrer(); j.g.programme = ['echauffement', 'finale']; j.g.nbq = 3; const s = () => j.action('j0', { a: 'suivant', p: j.g.phase, k: j.cle }); s(); assert.equal(j.g.phase, 'tuto'); s(); assert.equal(j.g.phase, 'cartes');
+  const j = pret('adulte', 'adulte'); j.demarrer(); j.g.programme = ['echauffement', 'finale']; j.g.nbq = 3; for (const x of j.g.joueurs) x.main = [{ u: 1, k: 'encre' }]; const s = () => j.action('j0', { a: 'suivant', p: j.g.phase, k: j.cle }); s(); assert.equal(j.g.phase, 'tuto'); s(); assert.equal(j.g.phase, 'cartes');
   j.action('j0', { a: 'pret' }); assert.equal(j.g.phase, 'cartes'); j.action('j1', { a: 'suivant', p: 'cartes', k: j.cle }); assert.equal(j.g.phase, 'cartes'); const vieux = j.cle; s(); assert.equal(j.g.phase, 'lecture');
   j.action('j0', { a: 'suivant', p: 'cartes', k: vieux }); assert.equal(j.g.phase, 'lecture'); j.detruire();
 });
