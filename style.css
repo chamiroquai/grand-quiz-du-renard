@@ -132,3 +132,4 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; } legend { font-weigh
 /* Une couleur par moment du jeu sur les téléphones */
 .manette { --f: #4a1a5e; background: var(--f); transition: background .25s; } .manette[data-phase=lobby], .manette[data-phase=intro] { --f: #7a2ea0; } .manette[data-phase=cartes] { --f: #1f56a0; } .manette[data-phase=mise] { --f: #0d6b62; } .manette[data-phase=buzz], .manette[data-phase=reponse] { --f: #8c2560; } .manette[data-phase=scores], .manette[data-phase=fin] { --f: #a3331f; } .manette[data-issue=gagne] { --f: #0d6b62; } .manette[data-issue=perd] { --f: #8c2560; }
 .manette aside { background: #1a072666; } .manette .bouton.discret { background: #2b0f3d; }
+.manette-locale .rep { font-size: 1.05rem; padding: .4rem .5rem; gap: .4rem; }
