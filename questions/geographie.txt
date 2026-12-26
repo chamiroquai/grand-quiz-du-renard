@@ -1,0 +1,30 @@
+1|Quelle est la capitale de la France ?|Paris|Lyon|Marseille|Bordeaux
+1|Dans quel pays se trouvent les pyramides de Gizeh ?|L'Égypte|Le Mexique|La Grèce|L'Inde
+1|Quelle forme rappelle l'Italie sur une carte ?|Une botte|Une étoile|Un chapeau|Un poisson
+1|Quelle est la capitale de l'Espagne ?|Madrid|Barcelone|Lisbonne|Séville
+1|Quel océan sépare la France des États-Unis ?|L'Atlantique|Le Pacifique|L'Indien|L'Arctique
+1|Dans quel pays mange-t-on traditionnellement des sushis ?|Le Japon|Le Brésil|Le Maroc|La Suède
+1|Quelle célèbre montagne est la plus haute du monde ?|L'Everest|Le mont Blanc|Le Kilimandjaro|Le Vésuve
+1|Sur quel continent vivent les lions sauvages en grand nombre ?|L'Afrique|L'Europe|L'Océanie|L'Antarctique
+1|Quel fleuve traverse Paris ?|La Seine|La Loire|Le Rhône|La Garonne
+1|Quelle est la capitale de l'Italie ?|Rome|Venise|Milan|Naples
+2|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+2|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne
+2|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Malte|Andorre
+2|Dans quelle ville se trouve la Sagrada Família ?|Barcelone|Madrid|Lisbonne|Florence
+2|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+2|Quel désert couvre une grande partie du nord de l'Afrique ?|Le Sahara|Le Gobi|L'Atacama|Le Kalahari
+2|Quel pays a une feuille d'érable sur son drapeau ?|Le Canada|La Norvège|Le Liban|La Suisse
+2|Quelle mer borde Marseille ?|La Méditerranée|La Manche|La mer du Nord|La mer Noire
+2|Dans quel pays se trouve le Machu Picchu ?|Le Pérou|Le Mexique|Le Chili|La Colombie
+2|Quel est le plus vaste pays du monde ?|La Russie|Le Canada|La Chine|Les États-Unis
+3|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Hamilton
+3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Victoria|Le lac Supérieur|Le lac Titicaca
+3|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
+3|Quel détroit sépare l'Espagne du Maroc ?|Gibraltar|Le Bosphore|Béring|Ormuz
+3|De quel pays Reykjavik est-elle la capitale ?|L'Islande|La Finlande|Le Groenland|L'Estonie
+3|Quel pays d'Afrique s'appelait autrefois l'Abyssinie ?|L'Éthiopie|Le Soudan|Le Kenya|La Somalie
+3|Quel est le chef-lieu du département du Cantal ?|Aurillac|Saint-Flour|Rodez|Mende
+3|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
+3|Sur quelle île se trouve le volcan Etna ?|La Sicile|La Sardaigne|La Crète|La Corse
+3|Quel pays possède la ville de Tombouctou ?|Le Mali|Le Niger|Le Tchad|Le Sénégal

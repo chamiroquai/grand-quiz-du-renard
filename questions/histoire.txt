@@ -1,0 +1,30 @@
+1|Quel héros gaulois a affronté Jules César à Alésia ?|Vercingétorix|Clovis|Charlemagne|Astérix
+1|Comment appelait-on les rois de l'Égypte antique ?|Les pharaons|Les empereurs|Les samouraïs|Les tsars
+1|Où vivaient les chevaliers et les seigneurs du Moyen Âge ?|Dans des châteaux forts|Dans des gratte-ciel|Dans des igloos|Dans des pyramides
+1|Que fête-t-on en France le 14 juillet ?|La fête nationale|L'armistice|La fête du Travail|La Toussaint
+1|Quel roi de France était surnommé le Roi-Soleil ?|Louis XIV|Henri IV|François Ier|Louis XVI
+1|Quel peuple du Nord voyageait en drakkar ?|Les Vikings|Les Romains|Les Aztèques|Les Égyptiens
+1|Avec quoi les hommes préhistoriques taillaient-ils des outils ?|Du silex|Du plastique|De l'acier|Du verre à vitre
+1|Quel empereur français portait un célèbre bicorne ?|Napoléon Ier|Charlemagne|Louis XV|Jules César
+1|Qui combattait dans les arènes romaines ?|Les gladiateurs|Les mousquetaires|Les pirates|Les cow-boys
+1|Quelle jeune femme a aidé à délivrer Orléans des Anglais ?|Jeanne d'Arc|Marie-Antoinette|Cléopâtre|Aliénor d'Aquitaine
+2|En quelle année a eu lieu la prise de la Bastille ?|1789|1799|1689|1815
+2|En quelle année Christophe Colomb atteint-il l'Amérique ?|1492|1515|1453|1610
+2|Quelle bataille François Ier remporte-t-il en 1515 ?|Marignan|Waterloo|Azincourt|Bouvines
+2|En quelle année est tombé le mur de Berlin ?|1989|1991|1979|1968
+2|Pour quel événement la tour Eiffel a-t-elle été construite ?|L'Exposition universelle de 1889|Les Jeux olympiques de 1900|Le sacre de Napoléon III|Le centenaire de Paris
+2|Quel volcan a enseveli Pompéi ?|Le Vésuve|L'Etna|Le Stromboli|Le Krakatoa
+2|Quel roi de France a été assassiné par Ravaillac ?|Henri IV|Henri III|Louis XIII|Charles IX
+2|Quelle bataille met fin au règne de Napoléon en 1815 ?|Waterloo|Austerlitz|Iéna|Trafalgar
+2|Quel jour célèbre-t-on l'armistice de la Première Guerre mondiale ?|Le 11 novembre|Le 8 mai|Le 14 juillet|Le 6 juin
+2|Qui a perfectionné l'imprimerie à caractères mobiles en Europe vers 1450 ?|Gutenberg|Léonard de Vinci|Galilée|Copernic
+3|En quelle année Charlemagne est-il couronné empereur ?|800|732|987|1066
+3|Quel traité, en 843, partage l'empire carolingien ?|Le traité de Verdun|Le traité de Troyes|Le traité de Versailles|Le traité de Tordesillas
+3|En quelle année les femmes obtiennent-elles le droit de vote en France ?|1944|1918|1936|1968
+3|Quelle reine d'Égypte fut l'alliée de Marc Antoine ?|Cléopâtre VII|Néfertiti|Hatchepsout|Néfertari
+3|Qui a fondé la dynastie des Capétiens en 987 ?|Hugues Capet|Pépin le Bref|Clovis|Philippe Auguste
+3|Quel édit de 1598 accorde des droits aux protestants ?|L'édit de Nantes|L'édit de Milan|L'édit de Fontainebleau|L'édit de Villers-Cotterêts
+3|Dans quelle ville l'archiduc François-Ferdinand est-il assassiné en 1914 ?|Sarajevo|Vienne|Belgrade|Budapest
+3|Quelle ville s'appelait autrefois Constantinople ?|Istanbul|Athènes|Alexandrie|Ankara
+3|Quel ministre a porté l'abolition de la peine de mort en France en 1981 ?|Robert Badinter|Simone Veil|Jack Lang|Pierre Mauroy
+3|Où se trouve le mur que fit bâtir l'empereur Hadrien ?|Dans l'actuelle Angleterre|Dans l'actuelle Suède|Dans l'actuelle Pologne|Dans l'actuelle Irlande

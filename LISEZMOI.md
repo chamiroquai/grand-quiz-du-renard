@@ -1,0 +1,34 @@
+# Le Grand Quiz du Renard
+
+Un quiz télé de 1 à 6 joueurs. L'écran (PC branché à la télé, ou iPad) fait le plateau, les téléphones font les buzzers.
+
+## Jouer
+1. Sur le PC, ouvre la page avec **Microsoft Edge** (c'est lui qui a les voix françaises les plus naturelles) et clique sur « Ouvrir le plateau ».
+2. Chacun scanne le code avec son téléphone, puis choisit nom, animal, bruit de buzz et niveau.
+3. Le premier arrivé est chef de plateau : il peut lancer la partie et la mettre en pause depuis son téléphone.
+
+Il faut Internet sur tous les appareils. Le jeu relie d'abord les téléphones à l'écran directement par le wifi ; si la box l'empêche, il passe par un relais public, avec des messages chiffrés.
+
+## Remplacer les images provisoires
+Dépose un PNG au bon nom, rien d'autre à changer. Fond transparent, sauf le décor.
+
+| Dossier | Noms des fichiers | Taille conseillée |
+|---|---|---|
+| `images/avatars/` | `ours` `lapin` `grenouille` `hibou` `herisson` `panda` `chat` `loutre` | 1024 × 1024 |
+| `images/cartes/` | `encre` `melange` `chrono` `gel` `vol` `bouclier` `miroir` `moitie` `double` `theme` | 1024 × 1024 |
+| `images/animateur/` | `content` (écran d'accueil) | 1024 × 1024 |
+| `images/decor/` | `plateau` (remplace l'arc orange derrière les personnages 3D) | 1920 × 1080 |
+| `images/` | `icone` (icône sur l'écran d'accueil) | 512 × 512 |
+
+Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqués dans `js/scene3d.js`.
+
+## Modifier le jeu
+- **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative`. Niveau 1 facile, 2 moyen, 3 difficile.
+- **Règles, cartes, points, durées, répliques du renard** : `js/config.js`.
+- **Sons** : fabriqués par le code dans `js/audio.js`, donc aucun droit d'auteur.
+
+## Vérifier
+`npm test` joue des parties complètes de 1 à 6 joueurs.
+
+## Composants utilisés
+three.js, PeerJS, MQTT.js et qrcode-generator (licence MIT), polices Shrikhand et Figtree (licence OFL). Les textes de licence sont dans `vendor/licences/`.

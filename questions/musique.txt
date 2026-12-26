@@ -1,0 +1,30 @@
+1|Combien de cordes a une guitare classique ?|6|4|5|8
+1|Quel instrument a des touches noires et blanches ?|Le piano|Le violon|La batterie|La flûte
+1|Avec quoi frappe-t-on une batterie ?|Des baguettes|Un archet|Un médiator|Des fourchettes
+1|Quelle note vient après do, ré, mi ?|Fa|Sol|La|Si
+1|Qui dirige un orchestre avec une baguette ?|Le chef d'orchestre|Le pianiste|Le soliste|Le régisseur
+1|Avec quoi frotte-t-on les cordes d'un violon ?|Un archet|Une baguette|Un médiator|Un pinceau
+1|De quelle famille est la trompette ?|Les cuivres|Les cordes|Les percussions|Les claviers
+1|Dans la comptine, que danse-t-on sur le pont d'Avignon ?|On y danse tous en rond|On y danse en carré|On y danse la valse|On y dort
+1|Quel groupe anglais comptait John, Paul, George et Ringo ?|Les Beatles|Les Rolling Stones|Queen|ABBA
+1|Combien de musiciens y a-t-il dans un trio ?|3|2|4|5
+2|Qui chante « Space Oddity » ?|David Bowie|Elton John|Mick Jagger|Freddie Mercury
+2|Quel groupe a sorti « Virtual Insanity » ?|Jamiroquai|Daft Punk|Muse|Blur|Le clip au sol qui bouge est devenu culte.
+2|Quel groupe joue « New Born » ?|Muse|Radiohead|Coldplay|Placebo
+2|Qui était le chanteur de Queen ?|Freddie Mercury|Roger Daltrey|Robert Plant|Bono
+2|De quel groupe Sting était-il le chanteur ?|The Police|The Cure|Genesis|Dire Straits
+2|Qui a composé « La Flûte enchantée » ?|Mozart|Beethoven|Bach|Vivaldi
+2|Quel duo français casqué a signé « Get Lucky » ?|Daft Punk|Justice|Air|Cassius
+2|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Chopin|Verdi|Haydn
+2|Quel groupe a chanté « In the End » ?|Linkin Park|Green Day|Evanescence|Nirvana
+2|Quel accessoire est la signature de Jay Kay, chanteur de Jamiroquai ?|Le couvre-chef|La cravate|Les gants blancs|Le monocle
+3|Sur quel album de Muse trouve-t-on « New Born » ?|Origin of Symmetry|Absolution|Showbiz|Black Holes and Revelations
+3|Sur quel album de Jamiroquai trouve-t-on « Cosmic Girl » ?|Travelling Without Moving|Synkronized|Emergency on Planet Earth|A Funk Odyssey
+3|Combien de symphonies numérotées Beethoven a-t-il achevées ?|9|5|7|12
+3|Quel instrument jouait surtout Miles Davis ?|La trompette|Le saxophone|Le piano|La contrebasse
+3|Qui a composé « Le Boléro » en 1928 ?|Maurice Ravel|Claude Debussy|Erik Satie|Gabriel Fauré
+3|Que signifie le mot « piano » sur une partition ?|Jouer doucement|Jouer vite|Jouer fort|Répéter
+3|Quel bassiste a fondé Pink Floyd avec Syd Barrett, entre autres ?|Roger Waters|John Entwistle|Flea|Geddy Lee
+3|Combien de lignes compte une portée ?|5|4|6|7
+3|Quelle chanteuse a rendu « Feeling Good » célèbre en 1965 ?|Nina Simone|Aretha Franklin|Ella Fitzgerald|Etta James
+3|Quel personnage David Bowie incarne-t-il sur scène en 1972 ?|Ziggy Stardust|Major Tom|Mister Mojo|Captain Fantastic

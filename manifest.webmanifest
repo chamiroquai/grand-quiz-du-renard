@@ -1,0 +1,1 @@
+{ "name": "Le Grand Quiz du Renard", "short_name": "Quiz Renard", "lang": "fr", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#2b0f3d", "theme_color": "#2b0f3d", "icons": [{ "src": "images/icone.png", "sizes": "512x512", "type": "image/png" }] }

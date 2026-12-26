@@ -1,0 +1,30 @@
+1|Quel est le contraire de « grand » ?|Petit|Large|Gros|Haut
+1|Combien de lettres compte notre alphabet ?|26|24|28|30
+1|Que fait-on quand on « donne sa langue au chat » ?|On abandonne une devinette|On nourrit le chat|On tire la langue|On chante|Au CHAT. Toujours au chat. Jamais au renard.
+1|Que signifie « il pleut des cordes » ?|Il pleut très fort|Il neige|Il y a du vent|Il fait beau
+1|Quel est le pluriel de « cheval » ?|Chevaux|Chevals|Chevales|Chevau
+1|Que signifie « avoir une faim de loup » ?|Avoir très faim|Aimer la viande|Avoir peur|Être fatigué
+1|Quel est le féminin de « acteur » ?|Actrice|Acteuse|Acteure|Actoresse
+1|Que signifie « poser un lapin » ?|Ne pas venir à un rendez-vous|Offrir un animal|Faire un pique-nique|Courir vite
+1|Quelle lettre ne se prononce pas dans « hibou » ?|Le h|Le b|Le i|Le o
+1|Quel mot rime avec « bateau » ?|Gâteau|Voile|Marin|Bouée
+2|Que signifie « être rusé comme un renard » ?|Être malin|Être roux|Être voleur|Être lent|Enfin une expression correcte !
+2|Que signifie « tomber dans les pommes » ?|S'évanouir|Glisser|Faire un gâteau|Avoir de la chance
+2|Que signifie « avoir le cafard » ?|Être triste|Avoir faim|Avoir des insectes|Être en retard
+2|Quel mot se lit pareil dans les deux sens ?|Kayak|Bateau|Tennis|Avion|C'est un palindrome.
+2|Que signifie « mettre la charrue avant les bœufs » ?|Faire les choses dans le désordre|Travailler dur|Vivre à la ferme|Se dépêcher
+2|Quel est le pluriel de « bijou » ?|Bijoux|Bijous|Bijou|Bijouxs
+2|Que signifie « prendre la mouche » ?|Se vexer|Attraper un insecte|Partir en courant|Tomber malade
+2|Quel accent porte le mot « forêt » ?|Un circonflexe|Un aigu|Un grave|Un tréma|Il remplace un ancien « s », comme dans « forestier ».
+2|Comment appelle-t-on un mot de sens contraire ?|Un antonyme|Un synonyme|Un homonyme|Un acronyme
+2|Que signifie « coûter les yeux de la tête » ?|Être très cher|Faire mal|Être gratuit|Être laid
+3|De quelle langue vient le mot « algèbre » ?|De l'arabe|Du grec|Du latin|De l'italien
+3|Comment nomme-t-on une phrase qui utilise toutes les lettres de l'alphabet ?|Un pangramme|Un palindrome|Un lipogramme|Une anagramme
+3|Quel mot est au masculin au singulier, mais souvent au féminin au pluriel ?|Amour|Bijou|Soleil|Livre|Comme « délice » et « orgue ».
+3|Quelle figure de style est « cette obscure clarté » ?|Un oxymore|Une litote|Une anaphore|Un euphémisme|Signée Corneille, dans « Le Cid ».
+3|Quel roman de Georges Perec ne contient pas la lettre « e » ?|La Disparition|Les Choses|La Vie mode d'emploi|Un homme qui dort
+3|Que signifie « procrastiner » ?|Remettre au lendemain|Parler longuement|Exagérer|Se vanter
+3|Que veut dire « nyctalope » ?|Qui voit bien dans la pénombre|Qui dort beaucoup|Qui a peur du noir|Qui mange la nuit
+3|Quelle figure dit moins pour suggérer plus : « Va, je ne te hais point » ?|La litote|L'hyperbole|L'oxymore|La métaphore
+3|Que signifie « à brûle-pourpoint » ?|Brusquement|Avec passion|À la dernière mode|Très lentement
+3|Quel est le participe passé du verbe « moudre » ?|Moulu|Moudu|Mouillé|Moudré

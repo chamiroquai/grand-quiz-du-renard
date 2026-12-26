@@ -1,0 +1,30 @@
+1|Quel est le métier d'origine de Mario ?|Plombier|Boulanger|Pompier|Pilote|Il fut même charpentier à ses tout débuts.
+1|De quelle couleur est Sonic ?|Bleu|Rouge|Jaune|Vert
+1|Quel Pokémon jaune lance des éclairs ?|Pikachu|Bulbizarre|Salamèche|Carapuce
+1|Dans quel jeu construit-on tout avec des blocs cubiques ?|Minecraft|Tetris|Pong|FIFA
+1|Que mange Pac-Man ?|Des pastilles|Des étoiles|Des champignons|Des briques
+1|Comment s'appelle le frère de Mario ?|Luigi|Wario|Toad|Yoshi
+1|Dans Mario Kart, que fait la peau de banane ?|Elle fait déraper|Elle fait voler|Elle rend invisible|Elle donne des pièces
+1|Quel explosif vert et silencieux hante Minecraft ?|Le Creeper|Le Zombie|Le Squelette|Le Cochon
+1|Dans quel jeu empile-t-on des pièces qui tombent ?|Tetris|Zelda|Doom|Snake
+1|Quel héros porte une tunique verte et une épée à Hyrule ?|Link|Kirby|Samus|Crash
+2|Quelle entreprise a créé la PlayStation ?|Sony|Sega|Nintendo|Microsoft
+2|Quel studio français a créé « Clair Obscur : Expédition 33 » ?|Sandfall Interactive|Arkane|Quantic Dream|Dontnod
+2|Dans « Assassin's Creed II », quel héros incarne-t-on ?|Ezio Auditore|Altaïr|Bayek|Edward Kenway
+2|Quel studio a développé « No Man's Sky » ?|Hello Games|Bethesda|Bungie|CD Projekt
+2|Comment s'appelle la princesse d'Hyrule ?|Zelda|Peach|Daisy|Midna
+2|Quelle archéologue explore des tombeaux ?|Lara Croft|Jill Valentine|Samus Aran|Ellie
+2|Quel jeu de Sega met en scène un hérisson ?|Sonic|Streets of Rage|Shinobi|Crazy Taxi
+2|Dans « The Witcher », comment s'appelle le héros aux cheveux blancs ?|Geralt|Vesemir|Jaskier|Lambert
+2|Dans quel jeu explore-t-on des planètes en remodelant le sol avec un outil ?|Astroneer|Rocket League|Among Us|Portal
+2|Quelle console de Nintendo se jouait avec une télécommande à mouvements ?|La Wii|La NES|La GameCube|La Switch 2
+3|Qui a créé Mario et Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Yuji Naka
+3|En quelle année est sorti le premier « Pong » en salle ?|1972|1962|1980|1985
+3|Qui a inventé Tetris ?|Alekseï Pajitnov|Nolan Bushnell|Gunpei Yokoi|Will Wright
+3|Comment s'appelle le chasseur de primes en armure de la série Metroid ?|Samus Aran|Master Chief|Doom Slayer|Commander Shepard
+3|Dans « Portal », quelle récompense promet GLaDOS ?|Un gâteau|Une médaille|La liberté|Une pizza|« The cake is a lie. »
+3|Dans quelle ville sous-marine se déroule « BioShock » ?|Rapture|Columbia|Atlantis|Dunwall
+3|Qui a imaginé « Metal Gear Solid » ?|Hideo Kojima|Shinji Mikami|Fumito Ueda|Hidetaka Miyazaki
+3|Quel personnage efface les vies dans « Clair Obscur : Expédition 33 » ?|La Peintresse|La Sculptrice|La Tisseuse|La Musicienne
+3|Dans quelle ville se déroule « Assassin's Creed Unity » ?|Paris|Londres|Venise|Boston
+3|Quel studio a créé « Another World » en 1991 ?|Delphine Software|Infogrames|Ubisoft|Cryo Interactive

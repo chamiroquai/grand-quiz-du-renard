@@ -1,0 +1,30 @@
+1|Dans « La Reine des neiges », comment s'appelle le bonhomme de neige ?|Olaf|Sven|Kristoff|Hans
+1|Quel poisson-clown Marin cherche-t-il partout ?|Nemo|Dory|Polochon|Bubulle
+1|Dans « Toy Story », quel jouet est un cow-boy ?|Woody|Buzz|Rex|Zigzag
+1|Comment s'appelle le lionceau du « Roi lion » ?|Simba|Scar|Mufasa|Timon
+1|Quelle est la couleur de Shrek ?|Vert|Bleu|Rouge|Violet
+1|Quel animal est Rémy, le cuisinier de « Ratatouille » ?|Un rat|Une souris|Un hamster|Un chat
+1|Quelle arme utilisent les Jedi ?|Le sabre laser|L'arc|La hache|Le marteau
+1|Quel personnage a le nez qui s'allonge quand il ment ?|Pinocchio|Peter Pan|Aladdin|Dumbo
+1|Qui sont les petites créatures jaunes de « Moi, moche et méchant » ?|Les Minions|Les Schtroumpfs|Les Trolls|Les Lutins
+1|Quel super-héros a été mordu par une araignée ?|Spider-Man|Batman|Superman|Iron Man
+2|Qui a réalisé « Interstellar » ?|Christopher Nolan|Ridley Scott|Steven Spielberg|James Cameron
+2|Dans « Matrix », quelle pilule Neo choisit-il ?|La rouge|La bleue|La verte|La blanche
+2|Quel métier exerce Walter White au début de « Breaking Bad » ?|Professeur de chimie|Pharmacien|Avocat|Policier
+2|Qui incarne l'astronaute de « Seul sur Mars » ?|Matt Damon|Matthew McConaughey|Brad Pitt|Tom Hanks
+2|Dans « Game of Thrones », quelle est la devise des Stark ?|L'hiver vient|Feu et sang|Nôtre est la fureur|Je rugis
+2|Quel aliment Mark Watney cultive-t-il dans « Seul sur Mars » ?|Des pommes de terre|Des tomates|Du blé|Des carottes
+2|Dans quel film un parc abrite-t-il des dinosaures clonés ?|Jurassic Park|King Kong|Godzilla|Avatar
+2|Qui a réalisé « Kill Bill » ?|Quentin Tarantino|Martin Scorsese|Tim Burton|David Fincher
+2|Quelle maladie revient en blague récurrente dans les diagnostics de « Dr House » ?|Le lupus|La grippe|La varicelle|Le scorbut
+2|Quel studio a créé « Mon voisin Totoro » ?|Ghibli|Pixar|DreamWorks|Aardman
+3|Dans « Rogue One », que cherche à voler l'équipe de Jyn Erso ?|Les plans de l'Étoile de la mort|Un cristal Kyber géant|Le Faucon Millenium|Un holocron Sith
+3|Comment s'appelle le vaisseau principal des héros de « The Expanse » ?|Le Rossinante|Le Serenity|Le Nostromo|Le Galactica
+3|Dans quelle ville se déroule « Dexter », à l'origine ?|Miami|Los Angeles|New York|Chicago
+3|Comment s'appelle l'ordinateur de « 2001, l'Odyssée de l'espace » ?|HAL 9000|Skynet|Mother|TARS|Dans la version française, il s'appelle CARL 500.
+3|Qui a composé la musique d'« Interstellar » ?|Hans Zimmer|John Williams|Howard Shore|Ennio Morricone
+3|Comment s'appelle le vaisseau du premier « Alien » ?|Le Nostromo|Le Sulaco|Le Prometheus|L'Endurance
+3|Qui a réalisé « Le Voyage dans la Lune » en 1902 ?|Georges Méliès|Louis Lumière|Charlie Chaplin|Abel Gance
+3|Quel réalisateur français a signé « Le Cinquième Élément » ?|Luc Besson|Jean-Pierre Jeunet|Michel Gondry|Mathieu Kassovitz
+3|Dans « Blade Runner », comment appelle-t-on les androïdes ?|Les réplicants|Les synthétiques|Les cylons|Les hôtes
+3|Quel film a reçu l'Oscar du meilleur film à la cérémonie de 2020 ?|Parasite|1917|Joker|Green Book

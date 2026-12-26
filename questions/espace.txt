@@ -1,0 +1,30 @@
+1|Autour de quoi tourne la Terre ?|Le Soleil|La Lune|Mars|Jupiter
+1|Quelle planète est surnommée la planète rouge ?|Mars|Vénus|Neptune|Saturne
+1|Quelle planète est célèbre pour ses grands anneaux ?|Saturne|Mercure|Mars|Vénus
+1|Qui a marché le premier sur la Lune ?|Neil Armstrong|Youri Gagarine|Thomas Pesquet|Buzz l'Éclair
+1|Combien de planètes compte le Système solaire ?|8|7|9|12|Pluton a été reclassée planète naine en 2006.
+1|À quelle température l'eau gèle-t-elle normalement ?|0 °C|10 °C|100 °C|-50 °C
+1|Qu'est-ce qui attire les objets vers le sol ?|La gravité|Le vent|L'électricité|La lumière
+1|Le Soleil est une…|Étoile|Planète|Comète|Lune
+1|Quel gaz devons-nous respirer pour vivre ?|L'oxygène|L'hélium|Le néon|Le méthane
+1|Combien de temps la Terre met-elle pour tourner autour du Soleil ?|Un an environ|Un jour|Un mois|Dix ans
+2|Quelle est la plus grande planète du Système solaire ?|Jupiter|Saturne|La Terre|Neptune
+2|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre
+2|Quel est le nom de notre galaxie ?|La Voie lactée|Andromède|Le Grand Nuage|Orion
+2|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Go|Du latin « aurum ».
+2|Qui fut le premier humain dans l'espace ?|Youri Gagarine|Neil Armstrong|John Glenn|Alan Shepard|C'était en 1961.
+2|Combien de temps environ la lumière du Soleil met-elle pour nous atteindre ?|8 minutes|8 secondes|8 heures|8 jours
+2|Quelle scientifique a reçu deux prix Nobel, en physique et en chimie ?|Marie Curie|Ada Lovelace|Rosalind Franklin|Irène Joliot-Curie
+2|De quoi est surtout composée la queue visible d'une comète ?|De gaz et de poussières|De feu|De lave|De métal liquide
+2|Quel phénomène se produit quand la Lune passe devant le Soleil ?|Une éclipse solaire|Une aurore boréale|Une marée noire|Un solstice
+2|Qui a proposé la théorie de la relativité ?|Albert Einstein|Isaac Newton|Galilée|Nikola Tesla
+3|Quelle planète tourne sur elle-même presque couchée ?|Uranus|Neptune|Mars|Jupiter
+3|Sur quelle planète se trouve Olympus Mons, un volcan géant ?|Mars|Vénus|Jupiter|Mercure
+3|Quelle lune de Saturne possède une atmosphère épaisse ?|Titan|Europe|Io|Encelade
+3|Comment s'appelle la limite d'un trou noir, au-delà de laquelle rien ne ressort ?|L'horizon des événements|La ceinture de Kuiper|Le point de Lagrange|L'héliopause
+3|Quelle sonde, lancée en 1977, est l'objet humain le plus lointain ?|Voyager 1|Cassini|New Horizons|Pioneer 10
+3|Quel est l'élément le plus abondant de l'Univers ?|L'hydrogène|L'oxygène|Le carbone|Le fer
+3|Quelle planète est la plus chaude du Système solaire ?|Vénus|Mercure|Mars|Jupiter|Son effet de serre bat la proximité de Mercure.
+3|Comment les plantes fabriquent-elles leur matière grâce à la lumière ?|Par photosynthèse|Par fermentation|Par combustion|Par sublimation
+3|Quelle particule porte une charge électrique négative ?|L'électron|Le proton|Le neutron|Le photon
+3|Quelle mission a ramené son équipage après une explosion à bord, en 1970 ?|Apollo 13|Apollo 11|Gemini 8|Apollo 17

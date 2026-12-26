@@ -1,0 +1,30 @@
+1|Avec quel fruit fait-on du cidre ?|La pomme|La poire|Le raisin|La cerise
+1|Avec quoi fait-on des frites ?|Des pommes de terre|Des carottes|Du riz|Des navets
+1|Qu'obtient-on en battant longtemps de la crème ?|Du beurre|De la farine|Du sucre|De l'huile
+1|Quelle ville italienne est le berceau de la pizza ?|Naples|Paris|Berlin|Madrid
+1|Quel aliment les abeilles nous donnent-elles ?|Le miel|La confiture|Le sirop d'érable|Le caramel
+1|Quel ingrédient rend la pâte à pain gonflée ?|La levure|Le sel|Le poivre|L'huile
+1|De quelle couleur est l'intérieur d'un kiwi classique ?|Vert|Bleu|Orange|Blanc
+1|Que mange-t-on à la Chandeleur ?|Des crêpes|Une bûche|Des œufs en chocolat|Une galette des rois
+1|Avec quel fruit fait-on du vin ?|Le raisin|La fraise|La banane|L'ananas
+1|Que cache-t-on dans la galette des rois ?|Une fève|Une pièce d'or|Une bague|Une noix
+2|Quel est l'ingrédient principal du houmous ?|Le pois chiche|La lentille|L'aubergine|Le haricot blanc
+2|De quelle région vient la choucroute garnie française ?|L'Alsace|La Bretagne|La Provence|Le Pays basque
+2|Avec quel légume prépare-t-on le tzatziki ?|Le concombre|La tomate|Le poivron|La courgette
+2|De quelle région vient le kouign-amann ?|La Bretagne|La Normandie|L'Alsace|La Corse
+2|Quel fromage met-on dans la vraie tartiflette ?|Le reblochon|Le comté|Le camembert|Le roquefort
+2|Avec le lait de quel animal fait-on le roquefort ?|La brebis|La vache|La chèvre|La bufflonne
+2|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le paprika|La cannelle|Le cumin
+2|Quel plat espagnol à base de riz vient de Valence ?|La paella|Le gaspacho|La tortilla|Le chorizo
+2|Quel est l'ingrédient principal du guacamole ?|L'avocat|Le petit pois|Le citron vert|La menthe
+2|Quel légume fait souvent pleurer quand on le coupe ?|L'oignon|Le poireau cuit|La carotte|Le radis noir
+3|De quelle fleur vient le safran ?|Un crocus|Une rose|Un tournesol|Une tulipe
+3|Quel fromage utilise-t-on dans un vrai tiramisu ?|Le mascarpone|La ricotta|La mozzarella|Le gorgonzola
+3|Que désigne « blanchir » un légume ?|Le plonger brièvement dans l'eau bouillante|Le peler|Le saupoudrer de farine|Le congeler cru
+3|Quelle sauce mère contient du lait, du beurre et de la farine ?|La béchamel|La hollandaise|La béarnaise|L'espagnole
+3|De quelle plante vient la vanille ?|Une orchidée|Un palmier|Un cactus|Une fougère
+3|Quel poisson fournit traditionnellement la poutargue ?|Le mulet|Le saumon|La sole|La sardine
+3|Que désigne l'umami ?|Une saveur|Une algue|Un couteau|Un type de riz
+3|Quelle herbe domine dans la sauce béarnaise ?|L'estragon|Le basilic|La coriandre|L'aneth
+3|Quel instrument mesure la densité de sucre d'un sirop ?|Le pèse-sirop|Le baromètre|L'hygromètre|Le pH-mètre
+3|Quelle céréale sert à faire la polenta ?|Le maïs|Le blé|L'orge|L'avoine

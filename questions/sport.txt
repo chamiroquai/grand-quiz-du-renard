@@ -1,0 +1,30 @@
+1|Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?|11|9|13|15
+1|Quel sport se joue avec une raquette et une balle jaune ?|Le tennis|Le rugby|Le judo|Le hockey
+1|Combien d'anneaux compte le drapeau olympique ?|5|4|6|7
+1|Quelle est la forme d'un ballon de rugby ?|Ovale|Ronde|Carrée|Triangulaire
+1|Quelle ceinture porte un débutant au judo ?|Blanche|Noire|Rouge|Marron
+1|Quelle médaille reçoit le premier aux Jeux olympiques ?|L'or|L'argent|Le bronze|Le diamant
+1|Dans quel sport fait-on des paniers ?|Le basket|Le golf|La boxe|L'escrime
+1|Quelle couleur de maillot porte le leader du Tour de France ?|Jaune|Vert|Rouge|Bleu
+1|Quelle nage fait onduler le corps comme un insecte volant ?|Le papillon|La brasse|Le crawl|Le dos
+1|Que montre l'arbitre de football pour exclure un joueur ?|Un carton rouge|Un carton bleu|Un drapeau blanc|Un sifflet
+2|Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?|Paris|Los Angeles|Tokyo|Londres
+2|Combien de joueurs compte une équipe de rugby à XV sur le terrain ?|15|13|11|7
+2|Quelle est la distance d'un marathon, à peu près ?|42 km|21 km|50 km|35 km|42,195 km exactement.
+2|En quelle année la France gagne-t-elle sa première Coupe du monde de football ?|1998|1984|2006|2018
+2|Combien de points rapporte un essai au rugby à XV, sans transformation ?|5|3|7|4
+2|Combien de trous compte un parcours de golf classique ?|18|9|12|21
+2|Quel surnom porte l'équipe de rugby de Nouvelle-Zélande ?|Les All Blacks|Les Wallabies|Les Springboks|Les Pumas
+2|Sur quelle surface joue-t-on à Roland-Garros ?|La terre battue|Le gazon|Le béton|La moquette
+2|Quel sprinteur jamaïcain était surnommé « la foudre » ?|Usain Bolt|Asafa Powell|Yohan Blake|Carl Lewis
+2|Comment appelle-t-on trois buts d'un même joueur dans un match ?|Un coup du chapeau|Un grand chelem|Un doublé|Un petit pont
+3|Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?|Athènes|Paris|Londres|Rome
+3|Qui a relancé les Jeux olympiques à l'époque moderne ?|Pierre de Coubertin|Jules Rimet|Henri Desgrange|Gustave Eiffel
+3|Quel poids fait un ballon de foot réglementaire, environ ?|430 grammes|200 grammes|700 grammes|1 kilo
+3|Quelle est la hauteur d'un panier de basket ?|3,05 m|2,75 m|3,50 m|2,95 m
+3|Dans quel sport s'illustre Teddy Riner ?|Le judo|La lutte|La boxe|L'haltérophilie
+3|Comment s'appellent les trois armes de l'escrime ?|Fleuret, épée, sabre|Fleuret, dague, sabre|Épée, rapière, sabre|Fleuret, épée, glaive
+3|Quelle épreuve combine ski de fond et tir à la carabine ?|Le biathlon|Le combiné nordique|Le skeleton|Le triathlon
+3|Combien d'épreuves compte le décathlon ?|10|7|5|12
+3|Quel boxeur s'appelait à la naissance Cassius Clay ?|Mohamed Ali|Joe Frazier|George Foreman|Mike Tyson
+3|Quel art martial signifie « la voie de la souplesse » ?|Le judo|Le karaté|Le kendo|Le taekwondo

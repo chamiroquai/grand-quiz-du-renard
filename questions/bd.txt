@@ -1,0 +1,30 @@
+1|Comment s'appelle le chien de Tintin ?|Milou|Idéfix|Rantanplan|Bill
+1|Quel petit Gaulois boit de la potion magique ?|Astérix|Lucky Luke|Gaston|Spirou
+1|Qui est tombé dans la marmite quand il était petit ?|Obélix|Panoramix|Assurancetourix|Abraracourcix
+1|De quelle couleur sont les Schtroumpfs ?|Bleus|Verts|Jaunes|Rouges
+1|Quel cow-boy tire plus vite que son ombre ?|Lucky Luke|Joe Dalton|Blueberry|Tintin
+1|Dans « Boule et Bill », qui est Bill ?|Le chien|Le garçon|La tortue|Le papa
+1|Quel chat orange adore les lasagnes ?|Garfield|Tom|Félix|Sylvestre
+1|Quelle éponge vit dans un ananas sous la mer ?|Bob l'éponge|Patrick|Carlo|Sandy
+1|Qui poursuit toujours la souris Jerry ?|Tom|Titi|Garfield|Pluto
+1|Combien y a-t-il de frères Dalton face à Lucky Luke ?|4|2|3|6
+2|Quel capitaine crie « Mille sabords ! » ?|Haddock|Crochet|Nemo|Achab
+2|Dans « Dragon Ball », combien faut-il réunir de boules de cristal ?|7|5|9|12
+2|Quel est le rêve de Luffy dans « One Piece » ?|Devenir le roi des pirates|Devenir Hokage|Devenir samouraï|Devenir empereur du Japon
+2|Dans « Bleach », comment s'appelle le héros aux cheveux orange ?|Ichigo Kurosaki|Naruto Uzumaki|Light Yagami|Eren Jäger
+2|Qui a créé Tintin ?|Hergé|Franquin|Uderzo|Peyo
+2|Dans « Rick et Morty », quel est le lien entre Rick et Morty ?|Grand-père et petit-fils|Père et fils|Frères|Oncle et neveu
+2|Qui a créé Gaston Lagaffe ?|André Franquin|Morris|Peyo|Hergé
+2|Dans « Death Note », de quoi se sert Light ?|D'un carnet|D'un sabre|D'un miroir|D'une bague
+2|Dans quel sens lit-on un manga japonais ?|De droite à gauche|De gauche à droite|De bas en haut|En diagonale
+2|Comment s'appelle le barde du village d'Astérix ?|Assurancetourix|Ordralfabétix|Cétautomatix|Agecanonix
+3|De quoi s'occupe l'équipage de « Planetes » ?|Des débris spatiaux|De mines sur Mars|De fret militaire|De terraformation
+3|Dans « Basilisk », quels clans de ninjas s'affrontent ?|Kôga et Iga|Uchiha et Senju|Taira et Minamoto|Fûma et Hattori
+3|Qui a dessiné « Akira » ?|Katsuhiro Ōtomo|Akira Toriyama|Masamune Shirow|Osamu Tezuka
+3|Quel dessinateur signait « Arzach » ?|Moebius|Druillet|Bilal|Tardi
+3|Qui a écrit et dessiné « Maus » ?|Art Spiegelman|Will Eisner|Alan Moore|Frank Miller
+3|Dans « Bleach », comment s'appelle le sabre d'un Shinigami ?|Un zanpakutō|Un shuriken|Un kunai|Un katana maudit
+3|Dans quel album Tintin marche-t-il sur la Lune ?|On a marché sur la Lune|Objectif Lune|L'Étoile mystérieuse|Vol 714 pour Sydney
+3|Quel mangaka est surnommé le « dieu du manga » ?|Osamu Tezuka|Eiichirō Oda|Gō Nagai|Naoki Urasawa
+3|Comment appelle-t-on l'espace vide entre deux cases de BD ?|La gouttière|La marge|Le phylactère|Le cartouche
+3|Quel est le nom savant de la bulle de BD ?|Le phylactère|Le cartouche|La gouttière|L'encart
