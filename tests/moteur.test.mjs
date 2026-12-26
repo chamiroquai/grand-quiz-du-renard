@@ -30,6 +30,8 @@ function partie(nb, { mode = 'solo', longueur = 'courte', absents = [] } = {}) {
         if (v.q?.opts) assert.equal(v.q.opts.length, j.fx.moitie ? 2 : jeu.profil(j).choix);
         const act = m => jeu.action(j.id, m);
         if (v.suivant && !v.attendus.length) act({ a: 'suivant', p: v.phase, k: v.cle });
+        if (v.moi.eclairs.length && Math.random() < .5) { usages.add('eclair:' + v.moi.main.find(c => c.u === v.moi.eclairs[0]).k); act({ a: 'eclair', u: v.moi.eclairs[0] }); continue; }
+        if (v.phase === 'risque' && !v.moi.passe) act(Math.random() < .3 ? { a: 'buzz', o: v.ouverture, ms: 99999 } : { a: 'passe' });
         if (v.phase === 'cartes') {
           const at = v.attaques.find(a => a.etat === 'attente'), d = v.moi.main.find(c => CARTES[c.k].type === 'defense');
           if (at && d) act({ a: 'contre', n: at.n, u: d.u });
@@ -47,7 +49,7 @@ function partie(nb, { mode = 'solo', longueur = 'courte', absents = [] } = {}) {
     const relance = setInterval(() => { if (jeu.g.phase === 'fin') clearInterval(relance); else if (!prevu) bots(); }, 15); relance.unref();
   });
 }
-for (let nb = 1; nb <= 6; nb++) test(`partie complète à ${nb}`, async () => { const r = await partie(nb, { longueur: 'longue' }); if (nb > 1) for (const p of ['theme', 'verdict']) assert.ok(r.phases.has(p), p); for (const p of ['tuto', 'decompte', 'revelation', 'cartes', 'mise', 'question', 'buzz', 'reponse', 'solution', 'scores']) assert.ok(r.phases.has(p), p); if (nb === 1) assert.equal(r.usages.size, 0); });
+for (let nb = 1; nb <= 6; nb++) test(`partie complète à ${nb}`, async () => { const r = await partie(nb, { longueur: 'longue' }); if (nb > 1) for (const p of ['theme', 'verdict']) assert.ok(r.phases.has(p), p); for (const p of ['tuto', 'decompte', 'revelation', 'cartes', 'mise', 'question', 'buzz', 'reponse', 'solution', 'scores']) assert.ok(r.phases.has(p), p); if (nb === 1) assert.deepEqual([...r.usages].filter(u => u !== 'eclair:assurance'), []); });
 test('partie en équipes', async () => { const r = await partie(5, { mode: 'equipes', longueur: 'normale' }); assert.equal(r.jeu.scoresEquipes().length, 2); });
 test('le chef peut ne plus attendre un joueur muet', () => {
   const j = pret('adulte', 'adulte'); j.demarrer(); j.g.programme = ['echauffement', 'finale']; j.g.nbq = 3; const s = () => j.action('j0', { a: 'suivant', p: j.g.phase, k: j.cle }); s(); assert.equal(j.g.phase, 'tuto'); s(); assert.equal(j.g.phase, 'cartes');
@@ -104,4 +106,22 @@ test('les questions de génération ne vont qu\'aux bons âges, et aucune ne rev
 });
 test('quatre profils à la Mise tiennent en trois questions', () => {
   const j = pret('a9', 'a12', 'a17', 'a59'); j.g.programme = ['mise', 'finale']; j.g.theme = 'bd'; j.lancerQuestion(); assert.equal(Object.keys(j.g.qs).length, 3); assert.equal(j.questionDe(j.joueur('j2')), j.questionDe(j.joueur('j1'))); j.detruire();
+});
+test('buzz à l\'aveugle : réponses cachées, gros gain ou grosse perte avec une carte', () => {
+  const lance = () => { const j = pret('adulte', 'adulte'); j.g.programme = ['buzzer', 'finale']; j.g.theme = 'sport'; j.g.joueurs.forEach(x => { x.score = 500; x.main = [{ u: 1, k: 'encre' }]; }); j.lancerQuestion(); return j; };
+  for (const juste of [true, false]) {
+    const j = lance(), a = j.joueur('j0'); assert.equal(j.vue('j0').q, null); j.finir(); assert.equal(j.g.phase, 'risque'); assert.equal(j.vue('j0').q, null);
+    j.g.repond = 'j0'; j.g.risque = 'j0'; j.devoiler(); assert.ok(j.vue('j0').q); j.finir(); assert.equal(j.g.phase, 'reponse'); const b = j.g.qs.tous.bon;
+    j.action('j0', { a: 'rep', i: juste ? b : (b + 1) % 4 }); assert.equal(a.score, juste ? 900 : 200); assert.equal(a.main.length, juste ? 2 : 0); assert.equal(j.g.phase, juste ? 'solution' : 'decompte');
+    if (!juste) { j.finir(); assert.equal(j.g.phase, 'buzz'); assert.ok(!j.peutBuzzer(a)); } j.detruire();
+  }
+  const k = lance(); k.finir(); k.action('j0', { a: 'passe' }); assert.equal(k.g.phase, 'risque'); k.action('j1', { a: 'passe' }); assert.equal(k.g.phase, 'lecture'); k.finir(); assert.equal(k.g.phase, 'decompte'); k.detruire();
+});
+test('les cartes éclair ne marchent qu\'au bon moment, une par question', () => {
+  const j = pret('adulte', 'adulte', 'adulte'), [a, b, c] = j.g.joueurs; j.g.programme = ['echauffement', 'finale']; j.g.theme = 'sport'; j.lancerQuestion();
+  a.main = [{ u: 1, k: 'copieur' }, { u: 2, k: 'racket' }]; c.main = [{ u: 3, k: 'racket' }]; assert.deepEqual(j.vue('j0').moi.eclairs, []); j.finir(); const bon = j.g.qs.tous.bon;
+  j.action('j1', { a: 'rep', o: j.g.ouverture, i: bon, ms: 1 }); assert.deepEqual(j.vue('j0').moi.eclairs, [1]); j.action('j0', { a: 'eclair', u: 1 }); assert.deepEqual(a.copie, { nom: b.nom, i: bon }); assert.equal(j.vue('j2').moi.copie, null);
+  j.solution(); j.action('j0', { a: 'eclair', u: 2 }); assert.equal(a.main.length, 1); j.action('j2', { a: 'eclair', u: 3 }); assert.deepEqual([b.score, c.score], [50, 50]); j.detruire();
+  const k = pret('adulte', 'adulte'), [d, e] = k.g.joueurs; k.g.programme = ['buzzer', 'finale']; k.g.theme = 'sport'; d.score = e.score = 500; d.main = [{ u: 1, k: 'assurance' }]; e.main = [{ u: 2, k: 'oeil' }]; k.lancerQuestion(); k.finir(); k.g.repond = k.g.risque = 'j0'; k.devoiler();
+  d.main = []; k.action('j1', { a: 'eclair', u: 2 }); k.finir(); k.action('j0', { a: 'rep', i: (k.g.qs.tous.bon + 1) % 4 }); assert.deepEqual([d.score, e.score], [200, 650]); k.solution(true); d.main = [{ u: 1, k: 'assurance' }]; k.action('j0', { a: 'eclair', u: 1 }); assert.equal(d.score, 500); k.detruire();
 });

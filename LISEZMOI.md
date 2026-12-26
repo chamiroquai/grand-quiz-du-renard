@@ -8,6 +8,8 @@ Un quiz télé de 1 à 6 joueurs. L'écran (PC branché à la télé, ou iPad) f
 3. Le premier arrivé est chef de plateau : il peut lancer la partie, la mettre en pause, et passer à la suite avec le bouton « Suivant » de son téléphone. Le même bouton existe sur l'écran (ou la barre d'espace).
 4. On lit la télé. Le téléphone sert à choisir une carte avant la question, puis à répondre avec quatre boutons de couleur.
 
+Les cartes violettes (éclairs) se jouent sur le moment : elles s'allument sur le téléphone quand elles peuvent servir. À l'épreuve du Buzzer, on peut buzzer avant de voir les réponses, à ses risques et périls.
+
 Le type de partie choisi au début décide des épreuves que le renard peut tirer au sort : **Surprise** (toutes), **Famille** (sans buzzer ni pari), **Nerfs d'acier** (buzzer, paris et question solo). Le rythme règle le temps de réponse, compté une fois la question lue.
 
 Il faut Internet sur tous les appareils. Le jeu relie d'abord les téléphones à l'écran directement par le wifi ; si la box l'empêche, il passe par un relais public, avec des messages chiffrés.
@@ -18,7 +20,7 @@ Dépose un PNG au bon nom, rien d'autre à changer. Fond transparent, sauf le d�
 | Dossier | Noms des fichiers | Taille conseillée |
 |---|---|---|
 | `images/avatars/` | `ours` `lapin` `grenouille` `hibou` `herisson` `panda` `chat` `loutre` | 1024 × 1024 |
-| `images/cartes/` | `encre` `melange` `chrono` `gel` `vol` `bouclier` `miroir` `moitie` `double` `theme` | 1024 × 1024 |
+| `images/cartes/` | `encre` `melange` `chrono` `gel` `vol` `bouclier` `miroir` `moitie` `double` `theme` `copieur` `oeil` `racket` `assurance` | 1024 × 1024 |
 | `images/animateur/` | `content` (écran d'accueil) | 1024 × 1024 |
 | `images/decor/` | `plateau` (remplace l'arc orange derrière les personnages 3D) | 1920 × 1080 |
 | `images/` | `icone` (icône sur l'écran d'accueil) | 512 × 512 |

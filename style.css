@@ -163,3 +163,14 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; } legend { font-weigh
 /* Tutoriel des cartes : le panneau dit déjà tout, la bulle le masquerait */
 .plateau[data-phase=tuto] .bulle { display: none; } .plateau[data-phase=tuto] .panneau { padding: calc(var(--u) * .8); } .plateau[data-phase=tuto] .panneau .titre { font-size: calc(var(--u) * 2.8); } .plateau[data-phase=tuto] .grand { gap: calc(var(--u) * .5); }
 .plateau[data-phase=solution] .panneau { gap: calc(var(--u) * .5); padding-block: calc(var(--u) * .5); } .manette-locale .points { font-size: clamp(2.2rem, 5.5vw, 5rem) !important; }
+
+/* Cartes éclair et buzz à l'aveugle */
+.mini.eclair, .carte.eclair, .famille.eclair { background: #7a3ce0; color: #fff; }
+.eclairs { display: flex; gap: .6rem; justify-content: center; width: 100%; flex-wrap: wrap; } .eclair { font: inherit; } button.eclair { display: flex; align-items: center; gap: .6rem; border: 3px solid var(--creme); border-radius: 14px; background: #7a3ce0; color: #fff; padding: .35rem .9rem; text-align: left; box-shadow: 0 4px 0 #3f1a80; animation: allume .7s infinite alternate; } button.eclair small { display: block; font-size: .85rem; line-height: 1.15; } button.eclair .dessin { font-size: 1.7rem; } @keyframes allume { to { box-shadow: 0 4px 0 #3f1a80, 0 0 0 5px #b48cff; } }
+.risque { display: flex; align-items: center; justify-content: center; gap: 1.6rem; flex-wrap: wrap; } .risque .buzzer { width: min(62vmin, 44vw); height: min(62vmin, 44vw); font-size: clamp(1.5rem, 8vmin, 3rem); line-height: 1.05; } .risque > div { flex: 0 1 17rem; display: grid; gap: .6rem; justify-items: center; }
+.manette[data-phase=risque] { --f: #8c2560; } .manette-locale .risque .buzzer { width: min(20vw, 40vh); height: min(20vw, 40vh); font-size: 1.5rem; }
+.eclairs-tele { position: absolute; right: calc(var(--u) * 2.5); top: 54%; display: grid; gap: calc(var(--u) * .4); justify-items: end; } .eclairs-tele p { background: #7a3ce0; color: #fff; font-weight: 800; font-size: calc(var(--u) * 1.7); padding: .2em .8em; border-radius: 99px; border: calc(var(--u) * .2) solid var(--creme); animation: surgit .35s; } @keyframes surgit { from { transform: scale(.4); } }
+.familles { grid-template-columns: repeat(4, 1fr); } .familles.une { grid-template-columns: repeat(2, minmax(0, 40%)); } .famille { font-size: calc(var(--u) * 1.3); }
+@media (prefers-reduced-motion: reduce) { button.eclair, .eclairs-tele p { animation: none; } }
+.plateau[data-phase=risque] .panneau, .plateau[data-phase=lecture] .panneau { gap: calc(var(--u) * .5); padding-block: calc(var(--u) * .5); } .plateau[data-phase=risque] .buzzez { font-size: calc(var(--u) * 2.6); }
+@media (max-height: 480px) { .eclairs { flex-wrap: nowrap; } button.eclair { padding: .15rem .7rem; } button.eclair small { font-size: .78rem; } }

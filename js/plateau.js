@@ -1,5 +1,5 @@
 // Le plateau : l'écran commun (PC branché à la télé, ou iPad recopié). C'est lui qui fait tourner la partie.
-import { TITRE, THEMES, AVATARS, CARTES, EQUIPES, PROFILS, DIFFICULTES, LONGUEURS, JOUEURS_MAX, RYTHMES, TYPES } from './config.js';
+import { TITRE, THEMES, AVATARS, CARTES, EQUIPES, PROFILS, POINTS, DIFFICULTES, LONGUEURS, JOUEURS_MAX, RYTHMES, TYPES } from './config.js';
 import { Jeu, lireQuestions } from './engine.js';
 import { Salle, nouveauCode } from './net.js';
 import { jouer, ambiance, reveiller, couper, muet, baisser } from './audio.js';
@@ -15,8 +15,8 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   let code = reprise?.code || nouveauCode(), salle, etatNet = { direct: false, secours: false }, scene = null, fini = false, manetteLocale = null, veille = null, qr = {};
   const lien = new Map(), titulaires = new Map(); // appareil -> joueur, joueur -> appareil
 
-  racine.innerHTML = `<div class="plateau ${seul ? 'seul' : ''}"><div class="scene"><canvas></canvas><div class="haut"><header></header><section class="panneau"></section></div><div class="bulle"></div><div class="noms"></div></div><nav class="regie"></nav>${seul ? '<div class="manette-locale"></div>' : ''}</div>`;
-  const $ = s => racine.querySelector(s), entete = $('header'), panneau = $('.panneau'), bulle = $('.bulle'), noms = $('.noms'), regie = $('.regie'), boite = $('.scene');
+  racine.innerHTML = `<div class="plateau ${seul ? 'seul' : ''}"><div class="scene"><canvas></canvas><div class="haut"><header></header><section class="panneau"></section></div><div class="bulle"></div><div class="eclairs-tele" aria-live="polite"></div><div class="noms"></div></div><nav class="regie"></nav>${seul ? '<div class="manette-locale"></div>' : ''}</div>`;
+  const $ = s => racine.querySelector(s), entete = $('header'), panneau = $('.panneau'), bulle = $('.bulle'), zoneEclairs = $('.eclairs-tele'), noms = $('.noms'), regie = $('.regie'), boite = $('.scene');
 
   const jeu = new Jeu({
     questions: textes.flat(), vitesse: window.__VITESSE || 1, vues: new Set(stock('vues') || []), onVue: s => stock('vues', [...s]),
@@ -54,6 +54,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (['intro', 'cartes', 'mise', 'scores'].includes(nom)) scene?.animer('renard', 'parle');
     if (nom === 'attaque') { scene?.animer(d.id, 'choc'); if (!muet) V.dire([`${jeu.joueur(d.de)?.nom} envoie ${CARTES[d.k].nom} à ${jeu.joueur(d.id)?.nom}.`]); }
     if (!muet && nom === 'bouclier') V.dire([`${jeu.joueur(d.id)?.nom} se protège !`]); if (!muet && nom === 'miroir') V.dire([`Miroir ! Retour à l'envoyeur, c'est pour ${jeu.joueur(d.id)?.nom}.`]);
+    if (nom === 'eclair') { scene?.animer(d.id, 'saut'); if (d.vers !== d.id) scene?.animer(d.vers, 'choc'); if (!muet) { const a = jeu.joueur(d.de)?.nom, b = jeu.joueur(d.vers)?.nom; V.dire([{ copieur: `${a} copie sur ${b} !`, oeil: `${a} parie que ${b} va se tromper !`, racket: `Racket ! ${a} prend ${d.pts} points à ${b}.`, assurance: `${a} était assuré. Points remboursés !` }[d.k]]); } }
     if (nom === 'miroir' || nom === 'bouclier' || nom === 'joker') scene?.animer(d.id, 'saut');
     if (nom === 'faux') scene?.animer(d.id, 'triste');
     if (nom === 'bien') { d.gagnants.forEach(id => scene?.animer(id, 'joie')); scene?.animer('renard', 'saut'); jeu.g.joueurs.filter(j => !d.gagnants.includes(j.id)).forEach(j => scene?.animer(j.id, 'triste')); }
@@ -76,7 +77,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   const choix = (k, o, v) => `<div class="choix" role="group">${Object.entries(o).map(([id, x]) => `<button data-reglage="${k}" data-v="${id}" aria-pressed="${v === id}">${x.nom}${x.detail ? `<small>${x.detail}</small>` : ''}</button>`).join('')}</div>`;
   const grille = (q, cls = '') => `<div class="propositions ${cls}">${q.opts.map((t, i) => {
     const g = jeu.g, sol = g.phase === 'solution', montre = sol || g.phase === 'revelation', qui = montre ? g.joueurs.filter(j => jeu.questionDe(j) === q && j.rep && j.rep.i === i) : [];
-    return `<div class="prop c${i} ${sol ? (i === q.bon ? 'bonne' : 'mauvaise') : ''} ${g.phase === 'lecture' && jeu.voix && !lues.has(q.id + i) ? 'muette' : ''}"><b>${LETTRE[i]}</b><span>${esc(t)}</span>${qui.length ? `<em>${qui.map(j => `<i>${dessin('avatars', j.avatar, AVATARS[j.avatar].icone)} ${esc(j.nom)}</i>`).join('')}</em>` : ''}</div>`;
+    return `<div class="prop c${i} ${sol ? (i === q.bon ? 'bonne' : 'mauvaise') : ''} ${g.masque || (g.phase === 'lecture' && jeu.voix && !lues.has(q.id + i)) ? 'muette' : ''}"><b>${LETTRE[i]}</b><span>${esc(t)}</span>${qui.length ? `<em>${qui.map(j => `<i>${dessin('avatars', j.avatar, AVATARS[j.avatar].icone)} ${esc(j.nom)}</i>`).join('')}</em>` : ''}</div>`;
   }).join('')}</div>`;
   const lues = new Set(); // réponses déjà lues à voix haute
   const suivant = t => `<button class="bouton suivant-tele" data-r="suivant">${t || 'Suivant'} ▸</button>`;
@@ -91,16 +92,17 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
         <div class="paire lancer">${choixVoix()}<button class="bouton gros" data-demarrer ${err ? 'disabled' : ''}>${err && g.joueurs.length === 0 ? 'En attente des joueurs' : 'Lancer la partie'}</button></div>${err && g.joueurs.length ? `<p class="note">${err}</p>` : ''}</div></div>`;
     },
     intro: g => `<div class="grand"><p>Épreuve ${g.manche + 1} sur ${g.programme.length}</p><h1 class="titre geant">${jeu.manche.nom}</h1><p class="regle">${jeu.manche.regle}</p></div>`,
-    tuto: g => `<div class="grand"><h1 class="titre">Les cartes</h1><div class="familles ${g.joueurs.length > 1 ? '' : 'une'}">${[['attaque', 'Attaques', 'contre un adversaire'], ['defense', 'Défenses', 'quand on t\'attaque'], ['joker', 'Jokers', 'pour t\'aider']].filter(f => g.joueurs.length > 1 || f[0] === 'joker').map(([t, n, q]) => `<div class="famille ${t}"><h2>${n} <small>${q}</small></h2>${Object.entries(CARTES).filter(([, c]) => c.type === t).map(([k, c]) => `<p>${dessin('cartes', k, c.icone)} <b>${c.nom}</b> ${c.effet}</p>`).join('')}</div>`).join('')}</div></div>`,
+    tuto: g => `<div class="grand"><h1 class="titre">Les cartes</h1><div class="familles ${g.joueurs.length > 1 ? '' : 'une'}">${[['attaque', 'Attaques', 'contre un adversaire'], ['defense', 'Défenses', 'quand on t\'attaque'], ['joker', 'Jokers', 'pour t\'aider'], ['eclair', 'Éclairs', 'au bon moment']].filter(f => g.joueurs.length > 1 || ['joker', 'eclair'].includes(f[0])).map(([t, n, q]) => `<div class="famille ${t}"><h2>${n} <small>${q}</small></h2>${Object.entries(CARTES).filter(([, c]) => c.type === t && (g.joueurs.length > 1 || c.type === 'joker' || c.solo)).map(([k, c]) => `<p>${dessin('cartes', k, c.icone)} <b>${c.nom}</b> ${c.effet}</p>`).join('')}</div>`).join('')}</div></div>`,
     theme: g => { const v = jeu.joueur(g.vedette), m = jeu.manche.theme; return `<div class="grand"><h1 class="titre">${m === 'vote' ? 'Votez pour un thème !' : m === 'gril' ? `Quel thème pour ${esc(v?.nom)} ?` : `${esc(v?.nom)} choisit le thème`}</h1>${urnes(g)}${attente()}</div>`; },
     verdict: g => `<div class="grand"><p>Le thème est</p><h1 class="titre geant">${THEMES[g.theme].icone} ${THEMES[g.theme].nom}</h1>${urnes(g)}</div>`,
     cartes: g => `<div class="grand"><p>Prochain thème</p><h1 class="titre">${THEMES[g.theme].icone} ${THEMES[g.theme].nom}</h1>${g.attaques.length ? `<div class="attaques">${g.attaques.map(a => `<div class="attaque ${a.etat}"><span class="carte-tele">${dessin('cartes', a.k, CARTES[a.k].icone, CARTES[a.k].nom)}</span><span>${a.etat === 'bloquee' ? `${nom(a.vers)} bloque ${CARTES[a.k].nom} !` : a.rebonds ? `Miroir ! ${CARTES[a.k].nom} retourne sur ${nom(a.vers)}` : `${nom(a.de)} attaque ${nom(a.vers)} : ${CARTES[a.k].nom}`}<small>${CARTES[a.k].effet}</small></span></div>`).join('')}</div>` : '<p class="regle">Choisissez une carte sur votre téléphone, ou gardez-la.</p>'}${attente()}</div>`,
     mise: g => `<div class="grand"><p>Faites vos jeux</p><h1 class="titre geant">${THEMES[g.theme].icone} ${THEMES[g.theme].nom}</h1><p class="regle">Combien de points pariez-vous sur votre réponse ?</p>${attente()}</div>`,
-    lecture: g => enonce(g, true),
+    lecture: g => (g.risque ? `<p class="qui-repond">${nom(g.risque)} a buzzé à l'aveugle !</p>` : '') + enonce(g, true),
+    risque: g => `${compteur()}<p class="buzzez">Buzz à l'aveugle : +${POINTS.risque} ou -${POINTS.erreurRisque} !</p>${enonce(g, true)}`,
     question: g => compteur() + enonce(g, true),
     decompte: g => `<div class="gros-decompte" data-reste></div>${enonce(g, true)}`,
     buzz: g => `<p class="buzzez">Buzzez !</p>${enonce(g, true)}`,
-    reponse: g => `${compteur()}<p class="qui-repond">${nom(g.repond)} a buzzé !</p>${enonce(g, true)}`,
+    reponse: g => `${compteur()}<p class="qui-repond">${nom(g.repond)} ${g.risque ? 'a buzzé à l\'aveugle' : 'a buzzé'} !</p>${enonce(g, true)}`,
     revelation: g => enonce(g, true) + muets(g),
     solution: g => { const l = [...new Set(g.joueurs.map(j => jeu.questionDe(j)))].map(q => q?.info).filter(Boolean); const multi = Object.keys(g.qs).length > 1; return enonce(g, true) + (multi ? '' : `<p class="gains">${g.joueurs.filter(j => j.gain).map(j => `<span class="${j.gain > 0 ? '' : 'moins'}">${esc(j.nom)} ${j.gain > 0 ? '+' : ''}${nb(j.gain)}</span>`).join('') || 'Personne ne marque.'}</p>`) + (l.length ? `<p class="info">${esc(l[0])}</p>` : ''); },
     scores: () => `<div class="grand"><h1 class="titre">Les scores</h1>${tableau()}${vannes()}</div>`,
@@ -114,6 +116,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (l.length === 1) return `${t}<h1 class="question ${l[0][1].q.length > 70 ? 'longue' : ''}">${esc(l[0][1].q)}</h1>${avec ? grille(l[0][1]) : ''}`;
     return `${t}<div class="colonnes n${l.length}">${l.map(([p, q]) => `<div><p class="niveau">${PROFILS[p].nom}</p><h1 class="question">${esc(q.q)}</h1>${avec ? grille(q, 'serre') : ''}</div>`).join('')}</div>`;
   }
+  const texteEclair = e => { const a = nom(e.de), b = nom(e.vers); return { copieur: `${a} copie sur ${b} !`, oeil: !e.juge ? `${a} parie que ${b} va se tromper` : e.pts > 0 ? `${a} gagne son pari : +${nb(e.pts)}` : `${a} perd son pari${e.pts ? ` : ${nb(e.pts)}` : ''}`, racket: `${a} prend ${nb(e.pts)} points à ${b} !`, assurance: `${a} récupère ${nb(e.pts)} points` }[e.k]; };
   const vannes = (n = 3) => { const l = jeu.g.vannes.slice(-n); return l.length ? `<div class="vannes-tele">${l.map((x, i) => `<p class="${i === l.length - 1 ? 'neuve' : ''}"><b>${nom(x.de)}</b> ${esc(x.texte)}</p>`).join('')}</div>` : ''; };
   function tableau() {
     const g = jeu.g; const l = g.mode === 'equipes' ? jeu.scoresEquipes().map((s, i) => ({ nom: EQUIPES[i].nom, score: s, couleur: EQUIPES[i].couleur })) : g.joueurs.map((j, i) => ({ nom: esc(j.nom), score: j.score, couleur: COULEURS[i % 6] }));
@@ -124,15 +127,15 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (fini) return; const g = jeu.g, enPartie = !['lobby', 'fin'].includes(g.phase); $('.plateau').dataset.phase = g.phase;
     poser(entete, enPartie ? `<b>${jeu.manche.nom}</b><span>${['intro', 'scores', 'tuto'].includes(g.phase) ? '' : `Question ${Math.min(g.num + 1, jeu.nbQuestions)} sur ${jeu.nbQuestions}`}</span>${g.duree ? '<div class="barre"><i></i></div>' : ''}${!g.pause && jeu.peutAvancer() ? suivant(jeu.attendus().length ? 'Ne plus attendre' : '') : ''}` : '');
     poser(panneau, g.pause ? '<div class="grand"><h1 class="titre geant">Pause</h1></div>' : ecrans[g.phase](g));
-    poser(bulle, esc(g.replique));
+    poser(bulle, esc(g.replique)); poser(zoneEclairs, enPartie ? g.eclairs.slice(-3).map(e => `<p>${dessin('cartes', e.k, CARTES[e.k].icone)} ${texteEclair(e)}</p>`).join('') : '');
     const l = g.joueurs.map((j, i) => ({ id: j.id, avatar: j.avatar, enLigne: j.enLigne, couleur: g.mode === 'equipes' ? EQUIPES[j.equipe].couleur : COULEURS[i % 6] }));
     const s = JSON.stringify(l); if (scene && scene.sig !== s) { scene.sig = s; scene.maj(l); placerNoms(); }
     poser(noms, g.joueurs.map((j, i) => {
-      const signe = !j.enLigne ? '💤' : g.phase === 'question' && j.rep ? '✓' : (g.phase === 'mise' && j.mise !== null) || (g.phase === 'theme' && g.votes[j.id]) ? '✓' : g.phase === 'cartes' && j.pret ? '✓' : g.phase === 'solution' && j.gain ? (j.gain > 0 ? '+' : '') + nb(j.gain) : '';
+      const signe = !j.enLigne ? '💤' : g.phase === 'question' && j.rep ? '✓' : (g.phase === 'mise' && j.mise !== null) || (g.phase === 'risque' && j.passe) || (g.phase === 'theme' && g.votes[j.id]) ? '✓' : g.phase === 'cartes' && j.pret ? '✓' : g.phase === 'solution' && j.gain ? (j.gain > 0 ? '+' : '') + nb(j.gain) : '';
       return `<button class="nom ${g.repond === j.id || (g.vedette === j.id && enPartie && g.phase !== 'scores') ? 'parle' : ''} ${j.enLigne ? '' : 'absent'}" data-joueur="${esc(j.id)}" ${g.phase === 'lobby' && !seul ? 'title="Toucher pour retirer du plateau"' : ''} style="--c:${l[i].couleur}">${scene ? '' : dessin('avatars', j.avatar, AVATARS[j.avatar].icone)}<span>${esc(j.nom)}</span>${g.phase === 'lobby' ? `<small>${PROFILS[j.profil].nom}</small>` : `<b>${nb(j.score)}</b>`}${signe ? `<em class="${j.gain < 0 ? 'moins' : ''}">${signe}</em>` : ''}</button>`;
     }).join('') + (g.phase === 'lobby' && !g.joueurs.length ? `<p class="vide">Le plateau attend ses candidats (${JOUEURS_MAX} maximum)</p>` : '')); placerNoms();
     poser(regie, `${enPartie ? `<button data-r="pause">${g.pause ? 'Reprendre' : 'Pause'}</button><button data-r="passer">Passer</button>` : ''}<button data-r="son" aria-pressed="${!muet}">Son ${muet ? 'coupé' : 'actif'}</button><button data-r="voix" aria-pressed="${V.active}">Présentateur ${V.active ? 'à voix haute' : 'muet'}</button>${document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen ? '<button data-r="plein">Plein écran</button>' : ''}<button data-r="quitter">${quitte ? 'Confirmer ?' : 'Quitter'}</button>`);
-    ambiance(g.pause ? null : ['lobby', 'fin', 'scores', 'cartes', 'mise', 'tuto', 'intro', 'theme', 'verdict'].includes(g.phase) ? 'groove' : ['question', 'reponse', 'buzz', 'decompte'].includes(g.phase) ? 'suspense' : null);
+    ambiance(g.pause ? null : ['lobby', 'fin', 'scores', 'cartes', 'mise', 'tuto', 'intro', 'theme', 'verdict'].includes(g.phase) ? 'groove' : ['question', 'reponse', 'buzz', 'decompte', 'risque'].includes(g.phase) ? 'suspense' : null);
     parler();
   }
   // Ce que dit le présentateur à chaque étape.
@@ -144,13 +147,13 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (avant === 'pause' && g.phase !== 'lecture') return;
     if (['scores', 'fin'].includes(g.phase) && g.vannes.length) { const x = g.vannes.at(-1); if (!muet) V.dire([`${n(x.de)} : ${x.texte}`]); return; }
     // Chaque réponse apparaît à l'écran au moment où elle est lue.
-    const lire = q => [q.q, ...q.opts.map((o, i) => ({ t: `${LETTRE[i]}. ${o}.`, avant: () => { lues.add(q.id + i); dessiner(); } }))];
+    const lireReponses = q => q.opts.map((o, i) => ({ t: `${LETTRE[i]}. ${o}.`, avant: () => { lues.add(q.id + i); dessiner(); } })), lire = q => [q.q, ...(g.masque ? [] : lireReponses(q))];
     const t = {
       lobby: () => [g.replique], intro: () => [`${g.manche === g.programme.length - 1 ? 'Dernière épreuve' : `Épreuve ${g.manche + 1}`} : ${jeu.manche.nom}.`, jeu.manche.regle], tuto: () => [g.replique],
       theme: () => [{ vote: 'Votez pour un thème !', joueur: `${n(g.vedette)}, à toi de choisir le thème.`, gril: `${n(g.vedette)} passe sur le gril. Les autres, imposez-lui un thème !` }[jeu.manche.theme]], verdict: () => [`Ce sera : ${THEMES[g.theme].nom}.`],
       cartes: () => [jeu.manche.theme ? '' : `Prochain thème : ${THEMES[g.theme].nom}.`, g.num === 0 ? 'Choisissez une carte, ou gardez-la.' : ''], mise: () => [`${THEMES[g.theme].nom}. Combien pariez-vous ?`],
-      lecture: () => { lues.clear(); return [/^(cartes|mise|verdict|pause)/.test(avant) ? '' : `Thème : ${THEMES[g.theme].nom}.`, ...qs.flatMap(([p, q]) => [qs.length > 1 ? `Question ${PROFILS[p].nom}.` : '', ...lire(q)])]; },
-      question: () => [jeu.manche.type === 'gril' ? `À toi, ${n(g.vedette)} !` : 'À vous !'], reponse: () => [`${n(g.repond)} !`], decompte: () => g.exclus.length ? [g.replique] : [], revelation: () => [jeu.manche.type === 'gril' ? 'Voyons ça.' : 'Voyons vos réponses.'],
+      lecture: () => { lues.clear(); if (jeu.manche.type === 'buzz' && !g.masque) return [g.risque ? `${n(g.risque)} prend le risque !` : 'Voici les réponses.', ...lireReponses(qs[0][1])]; return [/^(cartes|mise|verdict|pause)/.test(avant) ? '' : `Thème : ${THEMES[g.theme].nom}.`, ...qs.flatMap(([p, q]) => [qs.length > 1 ? `Question ${PROFILS[p].nom}.` : '', ...lire(q)])]; },
+      question: () => [jeu.manche.type === 'gril' ? `À toi, ${n(g.vedette)} !` : 'À vous !'], risque: () => [g.replique], reponse: () => [g.risque ? `À toi, ${n(g.repond)} !` : `${n(g.repond)} !`], decompte: () => g.exclus.length ? [g.replique] : [], revelation: () => [jeu.manche.type === 'gril' ? 'Voyons ça.' : 'Voyons vos réponses.'],
       solution: () => [...(qs.length > 1 ? qs.map(([p, q]) => `Question ${PROFILS[p].nom} : ${q.opts[q.bon]}.`) : [`La bonne réponse : ${qs[0][1].opts[qs[0][1].bon]}.`]), qs.length > 1 ? '' : qs[0][1].info || g.replique],
       scores: () => { const l = [...g.joueurs].sort((a, b) => b.score - a.score); return [g.replique, !g.cible && l.length > 1 && l[0].score > l[1].score ? `${l[0].nom} est en tête.` : '']; },
       fin: () => { const l = g.joueurs.filter(j => jeu.rang(j) === 1); return [g.mode === 'equipes' ? 'La partie est terminée !' : l.length === 1 ? `Victoire de ${l[0].nom} !` : 'Égalité !', g.cible ? `Et le gage : ${n(g.cible)} ${g.gage}.` : g.replique]; },

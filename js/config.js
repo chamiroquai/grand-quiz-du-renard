@@ -69,7 +69,7 @@ export const RYTHMES = {
 // theme : « vote » (tout le monde), « joueur » (chacun son tour choisit), « gril » (les autres l'imposent)
 export const MANCHES = [
   { id: 'echauffement', nom: 'L\'Échauffement', type: 'tous', q: 3, coef: 1, regle: 'Tout le monde répond. Une bonne réponse rapporte 100 points, rapide ou pas.' },
-  { id: 'buzzer', nom: 'Le Buzzer', type: 'buzz', q: 3, coef: 1, regle: 'Attendez la fin du compte à rebours, puis buzzez ! Bonne réponse : 200 points. Erreur : 100 points de moins.' },
+  { id: 'buzzer', nom: 'Le Buzzer', type: 'buzz', q: 3, coef: 1, regle: 'Buzzez avant de voir les réponses, si vous osez : 400 points si c\'est juste, mais 300 points et une carte en moins si c\'est faux ! Sinon, attendez les réponses : 200 points, ou 100 de moins.' },
   { id: 'mise', nom: 'La Mise', type: 'mise', q: 3, coef: 1, regle: 'Tu vois le thème et tu paries des points. Ensuite, chacun répond à une question de son niveau.' },
   { id: 'vote', nom: 'Le Grand Vote', type: 'tous', theme: 'vote', q: 3, coef: 1, min: 2, regle: 'Votez pour le thème sur vos téléphones. Le thème gagnant est pour tout le monde. Bonne réponse : 100 points.' },
   { id: 'antenne', nom: 'À toi l\'antenne', type: 'tous', theme: 'joueur', q: 'joueurs', coef: 1, regle: 'Chacun son tour choisit le thème, et tout le monde répond. Bonne réponse : 100 points.' },
@@ -78,16 +78,18 @@ export const MANCHES = [
 export const FINALE = { id: 'finale', nom: 'La Finale', type: 'tous', q: 4, coef: 2, regle: 'Tout le monde répond, et les points comptent double. Les derniers reçoivent une carte Double.' };
 
 // vitesse : prime maximale pour une réponse rapide (0 = seule la bonne réponse compte)
-export const POINTS = { base: 100, vitesse: 0, buzz: 200, erreurBuzz: 100, vol: 150, gril: 300, piege: 100 };
+// risque : buzz à l'aveugle, avant de voir les réponses (une erreur coûte aussi une carte)
+export const POINTS = { base: 100, vitesse: 0, buzz: 200, erreurBuzz: 100, risque: 400, erreurRisque: 300, vol: 150, gril: 300, piege: 100, oeil: 150, erreurOeil: 100 };
 export const MISES = [50, 100, 250, 'tapis'];
 export const MAIN_MAX = 4;
 export const JOUEURS_MAX = 6;
 
 // Durées en millisecondes. Les autres étapes n'ont pas de chrono : on avance avec le bouton « Suivant ».
-export const TEMPS = { decompte: 3000, buzz: 20000, reponseBuzz: 15000, revelation: 4000, verdict: 4000 };
+export const TEMPS = { decompte: 3000, risque: 15000, buzz: 20000, reponseBuzz: 15000, revelation: 4000, verdict: 4000 };
 export const CARTES_DEPART = 2;
 
-// quand : 'cartes' = avant la question, 'contre' = seulement en réponse à une attaque
+// attaque et joker : avant la question. defense : en réponse à une attaque. eclair : à l'instant où la carte peut servir.
+// solo : la carte existe aussi quand on joue seul.
 export const CARTES = {
   encre:    { nom: 'Encre',     type: 'attaque', icone: '🦑', effet: 'De l\'encre cache ses boutons.', subi: 'De l\'encre cache tes boutons : frotte pour les retrouver !', poids: 3 },
   melange:  { nom: 'Mélange',   type: 'attaque', icone: '🌀', effet: 'Ses boutons changent de place.', subi: 'Tes boutons vont changer de place : fie-toi aux lettres.', poids: 3 },
@@ -99,6 +101,10 @@ export const CARTES = {
   moitie:   { nom: '50/50',     type: 'joker',   icone: '✂️', effet: 'Il ne te reste que deux réponses possibles.', poids: 3 },
   double:   { nom: 'Double',    type: 'joker',   icone: '✨', effet: 'Tes points comptent double sur la question.', poids: 3 },
   theme:    { nom: 'Zapping',   type: 'joker',   icone: '📺', effet: 'Tu choisis le prochain thème.', poids: 2 },
+  copieur:   { nom: 'Copieur',      type: 'eclair', icone: '🐒', effet: 'Tu vois ce qu\'un autre a répondu.', poids: 2 },
+  oeil:      { nom: 'Mauvais œil',  type: 'eclair', icone: '🧿', effet: 'Parie qu\'il va se tromper : +150 ou -100.', poids: 2 },
+  racket:    { nom: 'Racket',       type: 'eclair', icone: '💰', effet: 'Prends la moitié du plus gros gain.', poids: 2 },
+  assurance: { nom: 'Assurance',    type: 'eclair', icone: '🪂', effet: 'Récupère les points que tu viens de perdre.', poids: 2, solo: true },
 };
 
 // Le dessin cherché est images/avatars/<id>.png, l'emoji sert en attendant.
@@ -132,10 +138,11 @@ export const REPLIQUES = {
   lobby: ['Bienvenue ! Je suis votre animateur. Un renard. Pas un chat.', 'Scannez le code, je ne mords pas. Je ne griffe pas non plus : je suis un RENARD.', 'Quelqu\'un a dit « minou » ? J\'ai très bien entendu.'],
   intro: ['Nouvelle manche ! Et non, je ne ronronne pas.', 'On passe à la suite. Oreilles pointues, queue touffue : renard.', 'Accrochez-vous à vos pupitres !'],
   cartes: ['Choisissez une carte, ou gardez-la. On a tout notre temps.', 'Une petite crasse avant la question ?', 'C\'est le moment d\'être rusé comme moi.'],
-  tuto: ['Un mot sur les cartes. Les rouges attaquent un adversaire. Les bleues te protègent quand on t\'attaque. Les jaunes t\'aident. On les choisit sur son téléphone, avant chaque question.'],
-  tutoSeul: ['Un mot sur les cartes. Les jaunes t\'aident. Tu les choisis avant chaque question.'],
+  tuto: ['Un mot sur les cartes. Les rouges attaquent un adversaire. Les bleues te protègent quand on t\'attaque. Les jaunes t\'aident. On les choisit sur son téléphone, avant chaque question. Et les violettes sont des éclairs : quand l\'une d\'elles peut servir, elle s\'allume sur ton téléphone. À toi de dégainer !'],
+  tutoSeul: ['Un mot sur les cartes. Les jaunes t\'aident. Tu les choisis avant chaque question. La violette s\'allume quand elle peut servir.'],
   mise: ['Combien pariez-vous ? Soyez fous, ce ne sont pas mes points.', 'Faites vos jeux !'],
   question: ['Écoutez bien...', 'Attention, celle-ci a du poil.', 'Concentration !', 'Top !'],
+  risque: ['Qui ose buzzer sans voir les réponses ?', 'Quatre cents points pour les inconscients. Quelqu\'un ?', 'Alors, on est joueur ou on est un chat ?'],
   bien: ['Joli ! Même un renard applaudit.', 'Bravo ! Ça mérite un poulet.', 'Quelle truffe !'],
   rate: ['Aïe. Même un chat aurait trouvé. Et je ne les aime pas beaucoup.', 'Personne ? Vraiment personne ?', 'Je préfère ne pas commenter.'],
   faux: ['{nom} a buzzé avant d\'allumer son cerveau.', 'Non, {nom}. Mais quelle assurance !', 'Raté, {nom} ! Le doigt est rapide, le reste suit.', '{nom} vient d\'inventer une réponse. Bel effort.'],

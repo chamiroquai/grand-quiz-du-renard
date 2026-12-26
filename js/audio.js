@@ -54,6 +54,7 @@ const SONS = {
   valide: () => note(700, 0, .08, { type: 'triangle', v: .25, vers: 1000 }),
   bien: () => { [523, 659, 784, 1047].forEach((f, i) => accord([f, f * 1.25], i * .09, i === 3 ? .7 : .12, .1)); bruit(.27, .9, { v: .08, f: 3000 }); },
   rate: () => { [392, 370, 349].forEach((f, i) => note(f, i * .22, .2, { type: 'sawtooth', v: .2, filtre: 1600 })); note(330, .66, .8, { type: 'sawtooth', v: .22, vers: 240, filtre: 1500 }); },
+  eclair: () => { note(500, 0, .12, { type: 'square', v: .18, vers: 1500 }); note(1800, .1, .25, { type: 'triangle', v: .3, vers: 900 }); },
   faux: () => { note(150, 0, .5, { type: 'sawtooth', v: .3, vers: 110 }); note(158, 0, .5, { type: 'square', v: .2, vers: 112 }); },
   attaque: () => { bruit(0, .35, { f: 800, vers: 4000, type: 'bandpass', v: .5 }); note(300, .25, .3, { type: 'sawtooth', v: .25, vers: 70 }); },
   joker: () => [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .05, .2, { type: 'sine', v: .2 })),

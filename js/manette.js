@@ -1,5 +1,5 @@
 // La manette : ce que chaque joueur voit sur son téléphone. Elle affiche la vue envoyée par l'écran et renvoie des actions.
-import { AVATARS, AGES, CARTES, THEMES, EQUIPES } from './config.js';
+import { AVATARS, AGES, CARTES, THEMES, EQUIPES, POINTS } from './config.js';
 import { BUZZ, jouer, reveiller } from './audio.js';
 import { esc, LETTRE, nb, dessin, poser, stock, surDessin } from './ui.js';
 
@@ -66,7 +66,7 @@ export function creerManette(racine, { envoyer, surQuitter, surModifier }) {
         ${v.chef ? `<button class="bouton gros" data-act='{"a":"demarrer"}' ${v.bloque ? 'disabled' : ''}>Lancer la partie</button><p class="note">${v.bloque || `${v.joueurs.length} joueur${v.joueurs.length > 1 ? 's' : ''} sur le plateau`}</p>` : ''}
         <p><button class="lien" data-modif>Changer mon nom, mon animal ou mon buzz</button></p>`;
     },
-    tuto: () => `<h2>Tes cartes de départ</h2><div class="main-cartes">${v.moi.main.map(c => carte(c)).join('')}</div><p class="note">Tu pourras en jouer une avant chaque question.</p>`,
+    tuto: () => `<h2>Tes cartes de départ</h2><div class="main-cartes">${v.moi.main.map(c => carte(c)).join('')}</div><p class="note">Tu pourras en jouer une avant chaque question.${v.moi.main.some(c => CARTES[c.k].type === 'eclair') ? ' La violette s\'allumera quand elle pourra servir.' : ''}</p>`,
     intro: () => regarde(v.manche.nom),
     theme() {
       if (!v.options) return regarde(v.vedette === v.moi.id ? 'Les autres choisissent ton thème…' : `${nomDe(v.vedette)} choisit le thème`);
@@ -84,25 +84,31 @@ export function creerManette(racine, { envoyer, surQuitter, surModifier }) {
         return `<div class="detail">${carte(c)}<div><h2>${d.type === 'attaque' ? 'Contre qui ?' : c.k === 'theme' ? 'Quel thème ?' : d.nom}</h2><p>${d.effet}</p><div class="cibles">${l.join('')}</div><button class="lien" data-annule>Choisir une autre carte</button></div></div>`;
       }
       if (v.moi.pret) return `<h2>${v.moi.joue ? 'Carte jouée !' : 'C\'est noté !'}</h2>${subi}${attente()}`;
-      return `<h2>Tu joues une carte ?</h2><div class="main-cartes">${v.moi.main.map(c => `<button data-carte="${c.u}" ${v.moi.jouables.includes(c.u) ? '' : 'disabled'}>${carte(c)}${CARTES[c.k].type === 'defense' ? '<em>Garde-la : elle sert quand on t\'attaque</em>' : ''}</button>`).join('')}</div>${subi}<button class="bouton discret" data-act='{"a":"pret"}'>Je garde mes cartes</button>`;
+      return `<h2>Tu joues une carte ?</h2><div class="main-cartes">${v.moi.main.map(c => `<button data-carte="${c.u}" ${v.moi.jouables.includes(c.u) ? '' : 'disabled'}>${carte(c)}${CARTES[c.k].type === 'defense' ? '<em>Garde-la : elle sert quand on t\'attaque</em>' : CARTES[c.k].type === 'eclair' ? '<em>Elle s\'allumera au bon moment</em>' : ''}</button>`).join('')}</div>${subi}<button class="bouton discret" data-act='{"a":"pret"}'>Je garde mes cartes</button>`;
     },
     mise: () => v.moi.mise !== null ? `<h2>Tu mises ${nb(v.moi.mise)} points</h2>${attente()}` : `<h2>Combien paries-tu ?</h2><p>Bonne réponse : tu les gagnes. Erreur : tu les perds.</p><div class="mises">${v.mises.map(m => `<button class="bouton" data-act='${JSON.stringify({ a: 'mise', v: m.v })}'>${m.v === 'tapis' ? '<small>Tapis</small> ' : ''}${nb(m.pts)}</button>`).join('')}</div>`,
-    lecture: () => v.passif ? regarde(`${nomDe(v.vedette)} est sur le gril`) : boutons('Écoute la question…', false),
-    question: () => v.passif ? regarde(`${nomDe(v.vedette)} est sur le gril`) : boutons(v.moi.rep !== null || envoye !== null ? 'C\'est noté !' : '<b class="secondes" data-secondes></b>', v.moi.rep === null && envoye === null),
+    lecture: () => v.passif ? regarde(`${nomDe(v.vedette)} est sur le gril`) : v.masque ? regarde('Écoute la question…') : v.repond && v.repond !== v.moi.id ? regarde(`${nomDe(v.repond)} a buzzé à l'aveugle !`) : boutons(v.repond ? 'À toi ! Écoute les réponses…' : 'Écoute bien…', false),
+    question: () => v.passif ? regarde(`${nomDe(v.vedette)} est sur le gril`) : boutons(v.moi.rep !== null || envoye !== null ? 'C\'est noté !' : `${v.moi.copie ? `${esc(v.moi.copie.nom)} a répondu ${LETTRE[v.moi.copie.i]} ` : ''}<b class="secondes" data-secondes></b>`, v.moi.rep === null && envoye === null),
     decompte: () => v.moi.exclu ? regarde('Tu ne peux plus répondre') : `<button class="buzzer attend" disabled><span><b data-reste></b></span></button>`,
-    buzz() {
-      if (v.moi.exclu) return regarde('Tu ne peux plus répondre');
-      const r = v.retard - ecoule(); if (r > 0) return `<button class="buzzer gele" disabled><span>${v.moi.fx.gel ? '🧊 Gelé' : 'Avance aux enfants'}<b>${Math.ceil(r / 1000)}</b></span></button>`;
-      return `<button class="buzzer ${envoye ? 'presse' : ''}" data-buzz><span>${envoye ? 'Buzzé !' : 'BUZZ'}</span></button>`;
+    risque() {
+      if (v.moi.passe) return regarde('Tu attends les réponses');
+      return `<div class="risque">${rond('Buzz risqué')}<div><h2>Tu buzzes sans voir les réponses ?</h2><p>Juste : <b>+${POINTS.risque}</b><br>Faux : <b>-${POINTS.erreurRisque} et une carte</b></p>${envoye ? '' : '<button class="bouton discret" data-act=\'{"a":"passe"}\'>J\'attends les réponses</button>'}</div></div>`;
     },
+    buzz: () => v.moi.exclu ? regarde('Tu ne peux plus répondre') : rond('BUZZ'),
     reponse: () => v.repond !== v.moi.id ? regarde(`${nomDe(v.repond)} répond`) : boutons(envoye !== null ? 'C\'est noté !' : 'À toi ! <b class="secondes" data-secondes></b>', envoye === null),
     revelation: () => v.passif ? regarde(`${nomDe(v.vedette)} est sur le gril`) : boutons('Voyons les réponses…', false),
     solution() {
-      const g = v.moi.gain; return `<h2 class="points ${g > 0 ? 'gagne' : ''}">${g > 0 ? `+${nb(g)}` : g < 0 ? nb(g) : v.passif ? 'Bien résisté…' : v.moi.rep === null ? 'Pas de réponse' : 'Raté !'}</h2>${v.moi.nouvelle ? `<div class="detail"><p>Tu gagnes une carte :</p>${carte(v.moi.nouvelle)}</div>` : ''}`;
+      const g = v.moi.gain; return `<h2 class="points ${g > 0 ? 'gagne' : ''}">${g > 0 ? `+${nb(g)}` : g < 0 ? nb(g) : v.passif ? 'Bien résisté…' : v.manche.type === 'buzz' && v.moi.rep === null ? 'Rien pour toi' : v.moi.rep === null ? 'Pas de réponse' : 'Raté !'}</h2>${v.moi.nouvelle && v.moi.eclairs.length ? `<p>Tu gagnes la carte <b>${CARTES[v.moi.nouvelle].nom}</b>.</p>` : v.moi.nouvelle ? `<div class="detail"><p>Tu gagnes une carte :</p>${carte(v.moi.nouvelle)}</div>` : ''}${v.moi.perdue ? `<p>Tu perds ta carte <b>${CARTES[v.moi.perdue].nom}</b>.</p>` : ''}`;
     },
     scores: () => v.vanne ? vannes() : `<h2>Tu es ${v.moi.rang === 1 ? 'en tête' : `${v.moi.rang}e`}</h2><p class="enorme">${nb(v.moi.score)}</p>`,
     fin: () => `<h2 class="titre">${v.moi.rang === 1 ? 'Victoire !' : `${v.moi.rang}e place`}</h2>${v.vanne ? vannes() : `<p class="enorme">${nb(v.moi.score)}</p>`}${v.chef ? `<button class="bouton gros" data-act='{"a":"demarrer"}'>Revenir au salon</button>` : '<p>Le chef de plateau peut relancer une partie.</p>'}`,
   };
+  function rond(texte) {
+    const r = v.retard - ecoule(); if (r > 0) return `<button class="buzzer gele" disabled><span>${v.moi.fx.gel ? '🧊 Gelé' : 'Avance aux enfants'}<b>${Math.ceil(r / 1000)}</b></span></button>`;
+    return `<button class="buzzer ${envoye ? 'presse' : ''}" data-buzz><span>${envoye ? 'Buzzé !' : texte}</span></button>`;
+  }
+  // Les cartes éclair n'apparaissent que lorsqu'elles peuvent servir.
+  const eclairs = () => { const l = v.moi.main.filter(c => v.moi.eclairs.includes(c.u) && !(CARTES[c.k] === CARTES.copieur && envoye !== null)); return l.length ? `<div class="eclairs">${l.map(c => { const d = CARTES[c.k]; return `<button class="eclair" data-act='{"a":"eclair","u":${c.u}}'>${dessin('cartes', c.k, d.icone)}<span><b>${d.nom}</b><small>${d.effet}</small></span></button>`; }).join('')}</div>` : ''; };
   function vannes() {
     const x = v.vanne; const gage = x.gage ? `<p><b>${x.moi ? 'Ton gage' : `Le gage de ${nomDe(x.cible)}`} :</b> ${esc(x.gage)}.</p>` : '';
     if (x.reste <= 0 && (x.moi || x.tomates <= 0)) return `<h2>${x.moi ? 'Bien répondu !' : 'Tu as vidé ton sac !'}</h2>${gage}`;
@@ -128,7 +134,7 @@ export function creerManette(racine, { envoyer, surQuitter, surModifier }) {
     // On garde la vanne en cours d'écriture quand l'écran se met à jour.
     const suite = v.suivant ? `<div class="suivant">${v.phase === 'theme' && v.options && !v.vote ? '@' : v.phase === 'cartes' || v.phase === 'mise' ? ((v.phase === 'cartes' ? v.moi.pret && !v.attendus.includes(v.moi.id) : v.moi.mise !== null) ? '' : '@') : ''}<button class="bouton" data-act='${JSON.stringify({ a: 'suivant', p: v.phase, k: v.cle })}'>${v.attendus.length ? 'Ne plus attendre' : 'Suivant'} ▸</button></div>` : '';
     const champ = zone.querySelector('[name=vanne]'), texte = champ?.value, actif = document.activeElement === champ && champ;
-    if (poser(zone, (ecrans[v.phase]?.() || '') + (suite.includes('@') ? '' : suite)) && texte) { const c = zone.querySelector('[name=vanne]'); if (c) { c.value = texte; if (actif) c.focus(); } }
+    if (poser(zone, (ecrans[v.phase]?.() || '') + eclairs() + (suite.includes('@') ? '' : suite)) && texte) { const c = zone.querySelector('[name=vanne]'); if (c) { c.value = texte; if (actif) c.focus(); } }
     dessinerVoile();
   }
   function dessinerVoile() {
@@ -155,7 +161,7 @@ export function creerManette(racine, { envoyer, surQuitter, surModifier }) {
   const lent = setInterval(() => {
     if (!v || v.pause) return;
     if (v.moi.fx.melange && v.q?.opts && envoye === null && (v.phase === 'question' || v.repond === v.moi.id)) { const d = Math.floor(ecoule() / 2500); if (d !== ordre.d) { ordre = [0, 1, 2, 3].sort(() => Math.random() - .5); ordre.d = d; } }
-    if (['question', 'buzz', 'reponse'].includes(v.phase)) dessiner();
+    if (['question', 'buzz', 'risque', 'reponse'].includes(v.phase)) dessiner();
   }, 200);
   (function anime() {
     if (fini) return; requestAnimationFrame(anime);
