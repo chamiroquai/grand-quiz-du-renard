@@ -1,3 +1,15 @@
+0|Avec quoi souffle-t-on dans une flûte ?|La bouche|Le pied|Le coude|Un archet
+0|Quel instrument a des cordes que l'on gratte ?|La guitare|Le tambour|La trompette|La flûte
+0|Sur quel instrument tape-t-on avec des baguettes ?|Le tambour|La harpe|Le violon|La flûte
+0|Dans la comptine, de quelle couleur est la souris qui courait dans l'herbe ?|Verte|Grise|Rouge|Blanche
+0|Quel instrument à vent apprend-on souvent au collège ?|La flûte à bec|La cornemuse|Le tuba|Le saxophone
+0|Quelle est la première note de la gamme ?|Do|Sol|Si|La
+0|Comment s'appelle celui ou celle qui chante ?|Un chanteur, une chanteuse|Un danseur, une danseuse|Un peintre, une peintre|Un acteur, une actrice
+0|Que met-on sur ses oreilles pour écouter de la musique tout seul ?|Un casque|Des lunettes|Un bonnet|Une écharpe
+0|Dans la chanson, que font « les petites marionnettes » ?|Trois petits tours|Une sieste|Un gâteau|Du vélo
+0|Dans la chanson, que fait le meunier pendant que son moulin va trop vite ?|Il dort|Il mange|Il danse|Il pêche
+0|Quel objet amplifie la voix d'un chanteur ?|Un micro|Une loupe|Un tabouret|Une partition
+0|Que fait le public à la fin d'un concert réussi ?|Il applaudit|Il s'endort|Il se cache|Il fait ses devoirs
 1|Combien de cordes a une guitare classique ?|6|4|5|8
 1|Quel instrument a des touches noires et blanches ?|Le piano|Le violon|La batterie|La flûte
 1|Avec quoi frappe-t-on une batterie ?|Des baguettes|Un archet|Un médiator|Des fourchettes
@@ -6,7 +18,6 @@
 1|Avec quoi frotte-t-on les cordes d'un violon ?|Un archet|Une baguette|Un médiator|Un pinceau
 1|De quelle famille est la trompette ?|Les cuivres|Les cordes|Les percussions|Les claviers
 1|Dans la comptine, que danse-t-on sur le pont d'Avignon ?|On y danse tous en rond|On y danse en carré|On y danse la valse|On y dort
-1|Quel groupe anglais comptait John, Paul, George et Ringo ?|Les Beatles|Les Rolling Stones|Queen|ABBA
 1|Combien de musiciens y a-t-il dans un trio ?|3|2|4|5
 1|Quel instrument à cordes tient-on entre l'épaule et le menton ?|Le violon|La contrebasse|La harpe|Le banjo
 1|Dans « Au clair de la lune », que demande-t-on à Pierrot ?|Une plume|Un gâteau|Un livre|Une pomme
@@ -15,9 +26,10 @@
 1|Quel est l'instrument typique de l'Écosse ?|La cornemuse|Le balafon|La balalaïka|Le bandonéon
 1|Comment appelle-t-on un groupe de personnes qui chantent ensemble ?|Une chorale|Une fanfare|Un duo|Une troupe
 1|Dans la chanson, qui a perdu son chat ?|La mère Michel|Le père Lustucru|Cadet Rousselle|Malbrough
-1|Dans la chanson, qui dort encore alors que sonnent les matines ?|Frère Jacques|Petit Papa Noël|Le fermier|Le meunier
 1|Que plume-t-on dans une chanson pour enfants ?|Une alouette|Une autruche|Un dindon|Un canari
 1|Quel chant entonne-t-on quand on souffle ses bougies ?|Joyeux anniversaire|La Marseillaise|Petit Papa Noël|Frère Jacques
+2|Quel groupe anglais comptait John, Paul, George et Ringo ?|Les Beatles|Les Rolling Stones|Queen|ABBA
+2|Dans la chanson, qui dort encore alors que sonnent les matines ?|Frère Jacques|Petit Papa Noël|Le fermier|Le meunier
 2|Qui était le chanteur de Queen ?|Freddie Mercury|Roger Daltrey|Robert Plant|Bono
 2|Qui a composé « La Flûte enchantée » ?|Mozart|Beethoven|Bach|Vivaldi
 2|Quel duo français casqué a signé « Get Lucky » ?|Daft Punk|Justice|Air|Cassius
@@ -39,10 +51,10 @@
 2|Quelle chanteuse belge interprète « Balance ton quoi » ?|Angèle|Axelle Red|Lara Fabian|Louane
 2|Quel style de musique a rendu célèbre Bob Marley ?|Le reggae|Le jazz|La salsa|Le disco
 2|Qui chantait « La Bohème » ?|Charles Aznavour|Georges Moustaki|Gilbert Bécaud|Yves Montand
+2|Combien de lignes compte une portée ?|5|4|6|7
 3|Combien de symphonies numérotées Beethoven a-t-il achevées ?|9|5|7|12
 3|Qui a composé « Le Boléro » en 1928 ?|Maurice Ravel|Claude Debussy|Erik Satie|Gabriel Fauré
 3|Que signifie le mot « piano » sur une partition ?|Jouer doucement|Jouer vite|Jouer fort|Répéter
-3|Combien de lignes compte une portée ?|5|4|6|7
 3|Combien de touches compte un piano moderne ?|88|76|92|64
 3|Quel opéra de Bizet met en scène une cigarière de Séville ?|Carmen|La Traviata|Tosca|Aïda
 3|Quelle danse accompagne traditionnellement la guitare et les castagnettes en Andalousie ?|Le flamenco|Le tango|La samba|Le fado
@@ -58,3 +70,17 @@
 3|Quel compositeur polonais est célèbre pour ses nocturnes au piano ?|Chopin|Liszt|Schubert|Schumann
 3|Quel instrument Django Reinhardt jouait-il ?|La guitare|Le violon|L'accordéon|La clarinette
 3|Quel groupe a enregistré « Hotel California » ?|Eagles|Fleetwood Mac|Dire Straits|Supertramp
+4|Qui a composé l'opéra « La Traviata » ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini
+4|Qui a composé « Le Sacre du printemps » ?|Igor Stravinsky|Claude Debussy|Sergueï Prokofiev|Maurice Ravel|Sa création à Paris en 1913 provoqua un énorme chahut.
+4|Qui a composé « Le Carnaval des animaux » ?|Camille Saint-Saëns|Claude Debussy|Gabriel Fauré|Erik Satie
+4|Qui a composé les « Gymnopédies » ?|Erik Satie|Claude Debussy|Francis Poulenc|Georges Bizet
+4|Que signifie « allegro » sur une partition ?|Vif|Lent|Très doux|Triste
+4|Combien de cordes a un violoncelle ?|4|5|6|3
+4|À quelle famille d'instruments appartient le saxophone ?|Les bois|Les cuivres|Les percussions|Les cordes|Il est en métal, mais il se joue avec une anche.
+4|Combien de croches y a-t-il dans une ronde ?|8|4|6|16
+4|Quel compositeur a écrit « Les Variations Goldberg » ?|Jean-Sébastien Bach|Georg Friedrich Haendel|Joseph Haydn|Franz Schubert
+4|Quel chanteur a écrit « Avec le temps » ?|Léo Ferré|Jean Ferrat|Serge Reggiani|Georges Moustaki
+4|Quel festival de 1969 réunit Jimi Hendrix, Joan Baez et The Who ?|Woodstock|L'île de Wight|Monterey|Glastonbury
+4|Quelle chanteuse française a composé et chanté « L'Aigle noir » ?|Barbara|Juliette Gréco|Françoise Hardy|Anne Sylvestre
+4|Quel Belge a inventé le saxophone ?|Adolphe Sax|Toots Thielemans|César Franck|Django Reinhardt
+4|Quel groupe a enregistré l'album « The Dark Side of the Moon » ?|Pink Floyd|Genesis|Led Zeppelin|Deep Purple

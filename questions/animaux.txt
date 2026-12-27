@@ -1,3 +1,15 @@
+0|Quel animal fait « meuh » ?|La vache|Le cochon|Le mouton|Le canard
+0|Quel animal nous donne le lait qu'on boit le plus souvent ?|La vache|Le cochon|Le lapin|La poule
+0|Quel animal pond les œufs qu'on mange au petit déjeuner ?|La poule|Le mouton|La chèvre|Le cheval
+0|Quel animal est surnommé le roi des animaux ?|Le lion|La girafe|Le singe|Le zèbre
+0|Combien de pattes a un chien ?|4|2|6|8
+0|Quel animal de la mer a huit bras ?|La pieuvre|Le requin|Le dauphin|La baleine
+0|Comment s'appelle le petit du chien ?|Le chiot|Le chaton|Le poussin|Le poulain
+0|Que devient une chenille ?|Un papillon|Une araignée|Un oiseau|Une fourmi
+0|Quel animal est couvert de laine ?|Le mouton|Le cochon|Le crocodile|La poule
+0|Quel animal a des piquants sur le dos ?|Le hérisson|Le lapin|Le hamster|Le renard
+0|Quel insecte rouge a souvent des points noirs ?|La coccinelle|La mouche|La fourmi|Le moustique
+0|Comment respirent les poissons sous l'eau ?|Avec des branchies|Avec des poumons|Avec leurs nageoires|Avec leur queue
 1|Combien de pattes a une araignée ?|8|6|10|4|Six pattes, c'est pour les insectes. L'araignée n'en est pas un !
 1|Quel est le plus grand animal du monde ?|La baleine bleue|L'éléphant d'Afrique|Le requin-baleine|La girafe
 1|Comment appelle-t-on le petit de la vache ?|Le veau|Le poulain|Le faon|Le chevreau
@@ -39,6 +51,8 @@
 2|Comment s'appelle la femelle du cerf ?|La biche|La chevrette|La daine|La laie|La chevrette, c'est la femelle du chevreuil.
 2|Quel poisson remonte les rivières pour pondre là où il est né ?|Le saumon|Le thon|La sardine|La sole
 2|Quel reptile perd sa queue pour échapper à un prédateur ?|Le lézard|La tortue|Le crocodile|La vipère
+2|Quelle race de chien secouriste associe-t-on au tonnelet et aux Alpes ?|Le saint-bernard|Le berger allemand|Le terre-neuve|Le labrador
+2|Quel oiseau blanc et noir rapporte les bébés, dit la légende ?|La cigogne|La grue|Le héron|Le cygne
 3|Comment appelle-t-on la femelle du lièvre ?|La hase|La laie|La renarde|La lapine
 3|Quel animal vivant est le plus proche parent de l'éléphant parmi ceux-ci ?|Le lamantin|L'hippopotame|Le rhinocéros|Le tapir
 3|Comment appelle-t-on l'étude des insectes ?|L'entomologie|L'ornithologie|L'herpétologie|L'étymologie
@@ -55,6 +69,18 @@
 3|Quel métal donne sa couleur bleue au sang de la pieuvre ?|Le cuivre|Le fer|Le zinc|Le cobalt
 3|Comment s'appelle l'étude des oiseaux ?|L'ornithologie|L'entomologie|L'ichtyologie|L'herpétologie
 3|Quel animal a des empreintes digitales très proches des nôtres ?|Le koala|Le panda|La loutre|Le castor
-3|Quelle race de chien secouriste associe-t-on au tonnelet et aux Alpes ?|Le saint-bernard|Le berger allemand|Le terre-neuve|Le labrador
 3|Combien de temps dure environ la gestation d'une éléphante ?|22 mois|9 mois|12 mois|36 mois
-3|Quel oiseau blanc et noir rapporte les bébés, dit la légende ?|La cigogne|La grue|Le héron|Le cygne
+4|Quel est le seul mammifère capable de voler activement ?|La chauve-souris|L'écureuil volant|Le phalanger|Le galago|Les écureuils volants planent, mais ne battent pas des ailes.
+4|Comment appelle-t-on le petit du cygne ?|Le cygneau|Le cygnelet|L'oison|Le caneton
+4|Combien de vertèbres cervicales possède une girafe ?|7|14|21|28|Comme l'être humain, mais chacune peut mesurer plus de 20 centimètres.
+4|À quel groupe d'animaux appartient l'orvet ?|Les lézards|Les serpents|Les amphibiens|Les vers|C'est un lézard sans pattes.
+4|Quel animal glapit ?|Le renard|Le sanglier|Le corbeau|Le dindon
+4|Comment appelle-t-on la femelle du singe ?|La guenon|La singesse|La macaque|La babouine
+4|De quoi se nourrit un animal xylophage ?|De bois|De sang|D'insectes|De poissons
+4|Quel mammifère marin mâle porte une longue dent torsadée ?|Le narval|Le béluga|Le morse|Le dugong
+4|Quel est le plus grand lézard du monde ?|Le dragon de Komodo|L'iguane vert|Le varan du Nil|Le monstre de Gila
+4|À quelle famille appartiennent la fouine, la belette et le blaireau ?|Les mustélidés|Les canidés|Les félidés|Les rongeurs
+4|Comment appelle-t-on le cri du dindon ?|Le glouglou|Le caquètement|Le jabotement|Le cacardement
+4|Quel animal cacarde ?|L'oie|La pie|La poule|Le paon
+4|Combien d'yeux ont la plupart des araignées ?|8|2|4|12
+4|Quelle science étudie les reptiles et les amphibiens ?|L'herpétologie|L'ichtyologie|La malacologie|L'éthologie

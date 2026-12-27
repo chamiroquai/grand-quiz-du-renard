@@ -1,3 +1,15 @@
+0|Dans « La Reine des neiges », quel pouvoir a Elsa ?|Créer de la glace|Voler|Devenir invisible|Parler aux poissons
+0|Dans « Toy Story », que deviennent les jouets quand personne ne regarde ?|Ils s'animent|Ils grandissent|Ils disparaissent|Ils fondent
+0|Dans « Cars », que sont les personnages ?|Des voitures|Des avions|Des robots|Des poissons
+0|Dans « Le Monde de Nemo », où vit Nemo ?|Dans la mer|Dans la jungle|Dans un désert|Dans une ferme
+0|Dans « Les Indestructibles », quel est le métier secret de la famille ?|Super-héros|Pirates|Détectives|Magiciens
+0|Que lance Spider-Man avec ses poignets ?|Des toiles|Des éclairs|Du feu|Des flèches
+0|Dans « Le Roi lion », quel animal est Pumbaa ?|Un phacochère|Un suricate|Un singe|Une hyène
+0|Quelle princesse Disney a de très, très longs cheveux ?|Raiponce|Blanche-Neige|Cendrillon|Mulan
+0|Dans « Vaiana », que traverse l'héroïne sur son bateau ?|L'océan|Le désert|La banquise|Une forêt
+0|Quelle créature est Krokmou dans « Dragons » ?|Un dragon|Un loup|Un ogre|Un chat
+0|Quel animal est Paddington ?|Un ours|Un lapin|Un chien|Un renard
+0|Dans « Star Wars », quelle arme utilisent les Jedi ?|Un sabre laser|Un arc|Une baguette magique|Un fouet
 1|Dans « La Reine des neiges », comment s'appelle le bonhomme de neige ?|Olaf|Sven|Kristoff|Hans
 1|Quel poisson-clown Marin cherche-t-il partout ?|Nemo|Dory|Polochon|Bubulle
 1|Dans « Toy Story », quel jouet est un cow-boy ?|Woody|Buzz|Rex|Zigzag
@@ -8,16 +20,16 @@
 1|Qui sont les petites créatures jaunes de « Moi, moche et méchant » ?|Les Minions|Les Schtroumpfs|Les Trolls|Les Lutins
 1|Quel super-héros a été mordu par une araignée ?|Spider-Man|Batman|Superman|Iron Man
 1|Dans quel film une petite fille nommée Boo effraie-t-elle les monstres ?|Monstres et Cie|Shrek|Cars|Là-haut
-1|Quel est le métier d'Indiana Jones ?|Archéologue|Pompier|Pilote|Cuisinier
 1|Dans « Là-haut », avec quoi la maison s'envole-t-elle ?|Des ballons|Des oiseaux|Une fusée|Des hélices
 1|Quel petit personnage vert et ridé parle à l'envers dans « Star Wars » ?|Yoda|Jabba|Chewbacca|Greedo
 1|Quel panda devient maître de kung-fu ?|Po|Shifu|Baloo|Tigresse
 1|Dans « Vice-versa », de quelle couleur est Colère ?|Rouge|Bleu|Vert|Jaune||-17
 1|Quel est le nom de la sirène de Disney aux cheveux rouges ?|Ariel|Aurore|Jasmine|Belle
-1|Dans « Maman, j'ai raté l'avion », qui est oublié à la maison ?|Kevin|Oscar|Matilda|Charlie
 1|Quel petit éléphant vole grâce à ses grandes oreilles ?|Dumbo|Babar|Bambi|Horton
 1|Combien de dalmatiens y a-t-il dans le titre du dessin animé de Disney ?|101|99|100|200
-1|Dans « Les Aristochats », quel animal est Duchesse ?|Une chatte|Une souris|Une oie|Une jument|Toujours les chats. Les renards ont pourtant « Rox et Rouky ».
+2|Quel est le métier d'Indiana Jones ?|Archéologue|Pompier|Pilote|Cuisinier
+2|Dans « Maman, j'ai raté l'avion », qui est oublié à la maison ?|Kevin|Oscar|Matilda|Charlie
+2|Dans « Les Aristochats », quel animal est Duchesse ?|Une chatte|Une souris|Une oie|Une jument|Toujours les chats. Les renards ont pourtant « Rox et Rouky ».
 2|Dans quel film un parc abrite-t-il des dinosaures clonés ?|Jurassic Park|King Kong|Godzilla|Avatar
 2|Qui a réalisé « E.T., l'extra-terrestre » ?|Steven Spielberg|George Lucas|Robert Zemeckis|Ridley Scott
 2|Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ?|La DeLorean|La Mustang|La Coccinelle|La Cadillac
@@ -39,18 +51,18 @@
 2|Quelle nounou volante arrive avec un parapluie ?|Mary Poppins|Nanny McPhee|Madame Doubtfire|La fée Clochette
 2|Dans quel film Louis de Funès se déguise-t-il en rabbin ?|Les Aventures de Rabbi Jacob|L'Aile ou la Cuisse|La Soupe aux choux|Le Corniaud||40+
 2|Quelle série se passe à l'école Nevermore, avec une fille aux nattes noires ?|Mercredi|Élite|Heartstopper|Gossip Girl||-39
+2|Quelle récompense le Festival de Cannes remet-il au meilleur film ?|La Palme d'or|Le Lion d'or|L'Ours d'or|Le César
+2|Quel dessin animé de Disney fut son premier long métrage, en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Cendrillon
 3|Qui a réalisé « Les Dents de la mer » ?|Steven Spielberg|Brian De Palma|John Carpenter|James Cameron
 3|Qui a réalisé « Le Voyage dans la Lune » en 1902 ?|Georges Méliès|Louis Lumière|Charlie Chaplin|Abel Gance
 3|Quel film a reçu l'Oscar du meilleur film à la cérémonie de 2020 ?|Parasite|1917|Joker|Green Book
 3|Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?|Jean-Pierre Jeunet|Luc Besson|Cédric Klapisch|François Ozon
 3|Qui a réalisé « Psychose » et « Les Oiseaux » ?|Alfred Hitchcock|Orson Welles|Billy Wilder|Fritz Lang
 3|Quelle actrice joue la princesse dans « Vacances romaines » ?|Audrey Hepburn|Grace Kelly|Ingrid Bergman|Elizabeth Taylor
-3|Quelle récompense le Festival de Cannes remet-il au meilleur film ?|La Palme d'or|Le Lion d'or|L'Ours d'or|Le César
 3|Quel acteur français a reçu un Oscar pour « The Artist » ?|Jean Dujardin|Gérard Depardieu|Vincent Cassel|Omar Sy
 3|Quelle actrice a reçu un Oscar pour son rôle d'Édith Piaf dans « La Môme » ?|Marion Cotillard|Juliette Binoche|Isabelle Huppert|Audrey Tautou
 3|Quels frères ont organisé la célèbre première séance payante de cinéma à Paris, en 1895 ?|Les frères Lumière|Les frères Montgolfier|Les frères Pathé|Les frères Dardenne
 3|Qui joue Don Vito Corleone dans « Le Parrain » ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan
-3|Quel dessin animé de Disney fut son premier long métrage, en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Cendrillon
 3|Quel studio japonais a produit « Mon voisin Totoro » ?|Ghibli|Toei|Madhouse|Gainax
 3|Dans « Autant en emporte le vent », comment s'appelle l'héroïne ?|Scarlett O'Hara|Melanie Hamilton|Rose DeWitt|Holly Golightly
 3|Dans quel pays se déroule la série « Downton Abbey » ?|L'Angleterre|L'Irlande|Les États-Unis|L'Australie
@@ -58,3 +70,17 @@
 3|Quel réalisateur a signé « Jean de Florette » en 1986 ?|Claude Berri|Yves Robert|Marcel Pagnol|Claude Sautet||40+
 3|Dans « Les Tontons flingueurs », qui joue Fernand Naudin ?|Lino Ventura|Bernard Blier|Jean Gabin|Francis Blanche||40+
 3|Quelle comédie musicale fait chanter à Gene Kelly une averse mémorable ?|Chantons sous la pluie|Un Américain à Paris|West Side Story|Le Magicien d'Oz
+4|Quel film de François Truffaut révèle Jean-Pierre Léaud en 1959 ?|Les Quatre Cents Coups|À bout de souffle|Jules et Jim|Le Dernier Métro
+4|Qui a réalisé « À bout de souffle » ?|Jean-Luc Godard|François Truffaut|Claude Chabrol|Éric Rohmer
+4|Quel cinéaste a signé « La Règle du jeu » en 1939 ?|Jean Renoir|Marcel Carné|René Clair|Jean Vigo
+4|Qui a réalisé « Les Enfants du paradis » ?|Marcel Carné|Jean Renoir|Jean Cocteau|Henri-Georges Clouzot
+4|Qui a réalisé « 2001, l'Odyssée de l'espace » ?|Stanley Kubrick|Ridley Scott|George Lucas|Andreï Tarkovski
+4|Quel réalisateur japonais a tourné « Les Sept Samouraïs » ?|Akira Kurosawa|Yasujiro Ozu|Hayao Miyazaki|Takeshi Kitano
+4|Qui a réalisé « La Leçon de piano » ?|Jane Campion|Agnès Varda|Sofia Coppola|Kathryn Bigelow|Première femme à recevoir la Palme d'or, en 1993.
+4|Dans quel film Orson Welles joue-t-il Charles Foster Kane ?|Citizen Kane|La Soif du mal|Le Troisième Homme|La Splendeur des Amberson
+4|Qui a réalisé « La Dolce Vita » ?|Federico Fellini|Luchino Visconti|Sergio Leone|Roberto Rossellini
+4|Quel mot mystérieux prononce le héros au début de « Citizen Kane » ?|Rosebud|Xanadu|Rebecca|Rosetta
+4|Quel film de Jacques Demy, sorti en 1964, est entièrement chanté ?|Les Parapluies de Cherbourg|Lola|La Baie des anges|Peau d'âne
+4|Qui incarne Lawrence dans « Lawrence d'Arabie » ?|Peter O'Toole|Omar Sharif|Alec Guinness|Richard Burton
+4|Quelle actrice joue face à Humphrey Bogart dans « Casablanca » ?|Ingrid Bergman|Lauren Bacall|Rita Hayworth|Ava Gardner
+4|Quel comédien joue le commissaire Juve dans les « Fantômas » avec Jean Marais ?|Louis de Funès|Bourvil|Bernard Blier|Michel Galabru

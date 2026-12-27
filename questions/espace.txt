@@ -1,3 +1,15 @@
+0|Que voit-on briller dans le ciel en pleine journée ?|Le Soleil|Saturne|La Voie lactée|Une comète
+0|Dans quoi voyagent les astronautes ?|Une fusée|Un sous-marin|Un train|Une montgolfière
+0|Combien de temps faut-il à la Terre pour faire un tour sur elle-même ?|Un jour|Une heure|Un mois|Un an
+0|Avec quoi sent-on les odeurs ?|Le nez|Les oreilles|Les coudes|Les yeux
+0|De quoi une plante a-t-elle besoin pour pousser ?|D'eau et de lumière|De sel et de sable|De bruit|De chocolat
+0|Que voit-on souvent quand il y a du soleil et de la pluie ?|Un arc-en-ciel|Une éclipse|Une étoile filante|Un volcan
+0|Quel objet attire le fer ?|Un aimant|Une gomme|Une éponge|Un ballon
+0|Que devient un glaçon au soleil ?|Il fond|Il gonfle|Il durcit|Il brûle
+0|Qu'est-ce qui tourne autour de la Terre et éclaire la nuit ?|La Lune|Mars|Le Soleil|Jupiter
+0|Quel métier soigne les animaux ?|Vétérinaire|Boulanger|Dentiste|Pilote
+0|Qu'est-ce qui protège le cerveau ?|Le crâne|Les côtes|Le genou|Les dents
+0|Quel animal géant a disparu il y a très longtemps ?|Le dinosaure|L'éléphant|La girafe|La baleine
 1|Autour de quoi tourne la Terre ?|Le Soleil|La Lune|Mars|Jupiter
 1|Quelle planète est surnommée la planète rouge ?|Mars|Vénus|Neptune|Saturne
 1|Quelle planète est célèbre pour ses grands anneaux ?|Saturne|Mercure|Mars|Vénus
@@ -16,8 +28,8 @@
 1|Que mesure un thermomètre ?|La température|Le poids|La vitesse|La distance
 1|Sur quelle planète vivons-nous ?|La Terre|Mars|Vénus|Neptune
 1|Quelle couleur obtient-on en mélangeant de la peinture bleue et jaune ?|Du vert|De l'orange|Du violet|Du marron
-1|Combien de dents possède en général un adulte, dents de sagesse comprises ?|32|20|28|40
 1|Avec quoi entend-on ?|Les oreilles|Les yeux|Le nez|Les genoux
+2|Combien de dents possède en général un adulte, dents de sagesse comprises ?|32|20|28|40
 2|Quelle est la plus grande planète du Système solaire ?|Jupiter|Saturne|La Terre|Neptune
 2|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre
 2|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Go|Du latin « aurum ».
@@ -39,8 +51,11 @@
 2|Quel médicament a été découvert grâce à une moisissure ?|La pénicilline|L'aspirine|Le paracétamol|L'insuline
 2|Quel savant français a mis au point le vaccin contre la rage ?|Louis Pasteur|Pierre Curie|Antoine Lavoisier|Claude Bernard
 2|Quel appareil Alexander Graham Bell a-t-il fait breveter en 1876 ?|Le téléphone|La radio|L'ampoule|Le phonographe
+2|Comment les plantes fabriquent-elles leur matière grâce à la lumière ?|Par photosynthèse|Par fermentation|Par combustion|Par sublimation
+2|Quel est le minéral naturel le plus dur ?|Le diamant|Le quartz|Le rubis|Le granite
+2|Quel gaz gonfle les ballons qui montent tout seuls ?|L'hélium|L'oxygène|L'azote|Le gaz carbonique
+2|Quelle invention doit son nom à Louis Braille ?|Un alphabet en relief|Un vaccin|Un moteur|Un type de lunettes
 3|Quelle planète est la plus chaude du Système solaire ?|Vénus|Mercure|Mars|Jupiter|Son effet de serre bat la proximité de Mercure.
-3|Comment les plantes fabriquent-elles leur matière grâce à la lumière ?|Par photosynthèse|Par fermentation|Par combustion|Par sublimation
 3|Quelle est l'étoile la plus brillante du ciel nocturne ?|Sirius|L'étoile Polaire|Bételgeuse|Antarès|Beaucoup de gens répondent l'étoile Polaire.
 3|Quel est le symbole chimique du fer ?|Fe|Fr|F|Ir
 3|Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine B12
@@ -52,9 +67,20 @@
 3|Où se trouve le plus petit os du corps humain ?|Dans l'oreille|Dans le nez|Dans le petit doigt|Dans l'orteil|C'est l'étrier, environ 3 millimètres.
 3|Quel appareil mesure la pression de l'air ?|Le baromètre|L'anémomètre|L'hygromètre|Le thermomètre
 3|Quelle échelle classe les tremblements de terre par leur énergie ?|L'échelle de Richter|L'échelle de Beaufort|L'échelle de Mohs|L'échelle Celsius
-3|Quel est le minéral naturel le plus dur ?|Le diamant|Le quartz|Le rubis|Le granite
-3|Quel gaz gonfle les ballons qui montent tout seuls ?|L'hélium|L'oxygène|L'azote|Le gaz carbonique
 3|Quel organe produit l'insuline ?|Le pancréas|Le foie|Le rein|La thyroïde
 3|Quels frères américains ont réussi le premier vol motorisé en 1903 ?|Les Wright|Les Montgolfier|Les Lumière|Les Ford
 3|Quel métal est liquide à température ambiante ?|Le mercure|Le plomb|L'étain|L'aluminium
-3|Quelle invention doit son nom à Louis Braille ?|Un alphabet en relief|Un vaccin|Un moteur|Un type de lunettes
+4|Quel est le plus grand satellite naturel de Saturne ?|Titan|Europe|Ganymède|Encelade
+4|Quelle planète tourne sur elle-même presque couchée sur le côté ?|Uranus|Neptune|Mars|Mercure
+4|Quel est le symbole chimique du potassium ?|K|P|Po|Pt
+4|Quel est le symbole chimique du sodium ?|Na|So|S|Sn
+4|Combien de paires de côtes possède normalement un être humain ?|12|10|14|16
+4|Quel scientifique a proposé les trois lois du mouvement des planètes ?|Johannes Kepler|Nicolas Copernic|Galilée|Tycho Brahe
+4|Comment s'appelle le passage direct de l'état solide à l'état gazeux ?|La sublimation|La condensation|La fusion|L'évaporation
+4|Quelle unité mesure la résistance électrique ?|L'ohm|Le volt|L'ampère|Le watt
+4|Quel nombre est égal à environ 3,14159 ?|Pi|Le nombre d'or|Le nombre e|Racine de 2
+4|Quelle est la valeur approchée du nombre d'or ?|1,618|1,414|2,718|3,142
+4|Où se trouve le muscle sartorius, le plus long du corps ?|Dans la cuisse|Dans le dos|Dans le bras|Dans le mollet
+4|Quelle glande règle le métabolisme, à la base du cou ?|La thyroïde|L'hypophyse|Le thymus|La surrénale
+4|Quel Français a identifié le rôle de l'oxygène dans la combustion ?|Antoine Lavoisier|Blaise Pascal|Pierre Curie|André-Marie Ampère
+4|Quelle est la galaxie spirale géante la plus proche de la nôtre ?|Andromède|Le Triangle|Le Sombrero|Le Tourbillon

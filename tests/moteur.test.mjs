@@ -6,10 +6,10 @@ import { THEMES, AVATARS, PROFILS, CARTES } from '../js/config.js';
 
 const questions = Object.keys(THEMES).flatMap(t => lireQuestions(t, readFileSync(new URL(`../questions/${t}.txt`, import.meta.url), 'utf8')));
 
-test('chaque thème a 60 questions avec 4 réponses différentes', () => {
+test('chaque thème a 86 questions avec 4 réponses différentes', () => {
   for (const t of Object.keys(THEMES)) {
-    const l = questions.filter(q => q.theme === t); assert.equal(l.length, 60, t);
-    for (const q of l) { assert.equal(new Set([q.bonne, ...q.autres]).size, 4, q.q); assert.ok([1, 2, 3].includes(q.niv)); }
+    const l = questions.filter(q => q.theme === t); assert.equal(l.length, 86, t); for (const [niv, min] of [[0, 12], [1, 16], [2, 20], [3, 14], [4, 14]]) assert.ok(l.filter(q => q.niv === niv).length >= min, t + ' niveau ' + niv);
+    for (const q of l) { assert.equal(new Set([q.bonne, ...q.autres]).size, 4, q.q); assert.ok([0, 1, 2, 3, 4].includes(q.niv)); }
   }
 });
 
@@ -130,4 +130,14 @@ test('les réponses restent cachées pendant la question, puis arrivent toutes e
   for (const id of ['echauffement', 'mise', 'buzzer']) { j.g.programme = [id, 'finale']; j.preparer(); j.lancerQuestion(); assert.equal(j.g.phase, 'lecture'); assert.ok(j.g.masque); assert.equal(j.vue('j0').q, null); j.finir(); if (id === 'buzzer') j.finir(); assert.ok(!j.g.masque); assert.ok(j.vue('j0').q); }
   // Au buzzer, la voix ne raccourcit pas le temps laissé pour lire les réponses.
   assert.equal(j.g.phase, 'lecture'); j.finLecture(); assert.equal(j.g.phase, 'lecture'); j.detruire();
+});
+
+test('les enfants ont des questions faciles, les adultes des questions difficiles', () => {
+  const niv = id => questions.find(q => q.id === id).niv;
+  for (const [ages, d, min, max] of [[['a12'], 'mixte', 0, 1], [['a9', 'a39'], 'mixte', 0, 1], [['a12', 'a39'], 'costaud', 1, 2], [['a39', 'a59'], 'facile', 2, 3], [['a39', 'a59'], 'mixte', 2, 4], [['a99'], 'costaud', 3, 4]]) {
+    const j = pret(...ages); j.g.difficulte = d; j.g.programme = ['echauffement', 'finale'];
+    for (const t of Object.keys(THEMES)) for (let i = 0; i < 8; i++) { j.g.theme = t; j.lancerQuestion(); clearTimeout(j.timer); const n = niv(j.g.qs.tous.id); assert.ok(n >= min && n <= max, `${ages} ${d} : ${n}`); } j.detruire();
+  }
+  const j = pret('a12', 'a39'); j.g.programme = ['mise', 'finale'];
+  for (const t of Object.keys(THEMES)) for (let i = 0; i < 8; i++) { j.g.theme = t; j.lancerQuestion(); clearTimeout(j.timer); assert.ok(niv(j.g.qs.enfant.id) <= 1); assert.ok(niv(j.g.qs.adulte.id) >= 3); } j.detruire();
 });

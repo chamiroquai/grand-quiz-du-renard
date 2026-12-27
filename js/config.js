@@ -20,12 +20,12 @@ export const THEMES = {
   tele:       { nom: 'Télé et célébrités', icone: '📺' },
 };
 
-// choix = nombre de réponses proposées ; temps = multiplicateur ; niveaux = difficultés des questions personnelles ; max = niveau maximal des questions communes
+// choix = nombre de réponses proposées ; temps = multiplicateur ; niveaux = difficultés des questions personnelles (0 très facile, 1 facile, 2 moyen, 3 difficile, 4 très difficile)
 export const PROFILS = {
-  petit:  { nom: 'Enfant', choix: 3, temps: 1.5, niveaux: [1], max: 1 },
-  enfant: { nom: 'Enfant', choix: 3, temps: 1.4, niveaux: [1, 1, 2], max: 2 },
-  ado:    { nom: 'Ado', choix: 4, temps: 1.15, niveaux: [1, 2, 2], max: 2 },
-  adulte: { nom: 'Adulte', choix: 4, temps: 1, niveaux: [2, 2, 3], max: 3 },
+  petit:  { nom: 'Enfant', choix: 3, temps: 1.5, niveaux: [0, 0, 1] },
+  enfant: { nom: 'Enfant', choix: 3, temps: 1.4, niveaux: [0, 1, 1] },
+  ado:    { nom: 'Ado', choix: 4, temps: 1.15, niveaux: [1, 2, 2] },
+  adulte: { nom: 'Adulte', choix: 4, temps: 1, niveaux: [3, 3, 4] },
 };
 // ans = âge utilisé pour choisir les questions qui visent une génération
 export const AGES = {
@@ -37,14 +37,15 @@ export const AGES = {
   a99: { nom: '60 ans et plus', ans: 65, profil: 'adulte' },
 };
 // Option « J'aime le défi »
-export const EXPERT = { temps: 0.65, points: 1.25, niveaux: [3, 3, 2] };
+export const EXPERT = { temps: 0.65, points: 1.25, niveaux: [3, 4, 4] };
 // Avance laissée aux enfants au buzzer quand des adultes jouent aussi (millisecondes)
 export const AVANCE_ENFANT = 1500;
 
+// Niveaux des questions communes, selon le plus jeune joueur : une question d'adulte ne doit pas laisser un enfant sur la touche.
 export const DIFFICULTES = {
-  facile:  { nom: 'Tranquille', niveaux: [1, 1, 1, 2] },
-  mixte:   { nom: 'Équilibré', niveaux: [1, 2, 2] },
-  costaud: { nom: 'Costaud', niveaux: [2, 3, 3] },
+  facile:  { nom: 'Tranquille', niveaux: { petit: [0], enfant: [0, 0, 1], ado: [1, 1, 2], adulte: [2, 2, 3] } },
+  mixte:   { nom: 'Équilibré', niveaux: { petit: [0, 0, 1], enfant: [0, 1, 1], ado: [1, 2, 2], adulte: [2, 3, 3, 4] } },
+  costaud: { nom: 'Costaud', niveaux: { petit: [0, 1, 1], enfant: [1, 1, 2], ado: [2, 2, 3], adulte: [3, 4, 4] } },
 };
 
 // Nombre d'épreuves tirées au sort. La Finale s'ajoute toujours à la fin.

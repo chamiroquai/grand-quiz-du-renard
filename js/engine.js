@@ -212,9 +212,8 @@ export class Jeu {
       const pr = [...new Set(g.joueurs.map(j => j.profil))]; g.groupes = Object.fromEntries(pr.map(p => [p, p === 'ado' && pr.length > 3 ? 'enfant' : p]));
       for (const p of new Set(Object.values(g.groupes))) { const l = g.joueurs.filter(j => g.groupes[j.profil] === p); g.qs[p] = this.tirer(g.theme, l.every(j => j.expert) ? this.profil(l[0]).niveaux : PROFILS[p].niveaux, l); }
     } else {
-      let niv = DIFFICULTES[g.difficulte].niveaux;
-      const max = Math.min(...g.joueurs.map(j => PROFILS[j.profil].max)); niv = niv.map(n => Math.min(n, Math.max(max, 1))); // on se cale sur le plus jeune
-      g.qs.tous = this.tirer(g.theme, niv, g.joueurs);
+      const jeune = Object.keys(PROFILS).find(p => g.joueurs.some(j => j.profil === p)); // on se cale sur le plus jeune
+      g.qs.tous = this.tirer(g.theme, DIFFICULTES[g.difficulte].niveaux[jeune], g.joueurs);
     }
     g.replique = this.phrase('question');
     // On lit la question avant de lancer le chrono. Avec la voix, c'est elle qui dit quand elle a fini (finLecture).

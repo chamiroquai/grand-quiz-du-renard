@@ -1,3 +1,15 @@
+0|Avec quelle partie du corps joue-t-on surtout au football ?|Les pieds|Les mains|Les coudes|Le ventre
+0|Quelle médaille reçoit le deuxième d'une course ?|L'argent|L'or|Le bronze|Le chocolat
+0|Que porte un cycliste pour protéger sa tête ?|Un casque|Un béret|Une couronne|Des lunettes
+0|Où marque-t-on un but au football ?|Dans la cage|Dans un panier|Dans un trou|Dans un filet de pêche
+0|De quelle couleur est le maillot de l'équipe de France de football à domicile ?|Bleu|Vert|Jaune|Orange
+0|Combien de roues a un vélo classique ?|2|3|4|1
+0|Que met-on pour nager les yeux ouverts sous l'eau ?|Des lunettes de natation|Des gants de boxe|Des crampons|Un gilet de laine
+0|Quel sport se pratique sur un tatami ?|Le judo|Le ski|Le golf|La voile
+0|Avec quoi l'arbitre arrête-t-il le jeu ?|Un sifflet|Une trompette|Une cloche|Un tambour
+0|Quel sport se joue avec un petit volant léger ?|Le badminton|Le rugby|Le hockey|La boxe
+0|Que fait-on au saut en longueur ?|On atterrit dans le sable|On passe par-dessus une barre|On saute dans l'eau|On saute à la corde
+0|Quel joueur de foot a le droit de prendre le ballon avec les mains pendant le jeu ?|Le gardien|L'attaquant|Le défenseur|Le remplaçant
 1|Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?|11|9|13|15
 1|Quel sport se joue avec une raquette et une balle jaune ?|Le tennis|Le rugby|Le judo|Le hockey
 1|Combien d'anneaux compte le drapeau olympique ?|5|4|6|7
@@ -8,26 +20,6 @@
 1|Quelle couleur de maillot porte le leader du Tour de France ?|Jaune|Vert|Rouge|Bleu
 1|Quelle nage fait onduler le corps comme un insecte volant ?|Le papillon|La brasse|Le crawl|Le dos
 1|Que montre l'arbitre de football pour exclure un joueur ?|Un carton rouge|Un carton bleu|Un drapeau blanc|Un sifflet
-2|Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?|Paris|Los Angeles|Tokyo|Londres
-2|Combien de joueurs compte une équipe de rugby à XV sur le terrain ?|15|13|11|7
-2|Quelle est la distance d'un marathon, à peu près ?|42 km|21 km|50 km|35 km|42,195 km exactement.
-2|En quelle année la France gagne-t-elle sa première Coupe du monde de football ?|1998|1984|2006|2018
-2|Combien de points rapporte un essai au rugby à XV, sans transformation ?|5|3|7|4
-2|Combien de trous compte un parcours de golf classique ?|18|9|12|21
-2|Quel surnom porte l'équipe de rugby de Nouvelle-Zélande ?|Les All Blacks|Les Wallabies|Les Springboks|Les Pumas
-2|Sur quelle surface joue-t-on à Roland-Garros ?|La terre battue|Le gazon|Le béton|La moquette
-2|Quel sprinteur jamaïcain était surnommé « la foudre » ?|Usain Bolt|Asafa Powell|Yohan Blake|Carl Lewis
-2|Comment appelle-t-on trois buts d'un même joueur dans un match ?|Un coup du chapeau|Un grand chelem|Un doublé|Un petit pont
-3|Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?|Athènes|Paris|Londres|Rome
-3|Qui a relancé les Jeux olympiques à l'époque moderne ?|Pierre de Coubertin|Jules Rimet|Henri Desgrange|Gustave Eiffel
-3|Quel poids fait un ballon de foot réglementaire, environ ?|430 grammes|200 grammes|700 grammes|1 kilo
-3|Quelle est la hauteur d'un panier de basket ?|3,05 m|2,75 m|3,50 m|2,95 m
-3|Dans quel sport s'illustre Teddy Riner ?|Le judo|La lutte|La boxe|L'haltérophilie
-3|Comment s'appellent les trois armes de l'escrime ?|Fleuret, épée, sabre|Fleuret, dague, sabre|Épée, rapière, sabre|Fleuret, épée, glaive
-3|Quelle épreuve combine ski de fond et tir à la carabine ?|Le biathlon|Le combiné nordique|Le skeleton|Le triathlon
-3|Combien d'épreuves compte le décathlon ?|10|7|5|12
-3|Quel boxeur s'appelait à la naissance Cassius Clay ?|Mohamed Ali|Joe Frazier|George Foreman|Mike Tyson
-3|Quel art martial signifie « la voie de la souplesse » ?|Le judo|Le karaté|Le kendo|Le taekwondo
 1|Avec quoi frappe-t-on la balle au tennis ?|Une raquette|Une batte|Une crosse|Le pied
 1|Dans quel sport glisse-t-on sur la neige avec deux planches ?|Le ski|Le surf|Le patinage|La luge
 1|Combien de médailles différentes donne-t-on sur un podium olympique ?|3|2|4|5
@@ -38,6 +30,17 @@
 1|Combien de joueurs s'affrontent dans un simple au tennis ?|2|4|6|1
 1|Que fait tomber une boule au bowling ?|Des quilles|Des dominos|Des cônes|Des cartes
 1|Tous les combien d'années ont lieu les Jeux olympiques d'été ?|4 ans|2 ans|5 ans|10 ans
+2|Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?|Paris|Los Angeles|Tokyo|Londres
+2|Combien de joueurs compte une équipe de rugby à XV sur le terrain ?|15|13|11|7
+2|Quelle est la distance d'un marathon, à peu près ?|42 km|21 km|50 km|35 km|42,195 km exactement.
+2|En quelle année la France gagne-t-elle sa première Coupe du monde de football ?|1998|1984|2006|2018
+2|Combien de points rapporte un essai au rugby à XV, sans transformation ?|5|3|7|4
+2|Combien de trous compte un parcours de golf classique ?|18|9|12|21
+2|Quel surnom porte l'équipe de rugby de Nouvelle-Zélande ?|Les All Blacks|Les Wallabies|Les Springboks|Les Pumas
+2|Sur quelle surface joue-t-on à Roland-Garros ?|La terre battue|Le gazon|Le béton|La moquette
+2|Quel sprinteur jamaïcain était surnommé « la foudre » ?|Usain Bolt|Asafa Powell|Yohan Blake|Carl Lewis
+2|Comment appelle-t-on trois buts d'un même joueur dans un match ?|Un coup du chapeau|Un grand chelem|Un doublé|Un petit pont
+2|Dans quel sport s'illustre Teddy Riner ?|Le judo|La lutte|La boxe|L'haltérophilie
 2|Combien de joueurs une équipe de basket a-t-elle sur le terrain ?|5|6|7|11
 2|Combien de joueurs une équipe de handball a-t-elle sur le terrain, gardien compris ?|7|6|5|9
 2|Combien de temps dure un match de football, sans prolongations ?|90 minutes|80 minutes|60 minutes|100 minutes
@@ -49,6 +52,15 @@
 2|Qui a gagné la Coupe du monde de football 2018 ?|La France|La Croatie|L'Allemagne|Le Brésil
 2|Dans quel sport peut-on faire un « strike » ?|Le bowling|Le tennis|Le judo|La voile
 2|Quel cycliste français a remporté cinq Tours de France, le dernier en 1985 ?|Bernard Hinault|Laurent Fignon|Raymond Poulidor|Bernard Thévenet||40+
+3|Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?|Athènes|Paris|Londres|Rome
+3|Qui a relancé les Jeux olympiques à l'époque moderne ?|Pierre de Coubertin|Jules Rimet|Henri Desgrange|Gustave Eiffel
+3|Quel poids fait un ballon de foot réglementaire, environ ?|430 grammes|200 grammes|700 grammes|1 kilo
+3|Quelle est la hauteur d'un panier de basket ?|3,05 m|2,75 m|3,50 m|2,95 m
+3|Comment s'appellent les trois armes de l'escrime ?|Fleuret, épée, sabre|Fleuret, dague, sabre|Épée, rapière, sabre|Fleuret, épée, glaive
+3|Quelle épreuve combine ski de fond et tir à la carabine ?|Le biathlon|Le combiné nordique|Le skeleton|Le triathlon
+3|Combien d'épreuves compte le décathlon ?|10|7|5|12
+3|Quel boxeur s'appelait à la naissance Cassius Clay ?|Mohamed Ali|Joe Frazier|George Foreman|Mike Tyson
+3|Quel art martial signifie « la voie de la souplesse » ?|Le judo|Le karaté|Le kendo|Le taekwondo
 3|Quel pays a remporté la première Coupe du monde de football, en 1930 ?|L'Uruguay|Le Brésil|L'Argentine|L'Italie
 3|Qui a remporté la finale du simple messieurs de Roland-Garros en 1983 ?|Yannick Noah|Mats Wilander|Ivan Lendl|Henri Leconte||40+
 3|Combien de points vaut un drop au rugby à XV ?|3|2|5|1
@@ -58,3 +70,17 @@
 3|Quel basketteur portait le numéro 23 des Chicago Bulls ?|Michael Jordan|Scottie Pippen|Magic Johnson|Larry Bird
 3|Quel est le poids du disque masculin en athlétisme ?|2 kg|1 kg|4 kg|7 kg
 3|Quelle gymnaste a obtenu le premier 10 olympique en 1976 ?|Nadia Comaneci|Olga Korbut|Simone Biles|Nellie Kim
+4|Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ?|6|5|7|8
+4|Quelle est la distance exacte d'un marathon ?|42,195 km|42,500 km|41,195 km|42,915 km
+4|Quel est le seul pays à avoir participé à toutes les Coupes du monde de football ?|Le Brésil|L'Allemagne|L'Italie|L'Argentine
+4|Quel footballeur français a marqué 13 buts lors de la Coupe du monde 1958 ?|Just Fontaine|Raymond Kopa|Roger Piantoni|Michel Platini
+4|Quel cycliste belge était surnommé « le Cannibale » ?|Eddy Merckx|Lucien Van Impe|Johan Museeuw|Rik Van Looy
+4|Quel coureur français a gagné cinq Tours de France avant Bernard Hinault ?|Jacques Anquetil|Raymond Poulidor|Louison Bobet|Laurent Fignon
+4|Quelle athlète française gagne le 200 et le 400 mètres aux JO d'Atlanta en 1996 ?|Marie-José Pérec|Christine Arron|Muriel Hurtis|Colette Besson
+4|Combien de haies franchit-on dans un 110 mètres haies ?|10|8|12|9
+4|En quelle année la France a-t-elle accueilli les JO d'hiver d'Albertville ?|1992|1988|1994|1968
+4|Quel skieur français a gagné trois médailles d'or aux JO de Grenoble en 1968 ?|Jean-Claude Killy|Luc Alphand|Jean-Luc Crétier|Guy Périllat
+4|Quelle carte existe au hockey sur gazon mais pas au football ?|La carte verte|La carte bleue|La carte noire|La carte blanche
+4|Au tennis, comment appelle-t-on le jeu décisif à 6 jeux partout ?|Le tie-break|Le deuce|Le let|Le break
+4|Quel mot japonais annonce la victoire par point complet au judo ?|Ippon|Hajime|Matte|Tatami
+4|Quelle classique cycliste est surnommée « la Doyenne » ?|Liège-Bastogne-Liège|Paris-Roubaix|Milan-San Remo|Le Tour de Lombardie

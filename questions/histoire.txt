@@ -1,3 +1,15 @@
+0|Comment s'appelle la femme d'un roi ?|La reine|La duchesse|La princesse|La baronne
+0|Qu'est-ce que les hommes préhistoriques ont appris à faire pour se chauffer ?|Du feu|Des radiateurs|De l'électricité|Des cheminées
+0|Que porte un roi sur la tête ?|Une couronne|Un casque de vélo|Un bonnet de bain|Une casquette
+0|Avec quelle arme se battaient les chevaliers ?|Une épée|Un pistolet|Un boomerang|Un sabre japonais
+0|Dans quel pays vivaient les pharaons ?|L'Égypte|La France|Le Canada|La Chine
+0|Sur quel animal les chevaliers se déplaçaient-ils ?|Le cheval|Le chameau|L'éléphant|L'âne
+0|Où les hommes préhistoriques dessinaient-ils des animaux ?|Sur les murs des grottes|Dans des cahiers|Sur des tableaux d'école|Sur du papier peint
+0|Qui attaquait les bateaux pour voler des trésors ?|Les pirates|Les pompiers|Les chevaliers|Les pharaons
+0|Que buvaient Astérix et ses amis dans la BD pour battre les Romains ?|Une potion magique|Du jus d'orange|Du lait|Du sirop de menthe
+0|Avec quoi écrivait-on avant les stylos ?|Une plume et de l'encre|Un clavier|Un feutre|Une craie de cire
+0|Comment s'éclairait-on avant l'électricité ?|Avec des bougies|Avec des lampes torches|Avec des néons|Avec des écrans
+0|Qu'est-ce qui entourait souvent un château fort ?|Des douves|Une piscine|Un parking|Une plage|Un fossé, parfois rempli d'eau, pour gêner les attaquants.
 1|Quel héros gaulois a affronté Jules César à Alésia ?|Vercingétorix|Clovis|Charlemagne|Astérix
 1|Comment appelait-on les rois de l'Égypte antique ?|Les pharaons|Les empereurs|Les samouraïs|Les tsars
 1|Où vivaient les chevaliers et les seigneurs du Moyen Âge ?|Dans des châteaux forts|Dans des gratte-ciel|Dans des igloos|Dans des pyramides
@@ -17,7 +29,7 @@
 1|Quelle machine servait à couper les têtes pendant la Révolution ?|La guillotine|La catapulte|Le canon|Le pilori
 1|Quel métier combattait au Japon avec un sabre ?|Les samouraïs|Les gladiateurs|Les mousquetaires|Les chevaliers
 1|Comment écrivait-on dans l'Égypte antique ?|En hiéroglyphes|En morse|En braille|En alphabet cyrillique
-1|Quel jour fête-t-on la fin de la Seconde Guerre mondiale en Europe ?|Le 8 mai|Le 1er mai|Le 14 juillet|Le 11 novembre
+2|Quel jour fête-t-on la fin de la Seconde Guerre mondiale en Europe ?|Le 8 mai|Le 1er mai|Le 14 juillet|Le 11 novembre
 2|En quelle année a eu lieu la prise de la Bastille ?|1789|1799|1689|1815
 2|En quelle année Christophe Colomb atteint-il l'Amérique ?|1492|1515|1453|1610
 2|Quelle bataille François Ier remporte-t-il en 1515 ?|Marignan|Waterloo|Azincourt|Bouvines
@@ -42,6 +54,8 @@
 2|Quelle reine de France aimait se retirer au hameau de Trianon ?|Marie-Antoinette|Catherine de Médicis|Anne d'Autriche|Marie Leszczynska
 2|En quelle année les Français ont-ils eu leurs premiers congés payés ?|1936|1945|1968|1914
 2|Quel surnom donnait-on aux soldats français de 14-18 ?|Les poilus|Les grognards|Les maquisards|Les hussards
+2|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|Le Royaume-Uni|L'Italie|L'Espagne
+2|Quel président sud-africain a passé vingt-sept ans en prison ?|Nelson Mandela|Desmond Tutu|Frederik de Klerk|Thabo Mbeki
 3|En quelle année Charlemagne est-il couronné empereur ?|800|732|987|1066
 3|En quelle année les femmes obtiennent-elles le droit de vote en France ?|1944|1918|1936|1968
 3|Quelle reine d'Égypte fut l'alliée de Marc Antoine ?|Cléopâtre VII|Néfertiti|Hatchepsout|Néfertari
@@ -51,10 +65,22 @@
 3|Quel ministre a porté l'abolition de la peine de mort en France en 1981 ?|Robert Badinter|Simone Veil|Jack Lang|Pierre Mauroy
 3|Quel cardinal fut le principal ministre de Louis XIII ?|Richelieu|Mazarin|Fleury|Dubois
 3|Quel président français a succédé à Georges Pompidou ?|Valéry Giscard d'Estaing|François Mitterrand|Jacques Chirac|René Coty
-3|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|Le Royaume-Uni|L'Italie|L'Espagne
 3|Quel explorateur portugais a atteint l'Inde par la mer en 1498 ?|Vasco de Gama|Magellan|Cabral|Bartolomeu Dias
 3|Quel ministre a donné son nom à la loi de 1975 sur l'avortement ?|Simone Veil|Robert Badinter|Françoise Giroud|Édith Cresson
 3|Quel tsar a fondé la ville de Saint-Pétersbourg ?|Pierre le Grand|Ivan le Terrible|Nicolas II|Alexandre Ier
 3|Quelle aviatrice américaine traversa l'Atlantique en solitaire en 1932 ?|Amelia Earhart|Hélène Boucher|Maryse Bastié|Jacqueline Auriol
-3|Quel président sud-africain a passé vingt-sept ans en prison ?|Nelson Mandela|Desmond Tutu|Frederik de Klerk|Thabo Mbeki
 3|Quelle courtisane fut la favorite officielle de Louis XV ?|Madame de Pompadour|Madame de Maintenon|Diane de Poitiers|Gabrielle d'Estrées
+4|Quel roi succède à Louis XVIII en 1824 ?|Charles X|Louis-Philippe|Louis XVII|Napoléon II
+4|En quelle année est signé le traité de Verdun, qui partage l'empire de Charlemagne ?|843|732|987|1066
+4|Quel roi des Francs est élu en 987 et fonde une dynastie ?|Hugues Capet|Pépin le Bref|Philippe Auguste|Clotaire
+4|Quelle bataille de 1066 donne l'Angleterre à Guillaume le Conquérant ?|Hastings|Azincourt|Crécy|Bouvines
+4|Quel roi de France remporte la bataille de Bouvines en 1214 ?|Philippe Auguste|Saint Louis|Philippe le Bel|Jean le Bon
+4|En quelle année l'édit de Nantes est-il révoqué ?|1685|1598|1715|1648
+4|Qui était le Premier ministre britannique en 1939, avant Churchill ?|Neville Chamberlain|Clement Attlee|Anthony Eden|Stanley Baldwin
+4|Quelle dynastie régnait en Russie jusqu'en 1917 ?|Les Romanov|Les Habsbourg|Les Hohenzollern|Les Bourbons
+4|Quel traité de 1957 crée la Communauté économique européenne ?|Le traité de Rome|Le traité de Maastricht|Le traité de Lisbonne|Le traité de Paris
+4|Quel président du Conseil dirige le Front populaire en 1936 ?|Léon Blum|Jean Jaurès|Édouard Daladier|Pierre Mendès France
+4|Où Jean Jaurès a-t-il été assassiné en 1914 ?|Dans un café parisien|À l'Assemblée nationale|Dans un train|Chez lui
+4|Quel empereur romain autorise le christianisme par l'édit de Milan en 313 ?|Constantin|Néron|Trajan|Auguste
+4|Qui fut le premier président élu de la Ve République ?|Charles de Gaulle|René Coty|Vincent Auriol|Georges Pompidou
+4|Quel ministre de Louis XIV fut arrêté par d'Artagnan ?|Nicolas Fouquet|Colbert|Louvois|Mazarin

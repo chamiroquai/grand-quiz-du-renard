@@ -1,3 +1,15 @@
+0|Qui est à la tête de l'État en France ?|Le président|Le roi|L'empereur|Le shérif
+0|Quel grand monument en fer se trouve à Paris ?|La tour Eiffel|Le pont du Gard|Le Mont-Saint-Michel|Le château de Chambord
+0|Quelle monnaie utilise-t-on en France ?|L'euro|Le dollar|La livre|Le yen
+0|Que voit-on dans le ciel le soir du 14 juillet ?|Un feu d'artifice|Des cerfs-volants|Des ballons géants|Une aurore boréale
+0|Quel pain long et croustillant est célèbre en France ?|La baguette|Le pain de mie|Le bretzel|La pita
+0|Combien de couleurs a le drapeau français ?|3|2|4|5
+0|Quelle est la langue officielle de la France ?|Le français|L'anglais|L'espagnol|L'italien
+0|Quel célèbre tableau du Louvre montre une femme au petit sourire ?|La Joconde|Les Tournesols|Le Cri|La Nuit étoilée
+0|Où va-t-on pour skier en France ?|Dans les Alpes|À La Rochelle|À Lille|En Camargue
+0|Quelle galette salée vient de Bretagne ?|La galette de sarrasin|La pizza|La socca|La tortilla
+0|Où travaille le maire ?|À la mairie|À la gare|À la caserne|À la ferme
+0|Quel parc près de Paris met en scène Astérix et Obélix ?|Le Parc Astérix|Disneyland Paris|Le Futuroscope|Le Puy du Fou
 1|Quelles sont les couleurs du drapeau français ?|Bleu, blanc, rouge|Vert, blanc, rouge|Noir, jaune, rouge|Bleu, jaune, rouge
 1|Quel animal est un emblème de la France ?|Le coq|L'aigle|Le lion|L'ours|Un coq. Le renard a un avis sur la question.
 1|Quel monument parisien mesure plus de 300 mètres ?|La tour Eiffel|L'Arc de triomphe|Notre-Dame|Le Panthéon
@@ -6,18 +18,18 @@
 1|Quel train français roule à 300 km/h ?|Le TGV|Le tramway|Le métro|Le funiculaire
 1|Quelle région est célèbre pour ses menhirs de Carnac ?|La Bretagne|L'Alsace|La Corse|La Provence
 1|Dans quelle ville se trouve la cathédrale Notre-Dame qui a brûlé en 2019 ?|Paris|Reims|Rouen|Lyon
-1|Quelle ville est célèbre pour son Vieux-Port ?|Marseille|Toulouse|Lille|Dijon
 1|Quel mont entouré par la mer porte une abbaye ?|Le Mont-Saint-Michel|Le mont Blanc|Le mont Ventoux|Le mont Dore
 1|Quelle fleur violette voit-on partout en Provence l'été ?|La lavande|Le muguet|La jonquille|Le coquelicot
 1|Quel parc d'attractions se trouve à Marne-la-Vallée ?|Disneyland Paris|Le parc Astérix|Le Puy du Fou|Le Futuroscope
 1|Quel oiseau est le symbole de l'Alsace ?|La cigogne|Le flamant rose|La mouette|Le canard
-1|Où voit-on des flamants roses et des chevaux blancs ?|En Camargue|En Savoie|En Picardie|En Champagne
-1|Quelle avenue parisienne mène à l'Arc de triomphe ?|Les Champs-Élysées|La Canebière|La Croisette|La rue de Rivoli
 1|Comment s'appelle la femme au bonnet, symbole de la République ?|Marianne|Jeanne|Louise|Marie
 1|Quelle course cycliste fait le tour du pays en juillet ?|Le Tour de France|Le Giro|La Vuelta|Paris-Roubaix
 1|Quel fromage rond normand est vendu dans une boîte en bois ?|Le camembert|Le comté|Le roquefort|Le reblochon
-1|Où habite le président de la République ?|À l'Élysée|Au Louvre|À Versailles|À Matignon
 1|Quelle est la devise de la France ?|Liberté, Égalité, Fraternité|Honneur et Patrie|Unis dans la diversité|Travail, Famille, Patrie
+2|Quelle ville est célèbre pour son Vieux-Port ?|Marseille|Toulouse|Lille|Dijon
+2|Où voit-on des flamants roses et des chevaux blancs ?|En Camargue|En Savoie|En Picardie|En Champagne
+2|Quelle avenue parisienne mène à l'Arc de triomphe ?|Les Champs-Élysées|La Canebière|La Croisette|La rue de Rivoli
+2|Où habite le président de la République ?|À l'Élysée|Au Louvre|À Versailles|À Matignon
 2|Quelle ville est surnommée la Ville rose ?|Toulouse|Montpellier|Albi|Nice
 2|Dans quelle ville se trouve le palais des Papes ?|Avignon|Nîmes|Arles|Orange
 2|Quel pont romain enjambe le Gardon ?|Le pont du Gard|Le pont d'Avignon|Le pont Valentré|Le pont Neuf
@@ -58,3 +70,17 @@
 3|Qui a dessiné la pyramide du Louvre ?|Ieoh Ming Pei|Jean Nouvel|Renzo Piano|Le Corbusier
 3|Dans quel département se trouve la grotte de Lascaux ?|La Dordogne|L'Ardèche|Le Lot|L'Ariège
 3|Comment appelle-t-on les habitants de Saint-Étienne ?|Les Stéphanois|Les Étiennais|Les Santois|Les Bisontins
+4|Quelle est la préfecture de la Lozère ?|Mende|Rodez|Privas|Aurillac
+4|Quelle est la préfecture de l'Ariège ?|Foix|Pamiers|Tarbes|Carcassonne
+4|Quel est le numéro du département du Finistère ?|29|22|35|56
+4|Comment appelle-t-on les habitants de Besançon ?|Les Bisontins|Les Besançonnais|Les Bizontois|Les Bessonnois
+4|Comment appelle-t-on les habitants de Pau ?|Les Palois|Les Pauliens|Les Pausiens|Les Paulois
+4|Quel fleuve traverse Rennes ?|La Vilaine|La Sarthe|La Rance|La Mayenne
+4|Quelle est la plus grande des îles bretonnes ?|Belle-Île|Groix|Ouessant|Bréhat
+4|Quel architecte a restauré la cathédrale Notre-Dame de Paris au XIXe siècle ?|Eugène Viollet-le-Duc|Gustave Eiffel|Charles Garnier|Baron Haussmann
+4|Quel château de la Loire enjambe le Cher ?|Chenonceau|Amboise|Blois|Azay-le-Rideau
+4|Quel est le point culminant du Massif central ?|Le puy de Sancy|Le puy de Dôme|Le plomb du Cantal|Le mont Aigoual
+4|Quel canal relie Toulouse à l'étang de Thau ?|Le canal du Midi|Le canal de Bourgogne|Le canal de Briare|Le canal Saint-Martin
+4|Qui a conçu l'opéra de Paris inauguré en 1875 ?|Charles Garnier|Gustave Eiffel|Hector Guimard|Le Corbusier
+4|Dans quelle ville se trouve la Cité radieuse la plus célèbre de Le Corbusier ?|Marseille|Lyon|Strasbourg|Grenoble
+4|Quel département porte le numéro 2A ?|La Corse-du-Sud|La Haute-Corse|L'Aisne|La Réunion

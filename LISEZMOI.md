@@ -29,8 +29,8 @@ Dépose un PNG au bon nom, rien d'autre à changer. Fond transparent, sauf le d�
 Exemple : `images/avatars/lapin.png`. Les personnages du plateau sont les dessins de Guillaume. `js/cartoon.js` anime leur visage (attend, gagne, perd, parle, choc, boude, dort) et `js/scene.js` dessine le plateau.
 
 ## Modifier le jeu
-- **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 1 facile, 2 moyen, 3 difficile. Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
-  Quinze thèmes de 60 questions. Le contenu vise une tablée familiale : culture populaire de toutes les générations, vie quotidienne, France ; éviter les sujets de spécialistes.
+- **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 0 très facile, 1 facile, 2 moyen, 3 difficile, 4 très difficile. Avec leurs questions personnelles, les enfants ont les niveaux 0 et 1, les adultes 3 et 4 ; les questions communes suivent le plus jeune joueur (`PROFILS` et `DIFFICULTES` dans `js/config.js`). Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
+  Quinze thèmes de 86 questions. Le contenu vise une tablée familiale : culture populaire de toutes les générations, vie quotidienne, France ; éviter les sujets de spécialistes.
 - **Règles, cartes, points, durées, répliques du renard** : `js/config.js`.
 - **Sons** : les bruitages et la musique sont fabriqués par le code dans `js/audio.js`. Le public vient de vrais enregistrements CC0, dans `sons/` (origines dans `sons/SOURCES.md`). Pour en changer un, remplace le MP3 en gardant son nom.
 

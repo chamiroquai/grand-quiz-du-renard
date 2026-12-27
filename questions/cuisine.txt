@@ -1,33 +1,24 @@
+0|Avec quoi fait-on du pain ?|De la farine|Du riz|Des œufs|Du sable
+0|De quelle couleur est une fraise mûre ?|Rouge|Bleue|Violette|Noire
+0|Quel plat italien rond est garni de sauce tomate et de fromage ?|La pizza|Le couscous|La crêpe|Le hamburger
+0|Quel légume orange pousse sous la terre ?|La carotte|Le concombre|La salade|Le petit pois
+0|Quel ustensile utilise-t-on pour manger de la soupe ?|Une cuillère|Une fourchette|Un couteau|Une paille
+0|Quel aliment fait-on avec du lait ?|Le fromage|Les frites|Le ketchup|Le chocolat noir
+0|Quel fruit cache un gros noyau et a une peau toute douce ?|La pêche|La banane|La fraise|La pastèque
+0|Que met-on dans une poêle bien chaude pour faire une crêpe ?|De la pâte liquide|Du riz|Des pâtes|De la salade
+0|Quel goût a le citron ?|Acide|Salé|Sucré comme du miel|Fumé
+0|Quel repas prend-on le matin ?|Le petit déjeuner|Le dîner|Le goûter|Le souper
+0|Avec quoi fait-on le ketchup ?|Des tomates|Des carottes|Des poivrons verts|Des betteraves
+0|Que devient l'eau quand on la met au congélateur ?|De la glace|De la vapeur|Du sel|Du lait
 1|Avec quel fruit fait-on du cidre ?|La pomme|La poire|Le raisin|La cerise
 1|Avec quoi fait-on des frites ?|Des pommes de terre|Des carottes|Du riz|Des navets
 1|Qu'obtient-on en battant longtemps de la crème ?|Du beurre|De la farine|Du sucre|De l'huile
-1|Quelle ville italienne est le berceau de la pizza ?|Naples|Paris|Berlin|Madrid
 1|Quel aliment les abeilles nous donnent-elles ?|Le miel|La confiture|Le sirop d'érable|Le caramel
 1|Quel ingrédient rend la pâte à pain gonflée ?|La levure|Le sel|Le poivre|L'huile
 1|De quelle couleur est l'intérieur d'un kiwi classique ?|Vert|Bleu|Orange|Blanc
 1|Que mange-t-on à la Chandeleur ?|Des crêpes|Une bûche|Des œufs en chocolat|Une galette des rois
 1|Avec quel fruit fait-on du vin ?|Le raisin|La fraise|La banane|L'ananas
 1|Que cache-t-on dans la galette des rois ?|Une fève|Une pièce d'or|Une bague|Une noix
-2|Quel est l'ingrédient principal du houmous ?|Le pois chiche|La lentille|L'aubergine|Le haricot blanc
-2|De quelle région vient la choucroute garnie française ?|L'Alsace|La Bretagne|La Provence|Le Pays basque
-2|Avec quel légume prépare-t-on le tzatziki ?|Le concombre|La tomate|Le poivron|La courgette
-2|De quelle région vient le kouign-amann ?|La Bretagne|La Normandie|L'Alsace|La Corse
-2|Quel fromage met-on dans la vraie tartiflette ?|Le reblochon|Le comté|Le camembert|Le roquefort
-2|Avec le lait de quel animal fait-on le roquefort ?|La brebis|La vache|La chèvre|La bufflonne
-2|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le paprika|La cannelle|Le cumin
-2|Quel plat espagnol à base de riz vient de Valence ?|La paella|Le gaspacho|La tortilla|Le chorizo
-2|Quel est l'ingrédient principal du guacamole ?|L'avocat|Le petit pois|Le citron vert|La menthe
-2|Quel légume fait souvent pleurer quand on le coupe ?|L'oignon|Le poireau cuit|La carotte|Le radis noir
-3|De quelle fleur vient le safran ?|Un crocus|Une rose|Un tournesol|Une tulipe
-3|Quel fromage utilise-t-on dans un vrai tiramisu ?|Le mascarpone|La ricotta|La mozzarella|Le gorgonzola
-3|Que désigne « blanchir » un légume ?|Le plonger brièvement dans l'eau bouillante|Le peler|Le saupoudrer de farine|Le congeler cru
-3|Quelle sauce mère contient du lait, du beurre et de la farine ?|La béchamel|La hollandaise|La béarnaise|L'espagnole
-3|De quelle plante vient la vanille ?|Une orchidée|Un palmier|Un cactus|Une fougère
-3|Quel poisson fournit traditionnellement la poutargue ?|Le mulet|Le saumon|La sole|La sardine
-3|Que désigne l'umami ?|Une saveur|Une algue|Un couteau|Un type de riz
-3|Quelle herbe domine dans la sauce béarnaise ?|L'estragon|Le basilic|La coriandre|L'aneth
-3|Quel instrument mesure la densité de sucre d'un sirop ?|Le pèse-sirop|Le baromètre|L'hygromètre|Le pH-mètre
-3|Quelle céréale sert à faire la polenta ?|Le maïs|Le blé|L'orge|L'avoine
 1|Avec quoi fait-on du chocolat ?|Des fèves de cacao|Des grains de café|Des noisettes|Des châtaignes
 1|Quel fruit est jaune, long et se pèle ?|La banane|Le citron|L'ananas|La mangue
 1|Que met-on dans un croque-monsieur ?|Du jambon et du fromage|Du poisson et du riz|De la confiture|Du chocolat
@@ -38,6 +29,18 @@
 1|Avec quoi fait-on une omelette ?|Des œufs|De la semoule|Du pain|Des tomates
 1|Quel gâteau roulé mange-t-on traditionnellement à Noël ?|La bûche|Le fraisier|Le clafoutis|La brioche
 1|Quelle pâte à tartiner contient des noisettes et du cacao ?|Le Nutella|La confiture|Le tahini|La moutarde
+2|Quelle ville italienne est le berceau de la pizza ?|Naples|Paris|Berlin|Madrid
+2|Quel est l'ingrédient principal du houmous ?|Le pois chiche|La lentille|L'aubergine|Le haricot blanc
+2|De quelle région vient la choucroute garnie française ?|L'Alsace|La Bretagne|La Provence|Le Pays basque
+2|Avec quel légume prépare-t-on le tzatziki ?|Le concombre|La tomate|Le poivron|La courgette
+2|De quelle région vient le kouign-amann ?|La Bretagne|La Normandie|L'Alsace|La Corse
+2|Quel fromage met-on dans la vraie tartiflette ?|Le reblochon|Le comté|Le camembert|Le roquefort
+2|Avec le lait de quel animal fait-on le roquefort ?|La brebis|La vache|La chèvre|La bufflonne
+2|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le paprika|La cannelle|Le cumin
+2|Quel plat espagnol à base de riz vient de Valence ?|La paella|Le gaspacho|La tortilla|Le chorizo
+2|Quel est l'ingrédient principal du guacamole ?|L'avocat|Le petit pois|Le citron vert|La menthe
+2|Quel légume fait souvent pleurer quand on le coupe ?|L'oignon|Le poireau cuit|La carotte|Le radis noir
+2|Quelle céréale sert à faire la polenta ?|Le maïs|Le blé|L'orge|L'avoine
 2|De quelle ville vient la bouillabaisse ?|Marseille|Bordeaux|Lyon|Nantes
 2|Quel fruit sec est à l'intérieur de la frangipane ?|L'amande|La noix|La pistache|La noisette
 2|Quel ingrédient donne sa couleur verte au pesto ?|Le basilic|Le persil|La menthe|L'épinard
@@ -48,6 +51,15 @@
 2|Quelle sorte de pâtes signifie « petits papillons » en italien ?|Les farfalle|Les penne|Les fusilli|Les rigatoni
 2|Quel est l'ingrédient principal du caramel ?|Le sucre|Le miel|Le lait|La farine
 2|Quel fromage a de grands trous et vient de Suisse ?|L'emmental|Le gruyère suisse|Le brie|Le cantal|Le vrai gruyère suisse n'a presque pas de trous.
+3|De quelle fleur vient le safran ?|Un crocus|Une rose|Un tournesol|Une tulipe
+3|Quel fromage utilise-t-on dans un vrai tiramisu ?|Le mascarpone|La ricotta|La mozzarella|Le gorgonzola
+3|Que désigne « blanchir » un légume ?|Le plonger brièvement dans l'eau bouillante|Le peler|Le saupoudrer de farine|Le congeler cru
+3|Quelle sauce mère contient du lait, du beurre et de la farine ?|La béchamel|La hollandaise|La béarnaise|L'espagnole
+3|De quelle plante vient la vanille ?|Une orchidée|Un palmier|Un cactus|Une fougère
+3|Quel poisson fournit traditionnellement la poutargue ?|Le mulet|Le saumon|La sole|La sardine
+3|Que désigne l'umami ?|Une saveur|Une algue|Un couteau|Un type de riz
+3|Quelle herbe domine dans la sauce béarnaise ?|L'estragon|Le basilic|La coriandre|L'aneth
+3|Quel instrument mesure la densité de sucre d'un sirop ?|Le pèse-sirop|Le baromètre|L'hygromètre|Le pH-mètre
 3|Quelle viande utilise-t-on pour l'osso buco ?|Le jarret de veau|La joue de bœuf|L'épaule d'agneau|Le filet de porc
 3|Comment appelle-t-on la cuisson lente d'une viande dans sa propre graisse ?|Le confit|Le braisage|Le pochage|Le rôtissage
 3|Quelle pâte japonaise de soja fermenté sert à faire une soupe ?|Le miso|Le mirin|Le nori|Le wasabi
@@ -58,3 +70,17 @@
 3|Qu'est-ce que le kimchi ?|Du chou fermenté|Du poisson cru|Une soupe de nouilles|Un gâteau de riz
 3|Quel dessert porte le nom d'une ballerine russe ?|La pavlova|Le saint-honoré|La charlotte|Le savarin
 3|Quel alcool entre dans la recette des crêpes Suzette ?|Une liqueur d'orange|Du rhum|Du kirsch|Du calvados||18+
+4|Quelle sauce obtient-on en ajoutant du fromage râpé à une béchamel ?|La sauce Mornay|La sauce Soubise|La sauce Nantua|La sauce Aurore
+4|Que désigne une « brunoise » ?|Des légumes coupés en tout petits dés|Des légumes coupés en fins bâtonnets|Un beurre très cuit|Une purée de marrons
+4|Quelle ville est la capitale des cannelés ?|Bordeaux|Nantes|Tours|Bayonne
+4|Quel champignon parasite le raisin pour donner le sauternes ?|Le botrytis|Le mildiou|L'oïdium|La truffe|On parle de « pourriture noble ».|18+
+4|Quelle ville du Pays basque est célèbre pour son piment ?|Espelette|Biarritz|Hendaye|Guéthary
+4|Quel poisson est la base de la brandade de Nîmes ?|La morue|Le thon|La sardine|Le maquereau
+4|Quelle pâte utilise-t-on pour les éclairs et les profiteroles ?|La pâte à choux|La pâte sablée|La pâte feuilletée|La pâte levée
+4|Quel plat hongrois est un ragoût de viande au paprika ?|Le goulasch|Le bortsch|La moussaka|Le stroganoff
+4|Quel fromage anglais bleu porte le nom d'un village ?|Le stilton|Le cheddar|Le gorgonzola|Le wensleydale
+4|De quel animal vient la viande des Grisons ?|Le bœuf|Le porc|Le cheval|Le cerf
+4|Quel cuisinier français a codifié la cuisine moderne dans « Le Guide culinaire » en 1903 ?|Auguste Escoffier|Antonin Carême|Paul Bocuse|Brillat-Savarin
+4|Quelle sauce provençale marie l'ail et l'huile d'olive ?|L'aïoli|La béarnaise|La sauce gribiche|La ravigote
+4|Avec quelle farine fait-on la socca niçoise ?|De pois chiche|De maïs|De châtaigne|De sarrasin
+4|Quel ingrédient gélifiant est tiré d'algues rouges ?|L'agar-agar|La gélatine|La pectine|La fécule

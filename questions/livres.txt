@@ -1,5 +1,16 @@
+0|Quel objet magique utilise Harry Potter pour lancer ses sorts ?|Une baguette|Une lampe|Un marteau|Une épée laser
+0|Chez qui va le Petit Chaperon rouge ?|Sa grand-mère|Sa cousine|Son école|Le roi
+0|Quel légume devient le carrosse de Cendrillon ?|Une citrouille|Une carotte|Un concombre|Un chou
+0|Quel fruit empoisonné croque Blanche-Neige ?|Une pomme|Une poire|Une fraise|Une banane
+0|Comment appelle-t-on l'endroit où l'on emprunte des livres ?|La bibliothèque|La boulangerie|La pharmacie|La piscine
+0|Quel animal souffle sur la maison des trois petits cochons ?|Le loup|L'ours|Le renard|Le lion
+0|Que fait la Belle au bois dormant pendant cent ans ?|Elle dort|Elle danse|Elle lit|Elle cuisine
+0|Comment s'appelle la fée qui aide Peter Pan ?|La fée Clochette|La fée Carabosse|La fée Morgane|La fée Mélusine
+0|Quel méchant de « Peter Pan » a un crochet à la place d'une main ?|Le capitaine Crochet|Barbe-Bleue|Barbe-Noire|Le capitaine Nemo
+0|Par quels mots commencent beaucoup de contes ?|Il était une fois|Bonjour à tous|À demain|Fin de l'histoire
+0|Comment s'appelle celui qui écrit un livre ?|L'auteur|Le facteur|Le lecteur|Le libraire
+0|Que devient le crapaud qu'une princesse embrasse dans les contes ?|Un prince|Un dragon|Un chat|Un arbre
 1|Dans quelle école Harry Potter apprend-il la magie ?|Poudlard|Beauxbâtons|Durmstrang|Narnia
-1|Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas|Victor Hugo|Jules Verne|Molière
 1|Quel petit héros vit sur l'astéroïde B 612 ?|Le Petit Prince|Le Petit Poucet|Le Petit Nicolas|Tom Pouce
 1|Que perd Cendrillon en quittant le bal ?|Sa chaussure|Sa couronne|Son collier|Son sac
 1|Qui veut manger le Petit Chaperon rouge ?|Le loup|L'ogre|La sorcière|Le renard|Pour une fois, le renard n'y est pour rien.
@@ -18,6 +29,7 @@
 1|Quel ours en peluche adore le miel ?|Winnie l'ourson|Paddington|Petit Ours Brun|Baloo|Paddington, lui, préfère la marmelade.
 1|Dans la fable, qui gagne la course contre le lièvre ?|La tortue|L'escargot|Le renard|Le hérisson
 1|Chez quels animaux Boucle d'or entre-t-elle sans permission ?|Les trois ours|Les trois loups|Les sept chevreaux|Les deux renards
+2|Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas|Victor Hugo|Jules Verne|Molière
 2|Qui a écrit « Vingt Mille Lieues sous les mers » ?|Jules Verne|Alexandre Dumas|Émile Zola|H. G. Wells
 2|Dans « Les Misérables », comment s'appelle le gamin de Paris ?|Gavroche|Marius|Enjolras|Javert
 2|Quel détective habite au 221B Baker Street ?|Sherlock Holmes|Hercule Poirot|Arsène Lupin|Maigret
@@ -58,3 +70,17 @@
 3|Qui est l'auteur du « Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Philip Pullman
 3|Quel roman d'Umberto Eco se passe dans une abbaye ?|Le Nom de la rose|Da Vinci Code|Les Piliers de la terre|Le Parfum
 3|Dans quel roman Phileas Fogg parie-t-il qu'il sera rentré à temps ?|Le Tour du monde en 80 jours|Michel Strogoff|L'Île mystérieuse|Cinq semaines en ballon
+4|Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust|André Gide|Paul Valéry|Colette
+4|Qui a écrit « Voyage au bout de la nuit » ?|Louis-Ferdinand Céline|André Malraux|Blaise Cendrars|Jean Giono
+4|Qui a écrit « La Condition humaine », prix Goncourt 1933 ?|André Malraux|Albert Camus|Jean-Paul Sartre|François Mauriac
+4|Qui a écrit « Le Rouge et le Noir » ?|Stendhal|Honoré de Balzac|Gustave Flaubert|Guy de Maupassant
+4|Comment s'appelle le héros du « Rouge et le Noir » ?|Julien Sorel|Fabrice del Dongo|Eugène de Rastignac|Lucien de Rubempré
+4|Quel écrivain a remporté deux fois le prix Goncourt, une fois sous le nom d'Émile Ajar ?|Romain Gary|Patrick Modiano|Boris Vian|Michel Tournier
+4|Qui a écrit « Cent ans de solitude » ?|Gabriel García Márquez|Mario Vargas Llosa|Jorge Luis Borges|Isabel Allende
+4|Qui a écrit « Crime et Châtiment » ?|Fiodor Dostoïevski|Léon Tolstoï|Anton Tchekhov|Nikolaï Gogol
+4|Quelle autrice française a reçu le prix Nobel de littérature en 2022 ?|Annie Ernaux|Marguerite Duras|Leïla Slimani|Virginie Despentes
+4|Qui a écrit « L'Écume des jours » ?|Boris Vian|Raymond Queneau|Jean Cocteau|Louis Aragon
+4|Comment s'appelle le mari d'Emma Bovary ?|Charles|Rodolphe|Léon|Homais
+4|Qui a écrit « L'Amant », prix Goncourt 1984 ?|Marguerite Duras|Marguerite Yourcenar|Simone de Beauvoir|Nathalie Sarraute
+4|Quelle romancière fut la première femme élue à l'Académie française ?|Marguerite Yourcenar|Colette|George Sand|Jacqueline de Romilly
+4|Dans quelle œuvre Dante traverse-t-il l'Enfer ?|La Divine Comédie|Le Décaméron|L'Énéide|Le Paradis perdu

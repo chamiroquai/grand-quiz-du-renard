@@ -1,3 +1,15 @@
+0|Quel animal est Mickey ?|Une souris|Un chat|Un chien|Un canard
+0|Quel animal est Donald ?|Un canard|Une souris|Un ours|Un cochon
+0|Où habitent les Schtroumpfs ?|Dans des champignons|Dans des igloos|Dans des grottes|Dans un château
+0|Que mange Obélix à tous les banquets ?|Du sanglier|Des lasagnes|Du poisson pané|Des épinards
+0|Qui accompagne Astérix dans ses aventures ?|Obélix|Tintin|Gaston|Titeuf
+0|Que porte Superman dans le dos ?|Une cape|Un sac à dos|Des ailes|Un menhir
+0|Quel super-héros est habillé comme une chauve-souris ?|Batman|Superman|Hulk|Iron Man
+0|De quelle couleur est Hulk ?|Vert|Bleu|Jaune|Violet
+0|Dans « Miraculous », qui fait équipe avec Ladybug ?|Chat Noir|Titeuf|Milou|Le Grand Schtroumpf
+0|Quel animal est Scooby-Doo ?|Un chien|Un chat|Un ours|Un cheval
+0|De quelle couleur est Bob l'éponge ?|Jaune|Rose|Verte|Bleue
+0|Dans « Naruto », que veut devenir Naruto ?|Hokage|Roi des pirates|Dresseur de dragons|Pilote de course|Le Hokage est le chef du village des ninjas.
 1|Comment s'appelle le chien de Tintin ?|Milou|Idéfix|Rantanplan|Bill
 1|Quel petit Gaulois boit de la potion magique ?|Astérix|Lucky Luke|Gaston|Spirou
 1|Qui est tombé dans la marmite quand il était petit ?|Obélix|Panoramix|Assurancetourix|Abraracourcix
@@ -39,6 +51,9 @@
 2|Quelle orpheline vit dans les montagnes suisses avec son grand-père ?|Heidi|Candy|Rémi|Princesse Sarah
 2|Dans « Scooby-Doo », comment s'appelle le maître affamé du chien ?|Sammy|Fred|Hector|Gaspard
 2|Quel oiseau file dans le désert en échappant au Coyote ?|Bip Bip|Titi|Daffy|Woody Woodpecker
+2|Dans quel pays Tintin rencontre-t-il le Yéti ?|Le Tibet|Le Népal|La Mongolie|Le Pérou
+2|Comment s'appelle la cantatrice qui poursuit le capitaine Haddock ?|Bianca Castafiore|Maria Callas|Falbala|Irma
+2|Quel animal jaune à la queue immense Franquin a-t-il inventé ?|Le Marsupilami|Le Schtroumpfeur|Le Gaffophone|Le Fantacoptère
 3|Comment appelle-t-on l'espace vide entre deux cases de BD ?|La gouttière|La marge|Le phylactère|Le cartouche
 3|Quel est le nom savant de la bulle de BD ?|Le phylactère|Le cartouche|La gouttière|L'encart
 3|Qui a écrit et dessiné « Maus » ?|Art Spiegelman|Will Eisner|Alan Moore|Frank Miller
@@ -53,8 +68,19 @@
 3|Quelle dessinatrice a créé Agrippine et Les Frustrés ?|Claire Bretécher|Florence Cestac|Marjane Satrapi|Chantal Montellier
 3|Dans quel journal des années 1960 lisait-on Astérix et Achille Talon ?|Pilote|Le Journal de Mickey|Fluide glacial|Pif Gadget
 3|Quel petit Sioux créé par Derib et Job a pour cheval Petit Tonnerre ?|Yakari|Oumpah-Pah|Petit-Renard|Buddy Longway
-3|Dans quel pays Tintin rencontre-t-il le Yéti ?|Le Tibet|Le Népal|La Mongolie|Le Pérou
 3|De quel pays viennent Hergé, Franquin et Peyo ?|La Belgique|La France|La Suisse|Le Luxembourg
-3|Comment s'appelle la cantatrice qui poursuit le capitaine Haddock ?|Bianca Castafiore|Maria Callas|Falbala|Irma
 3|Dans « Mafalda », de quel pays vient la petite fille qui déteste la soupe ?|L'Argentine|L'Espagne|Le Mexique|L'Italie
-3|Quel animal jaune à la queue immense Franquin a-t-il inventé ?|Le Marsupilami|Le Schtroumpfeur|Le Gaffophone|Le Fantacoptère
+4|Dans quel album Tintin rencontre-t-il Tchang ?|Le Lotus bleu|Tintin au Tibet|Le Crabe aux pinces d'or|Les Cigares du pharaon|Ils se retrouvent plus tard dans « Tintin au Tibet ».
+4|Quel est le vrai nom d'Hergé ?|Georges Remi|André Franquin|Maurice De Bevere|Pierre Culliford|Ses initiales inversées, R. G., ont donné Hergé.
+4|Dans quelle revue Gaston Lagaffe est-il apparu en 1957 ?|Spirou|Pilote|Tintin|Pif Gadget
+4|Qui a dessiné la série « Les Cités obscures » avec Benoît Peeters ?|François Schuiten|Enki Bilal|Moebius|Jacques Tardi
+4|Quelle héroïne de Jacques Tardi enquête dans le Paris de la Belle Époque ?|Adèle Blanc-Sec|Barbarella|Yoko Tsuno|Laureline
+4|Qui a signé la « Trilogie Nikopol » ?|Enki Bilal|Philippe Druillet|Moebius|Milo Manara
+4|Quel était le vrai nom de Moebius ?|Jean Giraud|Jean Tabary|Jean Graton|Jean-Claude Mézières|Sous la signature Gir, il dessinait aussi « Blueberry ».
+4|Quel auteur japonais a créé « Astro Boy » ?|Osamu Tezuka|Akira Toriyama|Katsuhiro Otomo|Eiichiro Oda
+4|Quel est le premier album des aventures d'Astérix ?|Astérix le Gaulois|La Serpe d'or|Astérix gladiateur|Astérix chez les Goths
+4|Quel dessinateur a créé la série « Achille Talon » ?|Greg|Gotlib|Roba|Tibet
+4|Qui a créé « La Rubrique-à-brac » ?|Gotlib|Reiser|Wolinski|Cabu
+4|Quel pilote de course est le héros de la série de Jean Graton ?|Michel Vaillant|Ric Hochet|Tanguy|Largo Winch
+4|Quel scénariste a écrit « Watchmen » ?|Alan Moore|Frank Miller|Stan Lee|Neil Gaiman
+4|Dans quelle ville fictive vit Superman ?|Metropolis|Gotham City|Star City|Central City

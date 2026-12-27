@@ -1,3 +1,15 @@
+0|À cache-cache, que fait celui qui cherche avant de partir ?|Il compte|Il chante|Il dort|Il se cache
+0|De quelle couleur est la casquette de Mario ?|Rouge|Bleue|Verte|Jaune
+0|Comment s'appelle le frère de Mario ?|Luigi|Bowser|Sonic|Yoshi
+0|Dans Minecraft, quel monstre vert explose ?|Le Creeper|Le zombie|Le squelette|L'araignée
+0|Que lance-t-on pour avancer au jeu de l'oie ?|Des dés|Des cartes|Des billes|Des pièces
+0|Avec quoi attrape-t-on un Pokémon ?|Une Poké Ball|Un filet de pêche|Un lasso|Une cage
+0|Que faut-il assembler pour faire un puzzle ?|Des pièces|Des dés|Des quilles|Des ficelles
+0|Dans quel jeu saute-t-on sur des cases tracées à la craie ?|La marelle|Le loup|Les billes|La corde à sauter
+0|Quel jouet tourne très vite sur sa pointe ?|La toupie|Le yo-yo|Le cerf-volant|La peluche
+0|Quel animal est Yoshi, l'ami de Mario ?|Un dinosaure|Un chien|Un lapin|Un singe
+0|Au jeu de Uno, que fait la carte « +2 » ?|Elle fait piocher deux cartes|Elle fait rejouer deux fois|Elle donne deux points|Elle change les équipes
+0|Aux dames, de quelles couleurs sont souvent les pions ?|Noirs et blancs|Bleus et verts|Roses et gris|Orange et violets
 1|Combien de faces a un dé classique ?|6|4|8|12
 1|Au jeu des 7 familles, combien de cartes forment une famille complète ?|6|4|7|10|Grand-père, grand-mère, père, mère, fils et fille.
 1|De quelle couleur sont les cases d'un échiquier traditionnel ?|Noires et blanches|Rouges et bleues|Vertes et jaunes|Grises et roses
@@ -39,8 +51,9 @@
 2|Quel jeu de simulation permet de gérer la vie de petits personnages parlant le simlish ?|Les Sims|Animal Crossing|SimCity|Stardew Valley
 2|Quel jeu célèbre faisait grandir un serpent sur les téléphones Nokia ?|Snake|Pong|Arkanoid|Tetris||40+
 2|Dans quel jeu 100 joueurs sautent-ils d'un bus volant ?|Fortnite|Minecraft|Rocket League|Splatoon||-39
-3|Combien de pions possède chaque joueur au début d'une partie d'échecs ?|8|10|6|16
-3|Combien de cases compte un échiquier ?|64|100|81|49
+2|Combien de pions possède chaque joueur au début d'une partie d'échecs ?|8|10|6|16
+2|Combien de cases compte un échiquier ?|64|100|81|49
+2|Quel jeu de cartes se joue avec un « petit », un « 21 » et une « excuse » ?|Le tarot|La belote|Le bridge|Le rami
 3|Combien de cases compte un damier de dames international ?|100|64|81|144
 3|Combien de points faut-il pour gagner une partie de pétanque ?|13|11|15|21
 3|Aux échecs, comment appelle-t-on le mouvement combiné du roi et de la tour ?|Le roque|Le gambit|La fourchette|La promotion
@@ -48,7 +61,6 @@
 3|Combien de dominos compte un jeu classique allant jusqu'au double six ?|28|21|36|32
 3|Combien de numéros compte une roulette de casino européenne, zéro compris ?|37|36|38|40
 3|De quel pays vient le jeu de go ?|La Chine|Le Japon|L'Inde|La Corée
-3|Quel jeu de cartes se joue avec un « petit », un « 21 » et une « excuse » ?|Le tarot|La belote|Le bridge|Le rami
 3|Au bridge, comment appelle-t-on celui dont les cartes sont étalées sur la table ?|Le mort|Le dormeur|Le muet|Le donneur
 3|Au jeu de la Dame de pique, combien de points de pénalité vaut cette dame ?|13|1|10|26
 3|Dans quel pays la marque Lego a-t-elle été créée ?|Le Danemark|La Suède|L'Allemagne|Les Pays-Bas
@@ -58,3 +70,17 @@
 3|En quelle année est sorti le premier « Pong » en salle ?|1972|1962|1980|1985
 3|Quel jeu de mains occupait déjà les enfants de l'Antiquité avec des os de mouton ?|Les osselets|Les billes|Le mikado|La marelle
 3|Quel jeu de cartes routier demande de parcourir 1 000 kilomètres ?|Le Mille Bornes|Le Monopoly|Le 6 qui prend !|Le Rami
+4|Combien de cases compte un plateau de Scrabble ?|225|144|196|256|15 lignes sur 15 colonnes.
+4|Au Scrabble français, combien de points rapporte en plus un « scrabble » ?|50|25|75|100|C'est la prime quand on pose ses 7 lettres d'un coup.
+4|Quel était le premier métier de Mario dans « Donkey Kong » ?|Charpentier|Plombier|Boulanger|Pompier
+4|Dans quel pays est né le Monopoly commercialisé par Parker en 1935 ?|Les États-Unis|Le Royaume-Uni|La France|Le Canada
+4|Qui a créé Tetris en 1984 ?|Alekseï Pajitnov|Ernő Rubik|Nolan Bushnell|Satoshi Tajiri
+4|Aux échecs, comment s'appelle la prise spéciale d'un pion par un autre pion ?|La prise en passant|Le gambit|La fourchette|Le clouage
+4|Quel champion d'échecs a été battu par l'ordinateur Deep Blue en 1997 ?|Garry Kasparov|Anatoli Karpov|Bobby Fischer|Magnus Carlsen
+4|Au tarot, combien y a-t-il d'atouts, sans compter l'excuse ?|21|20|22|14
+4|Combien de points faut-il pour faire un « blackjack » ?|21|17|25|31
+4|À la belote, combien de points vaut le valet d'atout ?|20|14|11|10
+4|Quel jeu allemand demande de coloniser une île avec du bois, de l'argile et du blé ?|Catan|Carcassonne|Agricola|Les Aventuriers du rail
+4|Quelle entreprise a commercialisé la console Mega Drive ?|Sega|Nintendo|Atari|Sony
+4|Quel est le total des points d'un dé à six faces ?|21|18|20|24
+4|Combien de pièces y a-t-il au Cluedo classique, sans compter l'escalier central ?|9|6|12|8

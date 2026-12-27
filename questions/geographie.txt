@@ -1,3 +1,15 @@
+0|Où fait-il très froid avec beaucoup de glace ?|Au pôle Nord|Au Sahara|En Espagne|À la Réunion
+0|De quelle couleur sont représentées les mers sur une carte ?|En bleu|En rouge|En jaune|En noir
+0|Comment s'appelle une terre entourée d'eau ?|Une île|Une montagne|Une vallée|Une forêt
+0|Dans quel pays parle-t-on surtout anglais ?|L'Angleterre|L'Espagne|L'Italie|L'Allemagne
+0|Où trouve-t-on des dunes et des chameaux ?|Dans le désert|Sur la banquise|Dans l'océan|En haut du mont Blanc
+0|Comment s'appelle une montagne qui crache de la lave ?|Un volcan|Un glacier|Une colline|Une falaise
+0|Quel pays a la forme d'une botte ?|L'Italie|La France|Le Portugal|La Belgique
+0|Dans quel pays se trouve la statue de la Liberté ?|Les États-Unis|La France|Le Canada|L'Australie
+0|Sur quelle planète se trouve l'océan Atlantique ?|La Terre|Mars|La Lune|Saturne
+0|Quel instrument indique le nord ?|La boussole|La montre|La règle|Le thermomètre
+0|Dans quel pays peut-on voir des kangourous sauvages ?|L'Australie|La Suisse|Le Canada|L'Égypte
+0|Quel objet rond représente la Terre ?|Un globe|Un cube|Une loupe|Un cadran
 1|Quelle est la capitale de la France ?|Paris|Lyon|Marseille|Bordeaux
 1|Dans quel pays se trouvent les pyramides de Gizeh ?|L'Égypte|Le Mexique|La Grèce|L'Inde
 1|Quelle forme rappelle l'Italie sur une carte ?|Une botte|Une étoile|Un chapeau|Un poisson
@@ -12,12 +24,12 @@
 1|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Dublin|Liverpool
 1|Quelle est la plus haute montagne de France ?|Le mont Blanc|Le mont Ventoux|Le puy de Dôme|Le Canigou
 1|Dans quelle ville se trouve la tour Eiffel ?|Paris|Lyon|Lille|Nice
-1|Combien y a-t-il de continents si l'on compte l'Antarctique et une seule Amérique ?|6|4|8|10
 1|Quel animal est le symbole de l'Australie ?|Le kangourou|Le panda|Le lion|L'ours
 1|Quel pays est célèbre pour ses tulipes et ses moulins ?|Les Pays-Bas|L'Espagne|La Grèce|La Pologne
 1|Dans quelle direction le soleil se lève-t-il ?|À l'est|À l'ouest|Au nord|Au sud
 1|Quel pays a la forme d'un hexagone ?|La France|L'Italie|Le Japon|Le Chili
-1|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Madrid|Faro
+2|Combien y a-t-il de continents si l'on compte l'Antarctique et une seule Amérique ?|6|4|8|10
+2|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Madrid|Faro
 2|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
 2|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne
 2|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Malte|Andorre
@@ -38,6 +50,7 @@
 2|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges
 2|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|L'Iran|La Turquie
 2|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Sardaigne|La Corse|La Crète
+2|Quelle île française est surnommée l'île de Beauté ?|La Corse|La Martinique|Belle-Île|La Réunion
 3|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Hamilton
 3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Victoria|Le lac Supérieur|Le lac Titicaca
 3|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
@@ -57,4 +70,17 @@
 3|Quel désert est considéré comme l'un des plus secs du monde, au Chili ?|L'Atacama|Le Gobi|Le Namib|Le Néguev
 3|Quelle est la capitale de l'Argentine ?|Buenos Aires|Montevideo|Santiago|Lima
 3|Quel canal relie la mer Rouge à la Méditerranée ?|Le canal de Suez|Le canal de Panama|Le canal de Corinthe|Le canal du Midi
-3|Quelle île française est surnommée l'île de Beauté ?|La Corse|La Martinique|Belle-Île|La Réunion
+4|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
+4|Quelle est la capitale du Myanmar, l'ancienne Birmanie ?|Naypyidaw|Rangoun|Mandalay|Vientiane
+4|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Bichkek|Irkoutsk
+4|Quelle est la capitale de la Slovénie ?|Ljubljana|Bratislava|Zagreb|Sarajevo
+4|Quelle est la capitale de l'Équateur ?|Quito|Guayaquil|Lima|La Paz
+4|Quel est le point le plus haut d'Afrique du Nord ?|Le djebel Toubkal|Le mont Kenya|Le mont Ararat|Le Hoggar
+4|Quel pays entoure entièrement le Lesotho ?|L'Afrique du Sud|Le Botswana|Le Zimbabwe|Le Mozambique
+4|Quel détroit sépare l'Asie de l'Amérique du Nord ?|Le détroit de Béring|Le détroit de Magellan|Le détroit de Malacca|Le détroit d'Ormuz
+4|Quel fleuve traverse Bagdad ?|Le Tigre|L'Euphrate|Le Jourdain|Le Nil
+4|Quel est le plus petit pays d'Afrique par la superficie ?|Les Seychelles|La Gambie|São Tomé-et-Príncipe|Les Comores
+4|Quelle est la plus grande île du Japon ?|Honshu|Hokkaido|Kyushu|Shikoku
+4|Quelle mer intérieure borde l'Ukraine, la Turquie et la Bulgarie ?|La mer Noire|La mer Caspienne|La mer Égée|La mer d'Azov
+4|Quel pays a pour capitale Tbilissi ?|La Géorgie|L'Arménie|L'Azerbaïdjan|La Moldavie
+4|Quelle est la capitale de la Tanzanie ?|Dodoma|Dar es Salam|Nairobi|Kampala

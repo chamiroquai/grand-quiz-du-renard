@@ -1,3 +1,15 @@
+0|Quelle est la première lettre de l'alphabet ?|A|B|E|Z
+0|Quelle est la dernière lettre de l'alphabet ?|Z|Y|X|W
+0|Quel est le contraire de « jour » ?|Nuit|Matin|Soleil|Midi
+0|Quel est le contraire de « rapide » ?|Lent|Vite|Léger|Fort
+0|Quel mot rime avec « maison » ?|Poisson|Voiture|Table|Cheval
+0|Que met-on à la fin d'une question ?|Un point d'interrogation|Une virgule|Un accent|Un tiret
+0|Comment dit-on « rouge » en anglais ?|Red|Blue|Green|Black
+0|Comment dit-on « chien » en anglais ?|Dog|Cat|Bird|Fish
+0|Quel est le pluriel de « un chat » ?|Des chats|Des chat|Des chaux|Des chates
+0|Quel est le féminin de « boulanger » ?|Boulangère|Boulangeuse|Boulangrice|Boulangesse
+0|Que signifie « avoir la pêche » ?|Être en pleine forme|Avoir faim|Aimer les fruits|Être fâché
+0|Par quoi commence toujours une phrase écrite ?|Une majuscule|Un chiffre|Un point|Une virgule
 1|Quel est le contraire de « grand » ?|Petit|Large|Gros|Haut
 1|Combien de lettres compte notre alphabet ?|26|24|28|30
 1|Que fait-on quand on « donne sa langue au chat » ?|On abandonne une devinette|On nourrit le chat|On tire la langue|On chante|Au CHAT. Toujours au chat. Jamais au renard.
@@ -5,29 +17,8 @@
 1|Quel est le pluriel de « cheval » ?|Chevaux|Chevals|Chevales|Chevau
 1|Que signifie « avoir une faim de loup » ?|Avoir très faim|Aimer la viande|Avoir peur|Être fatigué
 1|Quel est le féminin de « acteur » ?|Actrice|Acteuse|Acteure|Actoresse
-1|Que signifie « poser un lapin » ?|Ne pas venir à un rendez-vous|Offrir un animal|Faire un pique-nique|Courir vite
 1|Quelle lettre ne se prononce pas dans « hibou » ?|Le h|Le b|Le i|Le o
 1|Quel mot rime avec « bateau » ?|Gâteau|Voile|Marin|Bouée
-2|Que signifie « être rusé comme un renard » ?|Être malin|Être roux|Être voleur|Être lent|Enfin une expression correcte !
-2|Que signifie « tomber dans les pommes » ?|S'évanouir|Glisser|Faire un gâteau|Avoir de la chance
-2|Que signifie « avoir le cafard » ?|Être triste|Avoir faim|Avoir des insectes|Être en retard
-2|Quel mot se lit pareil dans les deux sens ?|Kayak|Bateau|Tennis|Avion|C'est un palindrome.
-2|Que signifie « mettre la charrue avant les bœufs » ?|Faire les choses dans le désordre|Travailler dur|Vivre à la ferme|Se dépêcher
-2|Quel est le pluriel de « bijou » ?|Bijoux|Bijous|Bijou|Bijouxs
-2|Que signifie « prendre la mouche » ?|Se vexer|Attraper un insecte|Partir en courant|Tomber malade
-2|Quel accent porte le mot « forêt » ?|Un circonflexe|Un aigu|Un grave|Un tréma|Il remplace un ancien « s », comme dans « forestier ».
-2|Comment appelle-t-on un mot de sens contraire ?|Un antonyme|Un synonyme|Un homonyme|Un acronyme
-2|Que signifie « coûter les yeux de la tête » ?|Être très cher|Faire mal|Être gratuit|Être laid
-3|De quelle langue vient le mot « algèbre » ?|De l'arabe|Du grec|Du latin|De l'italien
-3|Comment nomme-t-on une phrase qui utilise toutes les lettres de l'alphabet ?|Un pangramme|Un palindrome|Un lipogramme|Une anagramme
-3|Quel mot est au masculin au singulier, mais souvent au féminin au pluriel ?|Amour|Bijou|Soleil|Livre|Comme « délice » et « orgue ».
-3|Quelle figure de style est « cette obscure clarté » ?|Un oxymore|Une litote|Une anaphore|Un euphémisme|Signée Corneille, dans « Le Cid ».
-3|Quel roman de Georges Perec ne contient pas la lettre « e » ?|La Disparition|Les Choses|La Vie mode d'emploi|Un homme qui dort
-3|Que signifie « procrastiner » ?|Remettre au lendemain|Parler longuement|Exagérer|Se vanter
-3|Que veut dire « nyctalope » ?|Qui voit bien dans la pénombre|Qui dort beaucoup|Qui a peur du noir|Qui mange la nuit
-3|Quelle figure dit moins pour suggérer plus : « Va, je ne te hais point » ?|La litote|L'hyperbole|L'oxymore|La métaphore
-3|Que signifie « à brûle-pourpoint » ?|Brusquement|Avec passion|À la dernière mode|Très lentement
-3|Quel est le participe passé du verbe « moudre » ?|Moulu|Moudu|Mouillé|Moudré
 1|Quel est le contraire de « chaud » ?|Froid|Tiède|Sec|Doux
 1|Quel est le pluriel de « œil » ?|Yeux|Œils|Œil|Yeuxs
 1|Combien y a-t-il de voyelles dans l'alphabet, avec le y ?|6|5|7|8
@@ -38,6 +29,18 @@
 1|Comment dit-on « merci » en anglais ?|Thank you|Please|Sorry|Goodbye
 1|Comment dit-on « bonjour » en espagnol ?|Buenos días|Gracias|Por favor|Adiós
 1|Que signifie « dormir comme une marmotte » ?|Dormir profondément|Dormir en boule|Ronfler|Dormir dehors
+2|Que signifie « poser un lapin » ?|Ne pas venir à un rendez-vous|Offrir un animal|Faire un pique-nique|Courir vite
+2|Que signifie « être rusé comme un renard » ?|Être malin|Être roux|Être voleur|Être lent|Enfin une expression correcte !
+2|Que signifie « tomber dans les pommes » ?|S'évanouir|Glisser|Faire un gâteau|Avoir de la chance
+2|Que signifie « avoir le cafard » ?|Être triste|Avoir faim|Avoir des insectes|Être en retard
+2|Quel mot se lit pareil dans les deux sens ?|Kayak|Bateau|Tennis|Avion|C'est un palindrome.
+2|Que signifie « mettre la charrue avant les bœufs » ?|Faire les choses dans le désordre|Travailler dur|Vivre à la ferme|Se dépêcher
+2|Quel est le pluriel de « bijou » ?|Bijoux|Bijous|Bijou|Bijouxs
+2|Que signifie « prendre la mouche » ?|Se vexer|Attraper un insecte|Partir en courant|Tomber malade
+2|Quel accent porte le mot « forêt » ?|Un circonflexe|Un aigu|Un grave|Un tréma|Il remplace un ancien « s », comme dans « forestier ».
+2|Comment appelle-t-on un mot de sens contraire ?|Un antonyme|Un synonyme|Un homonyme|Un acronyme
+2|Que signifie « coûter les yeux de la tête » ?|Être très cher|Faire mal|Être gratuit|Être laid
+2|Que signifie « procrastiner » ?|Remettre au lendemain|Parler longuement|Exagérer|Se vanter
 2|Que signifie « se jeter dans la gueule du loup » ?|Aller droit au danger|Adopter un chien|Crier très fort|Avoir faim
 2|Que signifie « avoir un poil dans la main » ?|Être paresseux|Être poilu|Être adroit|Être malade
 2|Que signifie « mettre les pieds dans le plat » ?|Faire une gaffe|Cuisiner|Prendre un bain|Être impoli à table
@@ -50,11 +53,34 @@
 2|Quel animal s'appelait autrefois « goupil » ?|Le renard|Le loup|Le blaireau|Le lièvre|Il a changé de nom grâce au « Roman de Renart ».
 2|En langage de jeune, que veut dire « avoir le seum » ?|Être dégoûté|Avoir faim|Être amoureux|Avoir de la chance||-39
 2|Que veut dire « avoir du blé », en argot ?|Avoir de l'argent|Être fermier|Avoir faim|Être bronzé
+2|Quel mot désigne la peur des araignées ?|Arachnophobie|Agoraphobie|Claustrophobie|Acrophobie
+2|Quel mot désigne le mot « le » dans « le chat » ?|Un article défini|Un pronom relatif|Un adverbe|Une préposition
+3|De quelle langue vient le mot « algèbre » ?|De l'arabe|Du grec|Du latin|De l'italien
+3|Comment nomme-t-on une phrase qui utilise toutes les lettres de l'alphabet ?|Un pangramme|Un palindrome|Un lipogramme|Une anagramme
+3|Quel mot est au masculin au singulier, mais souvent au féminin au pluriel ?|Amour|Bijou|Soleil|Livre|Comme « délice » et « orgue ».
+3|Quelle figure de style est « cette obscure clarté » ?|Un oxymore|Une litote|Une anaphore|Un euphémisme|Signée Corneille, dans « Le Cid ».
+3|Quel roman de Georges Perec ne contient pas la lettre « e » ?|La Disparition|Les Choses|La Vie mode d'emploi|Un homme qui dort
+3|Que veut dire « nyctalope » ?|Qui voit bien dans la pénombre|Qui dort beaucoup|Qui a peur du noir|Qui mange la nuit
+3|Quelle figure dit moins pour suggérer plus : « Va, je ne te hais point » ?|La litote|L'hyperbole|L'oxymore|La métaphore
+3|Que signifie « à brûle-pourpoint » ?|Brusquement|Avec passion|À la dernière mode|Très lentement
+3|Quel est le participe passé du verbe « moudre » ?|Moulu|Moudu|Mouillé|Moudré
 3|Que signifie « à l'emporte-pièce » pour un jugement ?|Sans nuance|Très précis|Tardif|Secret
-3|Quel mot désigne la peur des araignées ?|Arachnophobie|Agoraphobie|Claustrophobie|Acrophobie
 3|Quel mot désigne la peur des espaces clos ?|Claustrophobie|Agoraphobie|Nyctophobie|Xénophobie
 3|Que signifie « pusillanime » ?|Qui manque de courage|Très petit|Très généreux|Plein de pus
 3|De quelle langue vient le mot « ski » ?|Du norvégien|De l'allemand|Du russe|De l'anglais
 3|De quelle langue vient le mot « café », à l'origine ?|De l'arabe|Du portugais|De l'espagnol|Du grec
-3|Quel mot désigne le mot « le » dans « le chat » ?|Un article défini|Un pronom relatif|Un adverbe|Une préposition
 3|Quel mot vient du nom d'un préfet de la Seine ?|Poubelle|Sandwich|Guillotine|Silhouette
+4|Que signifie « abscons » ?|Difficile à comprendre|Absent|Très drôle|Secret d'État
+4|Que signifie « prolixe » ?|Trop bavard|Très riche|En avance|Maladroit
+4|Que désigne un « thuriféraire » ?|Un flatteur|Un marchand de tapis|Un spécialiste des taureaux|Un avare|À l'origine, c'est celui qui porte l'encensoir.
+4|Que signifie « obséquieux » ?|Poli à l'excès|Qui aime les enterrements|Obstiné|Méfiant
+4|Que signifie « être aux abois » ?|Être dans une situation désespérée|Crier très fort|Aimer les chiens|Être aux aguets
+4|Que signifie « laconique » ?|Qui s'exprime en peu de mots|Qui pleure facilement|Qui boite|Qui manque de sommeil|Le mot vient de la Laconie, la région de Sparte.
+4|Comment appelle-t-on un sigle qui se prononce comme un mot, tel « OVNI » ?|Un acronyme|Un palindrome|Une anagramme|Un néologisme
+4|Quelle figure répète un mot au début de plusieurs phrases ?|L'anaphore|La métonymie|Le chiasme|L'ellipse
+4|Que signifie « callipyge » ?|Aux belles fesses|Aux belles mains|À la belle écriture|À la belle voix
+4|Que signifie « idoine » ?|Qui convient parfaitement|Très bête|Identique|Ancien
+4|De quelle langue vient le mot « robot » ?|Du tchèque|De l'anglais|Du russe|De l'allemand|Il apparaît en 1920 dans une pièce de Karel Čapek.
+4|Quel est le pluriel de « un œil-de-bœuf », la fenêtre ronde ?|Des œils-de-bœuf|Des yeux-de-bœuf|Des œil-de-bœufs|Des yeux-de-bœufs
+4|Que désigne « l'équarrissage » ?|Le dépeçage des animaux morts|Le nettoyage des vitres|La taille des arbres fruitiers|Le tri du courrier
+4|Quelle phrase contient un subjonctif imparfait ?|Il fallait qu'il vînt|Il fallait qu'il vienne|Il vint hier|Il viendrait demain

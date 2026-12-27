@@ -1,3 +1,15 @@
+0|Que souffle-t-on sur un gâteau d'anniversaire ?|Des bougies|Des ballons|Des bonbons|Des étoiles
+0|Combien de mois y a-t-il dans une année ?|12|10|7|24
+0|Qui apporte les cadeaux à Noël ?|Le Père Noël|La petite souris|Le lapin de Pâques|Le marchand de sable
+0|De quelle couleur est le feu quand les voitures peuvent passer ?|Vert|Rouge|Orange|Bleu
+0|Quel jour vient après le lundi ?|Mardi|Jeudi|Dimanche|Vendredi
+0|Quelle saison est la plus froide en France ?|L'hiver|L'été|Le printemps|L'automne
+0|Que perdent beaucoup d'arbres en automne ?|Leurs feuilles|Leurs racines|Leur tronc|Leur ombre
+0|Que met-on à ses pieds quand il pleut ?|Des bottes|Des sandales|Des palmes|Des patins à glace
+0|Avec quoi ouvre-t-on une porte fermée à double tour ?|Une clé|Une cuillère|Un crayon|Une brosse
+0|Combien d'heures y a-t-il dans une journée entière ?|24|12|60|10
+0|Qui soigne les dents ?|Le dentiste|Le coiffeur|Le plombier|Le boulanger
+0|Où range-t-on ses affaires pour aller à l'école ?|Dans un cartable|Dans un frigo|Dans une poubelle|Dans une marmite
 1|Que cherche-t-on dans le jardin à Pâques ?|Des œufs en chocolat|Des citrouilles|Des sapins|Des crêpes
 1|Que met-on sous le sapin de Noël ?|Des cadeaux|Des chaussettes sales|Des parapluies|Des valises
 1|Quelle fête se célèbre déguisé le 31 octobre ?|Halloween|Pâques|La Chandeleur|La fête des Mères
@@ -39,6 +51,9 @@
 2|Quel animal fabrique le fil de soie ?|Une chenille|Un ver de terre|Un mouton|Une abeille|On l'appelle « ver à soie », mais c'est bien une chenille.
 2|Quelle appli affiche de courtes vidéos avec un logo en note de musique ?|TikTok|WhatsApp|Waze|Spotify||-39
 2|Sur quel support rembobinait-on un film avant de le rendre au vidéoclub ?|La cassette VHS|Le DVD|Le vinyle|La disquette||40+
+2|Quelle pierre précieuse est verte ?|L'émeraude|Le rubis|Le saphir|L'améthyste
+2|Quelle plante aux feuilles à trois folioles porte bonheur quand elle en a quatre ?|Le trèfle|La fougère|Le lierre|L'ortie
+2|Quel arbre donne les glands ?|Le chêne|Le hêtre|Le marronnier|Le bouleau
 3|Quelles noces fête-t-on après vingt-cinq ans de mariage ?|Les noces d'argent|Les noces de perle|Les noces de bois|Les noces de rubis
 3|À quelle température lave-t-on en général un pull en laine en machine ?|30 °C|60 °C|90 °C|75 °C
 3|Que signifie le sigle « TVA » ?|Taxe sur la valeur ajoutée|Taxe sur les ventes annuelles|Total des valeurs acquises|Tarif de vente autorisé
@@ -48,13 +63,24 @@
 3|De quelle ville de Provence vient un savon célèbre à 72 % d'huile ?|Marseille|Nice|Arles|Avignon
 3|Que mesure-t-on en « pouces » sur un téléviseur ?|La diagonale|La largeur|La hauteur|L'épaisseur
 3|Combien de centimètres mesure un pouce ?|2,54|1,5|3|10
-3|Quelle pierre précieuse est verte ?|L'émeraude|Le rubis|Le saphir|L'améthyste
 3|Quelle fête tombe un jeudi, environ quarante jours après Pâques ?|L'Ascension|La Pentecôte|La Toussaint|L'Assomption
 3|Quel jour fête-t-on l'Épiphanie, traditionnellement ?|Le 6 janvier|Le 2 février|Le 25 décembre|Le 1er novembre
 3|Quelle plante donne le tissu appelé jean ?|Le coton|Le lin|Le chanvre|La laine
 3|Combien d'heures de décalage y a-t-il entre Paris et New York, en général ?|6|3|9|12
-3|Quelle plante aux feuilles à trois folioles porte bonheur quand elle en a quatre ?|Le trèfle|La fougère|Le lierre|L'ortie
 3|Quel parfum de Chanel porte un simple numéro célèbre ?|Le N° 5|Le N° 7|Le N° 1|Le N° 12
-3|Quel arbre donne les glands ?|Le chêne|Le hêtre|Le marronnier|Le bouleau
 3|Que fait-on quand on « pend la crémaillère » ?|On fête son nouveau logement|On étend le linge|On change les rideaux|On répare le toit
 3|Quel arbre donne les marrons glacés ?|Le châtaignier|Le marronnier d'Inde|Le noyer|Le noisetier|Les marrons du marronnier d'Inde sont toxiques.
+4|Quelles noces fête-t-on après dix ans de mariage ?|Les noces d'étain|Les noces de porcelaine|Les noces de cuir|Les noces de cristal
+4|Quelles noces fête-t-on après soixante ans de mariage ?|Les noces de diamant|Les noces de platine|Les noces de rubis|Les noces de perle
+4|Quelle est la fête religieuse célébrée le 15 août ?|L'Assomption|L'Ascension|La Pentecôte|La Toussaint
+4|Combien de litres y a-t-il dans un mètre cube ?|1 000|100|10 000|500
+4|Combien de mètres carrés fait un hectare ?|10 000|1 000|100|100 000
+4|Que signifie le sigle « RSA » ?|Revenu de solidarité active|Retraite sociale anticipée|Régime de sécurité agricole|Ressource sans activité
+4|Que mesure un hygromètre ?|L'humidité de l'air|La vitesse du vent|La pression des pneus|Le débit de l'eau
+4|Quel jour de la semaine tombe toujours la Pentecôte ?|Un dimanche|Un lundi|Un jeudi|Un vendredi
+4|Combien de jours sépare Pâques de la Pentecôte ?|49|40|30|60
+4|Quel arbre produit la gomme naturelle appelée latex ?|L'hévéa|Le baobab|L'eucalyptus|Le palmier
+4|Quel tissu tire son nom de la ville de Nîmes ?|Le denim|Le tweed|La flanelle|Le velours
+4|Quelle est la pierre des noces de quarante ans de mariage ?|L'émeraude|Le rubis|Le saphir|Le diamant
+4|Quelle étoffe légère porte le nom d'une ville d'Irak ?|La mousseline|Le satin|Le taffetas|Le jersey|Elle vient de Mossoul.
+4|Quel saint fête-t-on le 6 décembre, surtout dans l'Est et le Nord ?|Saint Nicolas|Saint Martin|Saint Éloi|Saint Étienne
