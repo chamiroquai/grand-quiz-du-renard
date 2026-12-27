@@ -7,12 +7,12 @@ const dispo = new Map(), abonnes = new Set();
 export const surDessin = f => abonnes.add(f);
 export function cheminDessin(dossier, id) {
   const src = `images/${dossier}/${id}.png`;
-  if (!dispo.has(src)) { dispo.set(src, false); const i = new Image(); i.onload = () => { dispo.set(src, true); abonnes.forEach(f => f()); }; i.src = src; }
+  if (!dispo.has(src)) { dispo.set(src, false); const i = new Image(); i.onload = () => { dispo.set(src, true); document.querySelectorAll(`span[data-attend="${src}"]`).forEach(e => { e.outerHTML = `<img class="dessin" src="${src}" alt="${esc(e.getAttribute('aria-label'))}">`; }); abonnes.forEach(f => f()); }; i.src = src; }
   return dispo.get(src) ? src : null;
 }
 export function dessin(dossier, id, emoji, alt = '') {
   const src = cheminDessin(dossier, id);
-  return src ? `<img class="dessin" src="${src}" alt="${esc(alt)}">` : `<span class="dessin" role="img" aria-label="${esc(alt)}">${emoji}</span>`;
+  return src ? `<img class="dessin" src="${src}" alt="${esc(alt)}">` : `<span class="dessin" data-attend="images/${dossier}/${id}.png" role="img" aria-label="${esc(alt)}">${emoji}</span>`;
 }
 // Ne touche à la page que si le contenu a changé.
 export function poser(el, html) { if (el._h !== html) { el._h = html; el.innerHTML = html; return true; } return false; }

@@ -120,6 +120,8 @@ export const AVATARS = {
   panda:      { nom: 'Panda', icone: '🐼' },
   chat:       { nom: 'Chat', icone: '🐱' },
   loutre:     { nom: 'Loutre', icone: '🦦' },
+  chien:      { nom: 'Chien', icone: '🐶' },
+  cochon:     { nom: 'Cochon', icone: '🐷' },
 };
 
 export const EQUIPES = [{ nom: 'Les Oranges', couleur: '#ff8a2b' }, { nom: 'Les Turquoises', couleur: '#25c7b7' }];

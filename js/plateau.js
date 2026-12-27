@@ -5,6 +5,7 @@ import { Salle, nouveauCode } from './net.js';
 import { jouer, publicFait, chargerPublic, ambiance, reveiller, couper, muet, baisser } from './audio.js';
 import * as V from './voix.js';
 import { esc, LETTRE, nb, dessin, poser, stock, surDessin } from './ui.js';
+import { creerScene } from './scene.js';
 import { creerManette, formulaire } from './manette.js';
 import qrcode from '../vendor/qrcode.mjs';
 
@@ -134,7 +135,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     const s = JSON.stringify(l); if (scene && scene.sig !== s) { scene.sig = s; scene.maj(l); placerNoms(); }
     poser(noms, g.joueurs.map((j, i) => {
       const signe = !j.enLigne ? '💤' : g.phase === 'question' && j.rep ? '✓' : (g.phase === 'mise' && j.mise !== null) || (g.phase === 'risque' && j.passe) || (g.phase === 'theme' && g.votes[j.id]) ? '✓' : g.phase === 'cartes' && j.pret ? '✓' : g.phase === 'solution' && j.gain ? (j.gain > 0 ? '+' : '') + nb(j.gain) : '';
-      return `<button class="nom ${g.repond === j.id || (g.vedette === j.id && enPartie && g.phase !== 'scores') ? 'parle' : ''} ${j.enLigne ? '' : 'absent'}" data-joueur="${esc(j.id)}" ${g.phase === 'lobby' && !seul ? 'title="Toucher pour retirer du plateau"' : ''} style="--c:${l[i].couleur}">${scene ? '' : dessin('avatars', j.avatar, AVATARS[j.avatar].icone)}<span>${esc(j.nom)}</span>${g.phase === 'lobby' ? `<small>${PROFILS[j.profil].nom}</small>` : `<b>${nb(j.score)}</b>`}${signe ? `<em class="${j.gain < 0 ? 'moins' : ''}">${signe}</em>` : ''}</button>`;
+      return `<button class="nom ${g.repond === j.id || (g.vedette === j.id && enPartie && g.phase !== 'scores') ? 'parle' : ''} ${j.enLigne ? '' : 'absent'}" data-joueur="${esc(j.id)}" ${g.phase === 'lobby' && !seul ? 'title="Toucher pour retirer du plateau"' : ''} style="--c:${l[i].couleur}">${scene ? '' : dessin('avatars', j.avatar, AVATARS[j.avatar].icone)}<span class="etiquette" style="--k:${l.length > 4 ? Math.min(1, 8.5 / j.nom.length) : 1}">${esc(j.nom)}</span>${g.phase === 'lobby' ? `<small>${PROFILS[j.profil].nom}</small>` : `<b>${nb(j.score)}</b>`}${signe ? `<em class="${j.gain < 0 ? 'moins' : ''}">${signe}</em>` : ''}</button>`;
     }).join('') + (g.phase === 'lobby' && !g.joueurs.length ? `<p class="vide">Le plateau attend ses candidats (${JOUEURS_MAX} maximum)</p>` : '')); placerNoms();
     poser(regie, `${enPartie ? `<button data-r="pause">${g.pause ? 'Reprendre' : 'Pause'}</button><button data-r="passer">Passer</button>` : ''}<button data-r="son" aria-pressed="${!muet}">Son ${muet ? 'coupé' : 'actif'}</button><button data-r="voix" aria-pressed="${V.active}">Présentateur ${V.active ? 'à voix haute' : 'muet'}</button>${document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen ? '<button data-r="plein">Plein écran</button>' : ''}<button data-r="quitter">${quitte ? 'Confirmer ?' : 'Quitter'}</button>`);
     ambiance(g.pause ? null : ['lobby', 'fin', 'scores', 'cartes', 'mise', 'tuto', 'intro', 'theme', 'verdict'].includes(g.phase) ? 'groove' : ['question', 'reponse', 'buzz', 'decompte', 'risque'].includes(g.phase) ? 'suspense' : null);
@@ -201,7 +202,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { eveil(); reveiller(); } });
   surDessin(() => { scene?.fond(); dessiner(); });
 
-  if (!new URLSearchParams(location.search).has('sans3d')) try { const { creerScene } = await import('./scene3d.js'); scene = creerScene(boite.querySelector('canvas')); } catch (e) { console.warn('3D indisponible', e); }
+  try { scene = creerScene(boite.querySelector('canvas')); } catch (e) { console.warn('Scène indisponible', e); }
   if (!scene) boite.classList.add('plat');
   if (reprise) jeu.reprendre(reprise.g);
   if (seul) {

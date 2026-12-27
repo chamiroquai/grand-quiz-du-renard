@@ -6,7 +6,7 @@ import { esc, LETTRE, nb, dessin, poser, stock, surDessin } from './ui.js';
 const vibre = d => navigator.vibrate?.(d);
 
 export function formulaire(racine, { code = '', demandeCode = true, bouton = 'Rejoindre', surOk, surRetour, erreur = '' }) {
-  const s = stock('profil') || {}; const f = { nom: s.nom || '', avatar: s.avatar || Object.keys(AVATARS)[Math.floor(Math.random() * 8)], buzz: s.buzz || 'klaxon', age: s.age || '', expert: !!s.expert, code, erreur };
+  const s = stock('profil') || {}; const f = { nom: s.nom || '', avatar: s.avatar || Object.keys(AVATARS)[Math.floor(Math.random() * Object.keys(AVATARS).length)], buzz: s.buzz || 'klaxon', age: s.age || '', expert: !!s.expert, code, erreur };
   const dessiner = () => {
     racine.innerHTML = `<form class="inscription"><h1 class="titre">Ton candidat</h1>
       <div class="ins-ligne">${demandeCode ? `<label>Code de la partie<input name="code" class="code" maxlength="4" autocapitalize="characters" autocomplete="off" spellcheck="false" value="${esc(f.code)}" placeholder="ABCD"></label>` : ''}

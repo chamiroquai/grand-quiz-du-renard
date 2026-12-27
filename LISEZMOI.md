@@ -14,18 +14,19 @@ Le type de partie choisi au début décide des épreuves que le renard peut tire
 
 Il faut Internet sur tous les appareils. Le jeu relie d'abord les téléphones à l'écran directement par le wifi ; si la box l'empêche, il passe par un relais public, avec des messages chiffrés.
 
-## Remplacer les images provisoires
+## Remplacer les images
 Dépose un PNG au bon nom, rien d'autre à changer. Fond transparent, sauf le décor.
 
 | Dossier | Noms des fichiers | Taille conseillée |
 |---|---|---|
-| `images/avatars/` | `ours` `lapin` `grenouille` `hibou` `herisson` `panda` `chat` `loutre` | 1024 × 1024 |
+| `images/avatars/` | `ours` `lapin` `grenouille` `hibou` `herisson` `panda` `chat` `loutre` `chien` `cochon` | 320 × 320 (portrait, pour les téléphones) |
 | `images/cartes/` | `encre` `melange` `chrono` `gel` `vol` `bouclier` `miroir` `moitie` `double` `theme` `copieur` `oeil` `racket` `assurance` | 1024 × 1024 |
+| `images/personnages/` | `<animal>-base` (corps sans visage), `-yeux`, `-bouche`, `-sourcils` | 614 × 770, tous les calques superposables |
 | `images/animateur/` | `content` (écran d'accueil) | 1024 × 1024 |
-| `images/decor/` | `plateau` (remplace l'arc orange derrière les personnages 3D) | 1920 × 1080 |
+| `images/decor/` | `plateau` (remplace l'arc orange derrière les personnages) | 1920 × 1080 |
 | `images/` | `icone` (icône sur l'écran d'accueil) | 512 × 512 |
 
-Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqués dans `js/scene3d.js`.
+Exemple : `images/avatars/lapin.png`. Les personnages du plateau sont les dessins de Guillaume. `js/cartoon.js` anime leur visage (attend, gagne, perd, parle, choc, boude, dort) et `js/scene.js` dessine le plateau.
 
 ## Modifier le jeu
 - **Questions** : `questions/<thème>.txt`, une par ligne : `niveau|question|bonne réponse|fausse|fausse|fausse|anecdote facultative|public facultatif`. Niveau 1 facile, 2 moyen, 3 difficile. Le public réserve une question à un âge : `40+`, `18+`, `-39`, `-17`.
@@ -37,4 +38,4 @@ Exemple : `images/avatars/lapin.png`. Les personnages 3D du plateau sont fabriqu
 `npm test` joue des parties complètes de 1 à 6 joueurs.
 
 ## Composants utilisés
-three.js, PeerJS, MQTT.js et qrcode-generator (licence MIT), polices Shrikhand et Figtree (licence OFL). Les textes de licence sont dans `vendor/licences/`.
+PeerJS, MQTT.js et qrcode-generator (licence MIT), polices Shrikhand et Figtree (licence OFL) et Chewy (licence Apache 2.0). Les textes de licence sont dans `vendor/licences/`.
