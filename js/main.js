@@ -41,7 +41,7 @@ function manette(c, f) {
   });
   tel = new Telephone(c, {
     onMsg: m => { if (m.t === 'vue') maj = false; mt.recevoir(m); },
-    onEtat: (e, x) => { mt.etat(e, x); if (e === 'ok') { const { nom, avatar, buzz, age, expert } = f; tel.envoyer({ t: 'moi', id, nom, avatar, buzz, age, expert, maj }); } },
+    onEtat: (e, x) => { mt.etat(e, x); if (e === 'ok') { const { nom, avatar, buzz, age } = f; tel.envoyer({ t: 'moi', id, nom, avatar, buzz, age, maj }); } },
   });
   // L'écran du téléphone reste allumé pendant la partie.
   const eveil = () => { if (!document.hidden) navigator.wakeLock?.request('screen').catch(() => {}); }; eveil(); document.addEventListener('visibilitychange', eveil);

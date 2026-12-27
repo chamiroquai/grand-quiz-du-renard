@@ -20,12 +20,14 @@ export const THEMES = {
   tele:       { nom: 'Télé et célébrités', icone: '📺' },
 };
 
-// choix = nombre de réponses proposées ; temps = multiplicateur ; niveaux = difficultés des questions personnelles (0 très facile, 1 facile, 2 moyen, 3 difficile, 4 très difficile)
+// Niveaux des questions : 0 très facile, 1 facile, 2 moyen, 3 difficile, 4 très difficile.
+// choix = nombre de réponses proposées ; temps = multiplicateur ; points = niveaux des questions à 1, 2 et 3 points ;
+// finale = niveaux des questions de la Finale ; mystere = niveaux des images et des airs (1 à 3), calés sur le plus jeune.
 export const PROFILS = {
-  petit:  { nom: 'Enfant', choix: 3, temps: 1.5, niveaux: [0, 0, 1] },
-  enfant: { nom: 'Enfant', choix: 3, temps: 1.4, niveaux: [0, 1, 1] },
-  ado:    { nom: 'Ado', choix: 4, temps: 1.15, niveaux: [1, 2, 2] },
-  adulte: { nom: 'Adulte', choix: 4, temps: 1, niveaux: [3, 3, 4] },
+  petit:  { nom: 'Enfant', choix: 3, temps: 1.5, points: { 1: [0, 1], 2: [1], 3: [2] }, finale: [0, 1], mystere: [1, 1, 2] },
+  enfant: { nom: 'Enfant', choix: 3, temps: 1.4, points: { 1: [1], 2: [2], 3: [3] }, finale: [0, 1, 1, 1, 2], mystere: [1, 1, 2] },
+  ado:    { nom: 'Ado', choix: 4, temps: 1.15, points: { 1: [1, 2], 2: [2, 3], 3: [3, 4] }, finale: [1, 2, 2, 3], mystere: [1, 2, 2, 3] },
+  adulte: { nom: 'Adulte', choix: 4, temps: 1, points: { 1: [2], 2: [3], 3: [4] }, finale: [2, 3, 3, 4], mystere: [1, 2, 2, 3, 3] },
 };
 // ans = âge utilisé pour choisir les questions qui visent une génération
 export const AGES = {
@@ -36,30 +38,14 @@ export const AGES = {
   a59: { nom: '40 à 59 ans', ans: 48, profil: 'adulte' },
   a99: { nom: '60 ans et plus', ans: 65, profil: 'adulte' },
 };
-// Option « J'aime le défi »
-export const EXPERT = { temps: 0.65, points: 1.25, niveaux: [3, 4, 4] };
 // Avance laissée aux enfants au buzzer quand des adultes jouent aussi (millisecondes)
-export const AVANCE_ENFANT = 1500;
+export const AVANCE_ENFANT = 2000;
 
-// Niveaux des questions communes, selon le plus jeune joueur : une question d'adulte ne doit pas laisser un enfant sur la touche.
+// Décale d'un cran le niveau de toutes les questions.
 export const DIFFICULTES = {
-  facile:  { nom: 'Tranquille', niveaux: { petit: [0], enfant: [0, 0, 1], ado: [1, 1, 2], adulte: [2, 2, 3] } },
-  mixte:   { nom: 'Équilibré', niveaux: { petit: [0, 0, 1], enfant: [0, 1, 1], ado: [1, 2, 2], adulte: [2, 3, 3, 4] } },
-  costaud: { nom: 'Costaud', niveaux: { petit: [0, 1, 1], enfant: [1, 1, 2], ado: [2, 2, 3], adulte: [3, 4, 4] } },
-};
-
-// Nombre d'épreuves tirées au sort. La Finale s'ajoute toujours à la fin.
-export const LONGUEURS = {
-  courte:  { nom: 'Courte', detail: '2 épreuves', n: 2 },
-  normale: { nom: 'Moyenne', detail: '4 épreuves', n: 4 },
-  longue:  { nom: 'Longue', detail: '6 épreuves', n: 6 },
-};
-
-// Types de partie : la liste des épreuves parmi lesquelles le renard tire au sort.
-export const TYPES = {
-  surprise: { nom: 'Surprise', detail: 'toutes les épreuves', epreuves: ['echauffement', 'buzzer', 'mise', 'vote', 'gril', 'antenne'] },
-  famille:  { nom: 'Famille', detail: 'sans buzzer ni pari', epreuves: ['echauffement', 'vote', 'antenne', 'gril'] },
-  nerfs:    { nom: 'Nerfs d\'acier', detail: 'buzzer, paris et question solo', epreuves: ['buzzer', 'mise', 'gril'] },
+  facile:  { nom: 'Tranquille', decalage: -1 },
+  mixte:   { nom: 'Équilibré', decalage: 0 },
+  costaud: { nom: 'Costaud', decalage: 1 },
 };
 
 // Temps pour répondre, une fois la question lue et les réponses affichées (millisecondes)
@@ -69,47 +55,25 @@ export const RYTHMES = {
   nerveux: { nom: 'Nerveux', detail: '12 s', ms: 12000 },
 };
 
-// q = nombre de questions (« joueurs » = une par joueur) ; min = nombre de joueurs minimum
-// theme : « vote » (tout le monde), « joueur » (chacun son tour choisit), « gril » (les autres l'imposent)
+// Les cinq manches, dans l'ordre. minutes = durée visée ; une question commencée va au bout, et chacun joue le même nombre de tours.
 export const MANCHES = [
-  { id: 'echauffement', nom: 'L\'Échauffement', type: 'tous', q: 3, coef: 1, regle: 'Tout le monde répond. Une bonne réponse rapporte 100 points, rapide ou pas.' },
-  { id: 'buzzer', nom: 'Le Buzzer', type: 'buzz', q: 3, coef: 1, regle: 'Buzzez avant de voir les réponses, si vous osez : 400 points si c\'est juste, mais 300 points et une carte en moins si c\'est faux ! Sinon, attendez les réponses : 200 points, ou 100 de moins.' },
-  { id: 'mise', nom: 'La Mise', type: 'mise', q: 3, coef: 1, regle: 'Tu vois le thème et tu paries des points. Ensuite, chacun répond à une question de son niveau.' },
-  { id: 'vote', nom: 'Le Grand Vote', type: 'tous', theme: 'vote', q: 3, coef: 1, min: 2, regle: 'Votez pour le thème sur vos téléphones. Le thème gagnant est pour tout le monde. Bonne réponse : 100 points.' },
-  { id: 'antenne', nom: 'À toi l\'antenne', type: 'tous', theme: 'joueur', q: 'joueurs', coef: 1, regle: 'Chacun son tour choisit le thème, et tout le monde répond. Bonne réponse : 100 points.' },
-  { id: 'gril', nom: 'Sur le gril', type: 'gril', theme: 'gril', q: 'joueurs', coef: 1, min: 2, regle: 'Un joueur passe seul sur le gril, et les autres votent pour lui imposer un thème. S\'il trouve : 300 points. S\'il rate, ceux qui ont voté pour ce thème gagnent 100 points.' },
+  { id: 'echauffement', nom: 'L\'Échauffement', minutes: 4, regle: 'Une image floue ou un air de musique : buzzez dès que vous avez trouvé ! 1 point par bonne réponse. Si vous vous trompez, les autres peuvent encore buzzer.', regleSeul: 'Une image floue ou un air de musique : buzze dès que tu as trouvé ! 1 point par bonne réponse.' },
+  { id: 'niveau', nom: 'Le Choix du niveau', minutes: 5, regle: 'Chacun son tour choisit une question à 1, 2 ou 3 points. Tout le monde répond : si le joueur se trompe, ceux qui ont trouvé prennent 1 point.', regleSeul: 'Choisis une question à 1, 2 ou 3 points. Plus elle rapporte, plus elle est difficile.' },
+  { id: 'duel', nom: 'Le Duel de générations', minutes: 4, regle: 'Chaque camp interroge l\'autre sur son univers. 2 points par bonne réponse. Si personne ne trouve, les 2 points vont à celui qui a posé la question.', regleSeul: 'Des questions sur l\'univers des jeunes, puis sur celui des anciens. 2 points par bonne réponse.' },
+  { id: 'mime', nom: 'Mime ou dessin', minutes: 3, regle: 'Un joueur fait deviner un mot, en le mimant ou en le dessinant sur son téléphone. Les autres crient leurs réponses ! 3 points, puis 2, puis 1 : plus c\'est rapide, plus ça rapporte, à lui et à celui qui trouve.', regleEquipes: 'Un joueur fait deviner un mot à son équipe, en le mimant ou en le dessinant sur son téléphone. 3 points, puis 2, puis 1 : plus c\'est rapide, plus ça rapporte, à lui et à celui qui trouve.', regleSeul: 'Tout seul, c\'est moi qui te fais deviner des images. 3 points, puis 2, puis 1 : plus tu es rapide, plus ça rapporte.' },
+  { id: 'finale', nom: 'La Finale', minutes: 4, regle: 'Chacun son tour : 60 secondes pour donner un maximum de bonnes réponses. Les points sont doublés : 2 points à chaque fois !', regleSeul: '60 secondes pour donner un maximum de bonnes réponses. Les points sont doublés : 2 points à chaque fois !' },
 ];
-export const FINALE = { id: 'finale', nom: 'La Finale', type: 'tous', q: 4, coef: 2, regle: 'Tout le monde répond, et les points comptent double. Les derniers reçoivent une carte Double.' };
-
-// vitesse : prime maximale pour une réponse rapide (0 = seule la bonne réponse compte)
-// risque : buzz à l'aveugle, avant de voir les réponses (une erreur coûte aussi une carte)
-export const POINTS = { base: 100, vitesse: 0, buzz: 200, erreurBuzz: 100, risque: 400, erreurRisque: 300, vol: 150, gril: 300, piege: 100, oeil: 150, erreurOeil: 100 };
-export const MISES = [50, 100, 250, 'tapis'];
-export const MAIN_MAX = 4;
+// lot : consolation pour les autres quand le joueur rate sa question au Choix du niveau
+export const POINTS = { echauffement: 1, lot: 1, duel: 2, finale: 2 };
 export const JOUEURS_MAX = 6;
 
 // Durées en millisecondes. Les autres étapes n'ont pas de chrono : on avance avec le bouton « Suivant ».
-export const TEMPS = { decompte: 3000, risque: 15000, devoile: 5000, buzz: 20000, reponseBuzz: 15000, revelation: 4000, verdict: 4000 };
-export const CARTES_DEPART = 2;
-
-// attaque et joker : avant la question. defense : en réponse à une attaque. eclair : à l'instant où la carte peut servir.
-// solo : la carte existe aussi quand on joue seul.
-export const CARTES = {
-  encre:    { nom: 'Encre',     type: 'attaque', icone: '🦑', effet: 'De l\'encre cache ses boutons.', subi: 'De l\'encre cache tes boutons : frotte pour les retrouver !', poids: 3 },
-  melange:  { nom: 'Mélange',   type: 'attaque', icone: '🌀', effet: 'Ses boutons changent de place.', subi: 'Tes boutons vont changer de place : fie-toi aux lettres.', poids: 3 },
-  chrono:   { nom: 'Chrono',    type: 'attaque', icone: '⏱️', effet: 'Son temps est divisé par deux.', subi: 'Ton temps est divisé par deux.', poids: 3 },
-  gel:      { nom: 'Gel',       type: 'attaque', icone: '🧊', effet: 'Son téléphone gèle 5 secondes.', subi: 'Ton téléphone gèlera 5 secondes.', poids: 3 },
-  vol:      { nom: 'Vol',       type: 'attaque', icone: '🧤', effet: 'Tu lui voles 150 points.', subi: 'On te vole 150 points.', poids: 2 },
-  bouclier: { nom: 'Bouclier',  type: 'defense', icone: '🛡️', effet: 'Annule une attaque.', poids: 3 },
-  miroir:   { nom: 'Miroir',    type: 'defense', icone: '🪞', effet: 'Renvoie l\'attaque.', poids: 2 },
-  moitie:   { nom: '50/50',     type: 'joker',   icone: '✂️', effet: 'Il ne te reste que deux réponses possibles.', poids: 3 },
-  double:   { nom: 'Double',    type: 'joker',   icone: '✨', effet: 'Tes points comptent double sur la question.', poids: 3 },
-  theme:    { nom: 'Zapping',   type: 'joker',   icone: '📺', effet: 'Tu choisis le prochain thème.', poids: 2 },
-  copieur:   { nom: 'Copieur',      type: 'eclair', icone: '🐒', effet: 'Tu vois ce qu\'un autre a répondu.', poids: 2 },
-  oeil:      { nom: 'Mauvais œil',  type: 'eclair', icone: '🧿', effet: 'Parie qu\'il va se tromper : +150 ou -100.', poids: 2 },
-  racket:    { nom: 'Racket',       type: 'eclair', icone: '💰', effet: 'Prends la moitié du plus gros gain.', poids: 2 },
-  assurance: { nom: 'Assurance',    type: 'eclair', icone: '🪂', effet: 'Récupère les points que tu viens de perdre.', poids: 2, solo: true },
-};
+// mystere : le temps que met l'image à devenir nette. mot : temps pour faire deviner un mot (3 points au premier tiers, 2 au deuxième, 1 au dernier).
+export const TEMPS = { mystere: 30000, reponseBuzz: 12000, revelation: 4000, mot: 45000, finale: 60000, eclair: 1100 };
+// Longueur maximale d'une question et d'une réponse en Finale, pour qu'on puisse les lire vite.
+export const COURT = { question: 72, reponse: 24 };
+export const FACONS = { mime: { nom: 'Mimer', icone: '🎭' }, dessin: { nom: 'Dessiner', icone: '✏️' } };
+export const CRAYONS = ['#2b0f3d', '#e0342b', '#2467b3', '#1f8f4e'];
 
 // Le dessin cherché est images/avatars/<id>.png, l'emoji sert en attendant.
 export const AVATARS = {
@@ -135,7 +99,7 @@ export const VANNES = [
   'Si {nom} était un GPS, on serait dans un lac.', '{nom}, tu veux les questions de maternelle ?', 'Courage {nom}, il y a aussi un lot pour les plantes vertes.',
 ];
 // Réponses proposées à celui qui se fait vanner.
-export const RIPOSTES = ['Je vous laisse de l\'avance, par politesse.', 'Riez, riez. La finale compte double.', 'C\'est une tactique. Vous ne pouvez pas comprendre.', 'Mon buzzer est cassé, voilà tout.', 'Je me vengerai au goûter.', 'Le dernier sera le premier. C\'est écrit quelque part.'];
+export const RIPOSTES = ['Je vous laisse de l\'avance, par politesse.', 'Riez, riez. En finale, les points sont doublés.', 'C\'est une tactique. Vous ne pouvez pas comprendre.', 'Mon buzzer est cassé, voilà tout.', 'Je me vengerai au goûter.', 'Le dernier sera le premier. C\'est écrit quelque part.'];
 export const VANNES_PAR_PAUSE = 2, TOMATES_PAR_PAUSE = 6;
 // Gage tiré au sort pour le dernier à la fin de la partie.
 export const GAGES = ['imite la poule qui vient de pondre', 'sert à boire à tout le monde', 'dit un compliment sincère à chaque vainqueur', 'parle comme un pirate pendant cinq minutes', 'fait la danse de la loutre', 'chante le refrain de son choix, avec la chorégraphie', 'tient un discours de remerciement comme aux Oscars', 'miaule à chaque fois qu\'on dit son nom, jusqu\'à la prochaine partie'];
@@ -143,12 +107,14 @@ export const GAGES = ['imite la poule qui vient de pondre', 'sert à boire à to
 export const REPLIQUES = {
   lobby: ['Bienvenue ! Je suis votre animateur. Un renard. Pas un chat.', 'Scannez le code, je ne mords pas. Je ne griffe pas non plus : je suis un RENARD.', 'Quelqu\'un a dit « minou » ? J\'ai très bien entendu.'],
   intro: ['Nouvelle manche ! Et non, je ne ronronne pas.', 'On passe à la suite. Oreilles pointues, queue touffue : renard.', 'Accrochez-vous à vos pupitres !'],
-  cartes: ['Choisissez une carte, ou gardez-la. On a tout notre temps.', 'Une petite crasse avant la question ?', 'C\'est le moment d\'être rusé comme moi.'],
-  tuto: ['Un mot sur les cartes. Les rouges attaquent un adversaire. Les bleues te protègent quand on t\'attaque. Les jaunes t\'aident. On les choisit sur son téléphone, avant chaque question. Et les violettes sont des éclairs : quand l\'une d\'elles peut servir, elle s\'allume sur ton téléphone. À toi de dégainer !'],
-  tutoSeul: ['Un mot sur les cartes. Les jaunes t\'aident. Tu les choisis avant chaque question. La violette s\'allume quand elle peut servir.'],
-  mise: ['Combien pariez-vous ? Soyez fous, ce ne sont pas mes points.', 'Faites vos jeux !'],
   question: ['Écoutez bien...', 'Attention, celle-ci a du poil.', 'Concentration !', 'Top !'],
-  risque: ['Qui ose buzzer sans voir les réponses ?', 'Quatre cents points pour les inconscients. Quelqu\'un ?', 'Alors, on est joueur ou on est un chat ?'],
+  image: ['Qu\'est-ce que c\'est que ce flou ?', 'Nettoyez vos lunettes, ça ne changera rien.', 'Image mystère !'],
+  air: ['Ouvrez grand les oreilles. Les miennes sont pointues.', 'Quel est cet air ?', 'Blind test !'],
+  niveau: ['Un, deux ou trois points, {nom} ?', '{nom}, tu joues la prudence ou la gloire ?', '{nom}, un petit effort : vise les trois points.'],
+  duel: ['{nom}, choisis ta question la plus vicieuse.', '{nom}, fais-leur mal.', 'À {nom} de piéger le camp d\'en face.'],
+  mot: ['{nom}, regarde ton mot. Et personne ne regarde son téléphone !', '{nom} entre en scène.'],
+  devine: ['Criez, c\'est permis !', 'J\'ai déjà trouvé. Mais je suis un renard.', 'Allez, plus fort !'],
+  pret: ['{nom}, une minute pour entrer dans la légende.', 'Respire, {nom}. Je lance le chrono quand tu veux.', 'Les autres, on ne souffle pas !'],
   bien: ['Joli ! Même un renard applaudit.', 'Bravo ! Ça mérite un poulet.', 'Quelle truffe !'],
   rate: ['Aïe. Même un chat aurait trouvé. Et je ne les aime pas beaucoup.', 'Personne ? Vraiment personne ?', 'Je préfère ne pas commenter.'],
   faux: ['{nom} a buzzé avant d\'allumer son cerveau.', 'Non, {nom}. Mais quelle assurance !', 'Raté, {nom} ! Le doigt est rapide, le reste suit.', '{nom} vient d\'inventer une réponse. Bel effort.'],

@@ -1,6 +1,7 @@
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const LETTRE = ['A', 'B', 'C', 'D'];
-export const nb = n => Math.round(n).toLocaleString('fr-FR');
+export const nb = n => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+export const pts = n => `${nb(n)} point${n >= 2 ? 's' : ''}`;
 
 // Cherche images/<dossier>/<id>.png. S'il existe, il remplace l'emoji provisoire partout.
 const dispo = new Map(), abonnes = new Set();

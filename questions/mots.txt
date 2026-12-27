@@ -1,0 +1,109 @@
+# Mime ou dessin : niveau|mot. 1 pour les enfants, 2 pour les ados, 3 pour les adultes. Chaque mot doit pouvoir se mimer ET se dessiner.
+1|un singe
+1|un robot
+1|un pirate
+1|un serpent
+1|une grenouille
+1|un gardien de but
+1|une danseuse
+1|un fantôme
+1|un crocodile
+1|se brosser les dents
+1|un avion
+1|un kangourou
+1|un parapluie
+1|une sorcière
+1|un papillon
+1|faire du vélo
+1|un magicien
+1|un lapin
+1|un pompier
+1|une guitare
+1|un requin
+1|manger une glace
+1|un éléphant
+1|une poule
+1|un astronaute
+1|un vampire
+1|un bonhomme de neige
+1|pêcher un poisson
+1|un clown
+1|un escargot
+1|un chevalier
+1|sauter à la corde
+1|un boxeur
+1|un hibou
+1|jouer du piano
+1|un crabe
+2|un coup de soleil
+2|une montagne russe
+2|passer l'aspirateur
+2|un embouteillage
+2|un selfie
+2|un chef d'orchestre
+2|un moustique
+2|un coiffeur
+2|un ascenseur
+2|un détective
+2|le mal de mer
+2|un karaoké
+2|un cambrioleur
+2|un dentiste
+2|une crêpe
+2|un tremblement de terre
+2|un photographe
+2|un surfeur
+2|un épouvantail
+2|un marathon
+2|la statue de la Liberté
+2|un paresseux
+2|changer une ampoule
+2|un barbecue
+2|un somnambule
+2|un parachute
+2|une machine à laver
+2|un maître-nageur
+2|monter une tente
+2|un arbitre
+2|une momie
+2|un trampoline
+2|un feu d'artifice
+2|une sirène
+2|un cauchemar
+2|un funambule
+3|un nid-de-poule
+3|la crise de la quarantaine
+3|un coup de foudre
+3|poser un lapin
+3|avoir un chat dans la gorge
+3|la ceinture de sécurité
+3|tomber dans les pommes
+3|un contrôle fiscal
+3|une queue-de-cheval
+3|un entretien d'embauche
+3|la goutte d'eau qui fait déborder le vase
+3|le mouton noir
+3|un casse-tête
+3|avoir la tête dans les nuages
+3|mettre la charrue avant les bœufs
+3|un tire-bouchon
+3|une chasse au trésor
+3|le décalage horaire
+3|un sac de nœuds
+3|un déménagement
+3|marcher sur des œufs
+3|une grasse matinée
+3|un pique-assiette
+3|la fièvre du samedi soir
+3|un arc-en-ciel
+3|avoir les yeux plus gros que le ventre
+3|un code secret
+3|une nuit blanche
+3|un tour de magie raté
+3|donner sa langue au chat
+3|une gueule de bois
+3|un régime
+3|le trou de la Sécurité sociale
+3|une partie de cache-cache
+3|un coup de vieux
+3|jeter l'éponge

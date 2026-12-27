@@ -1,0 +1,45 @@
+# Échauffement, blind test : niveau|fichier dans sons/airs (sans .mp3)|bonne réponse|fausse|fausse|fausse|anecdote
+1|clair|Au clair de la lune|Frère Jacques|À la claire fontaine|Il était un petit navire|
+1|jacques|Frère Jacques|Sur le pont d'Avignon|Savez-vous planter les choux|Une souris verte|
+1|avignon|Sur le pont d'Avignon|Alouette|Meunier, tu dors|Cadet Rousselle|
+1|dirai|Ah ! vous dirai-je, maman|Dodo, l'enfant do|Fais dodo, Colas mon p'tit frère|Une souris verte|En anglais, c'est « Twinkle, Twinkle, Little Star ».
+1|vent|Vive le vent|Mon beau sapin|Petit Papa Noël|Douce nuit|L'original, « Jingle Bells », date de 1857.
+1|anniversaire|Joyeux anniversaire|Ce n'est qu'un au revoir|Vive le vent|Frère Jacques|
+1|alouette|Alouette, gentille alouette|Jean Petit qui danse|Sur le pont d'Avignon|Il court, il court, le furet|
+1|doucenuit|Douce nuit|Mon beau sapin|Il est né, le divin enfant|Petit Papa Noël|
+1|sapin|Mon beau sapin|Douce nuit|Vive le vent|Les anges dans nos campagnes|
+1|marseillaise|La Marseillaise|Le Chant des partisans|L'hymne européen|L'hymne anglais|Elle a été écrite à Strasbourg en 1792.
+1|korobeiniki|La musique de Tetris|La musique de Mario|La musique de Pac-Man|La musique de Zelda|C'est une chanson russe du 19e siècle, « Korobeïniki ».
+1|mariee|La marche nuptiale|La marche funèbre|L'hymne national anglais|Joyeux anniversaire|Celle-ci est de Wagner, pour l'entrée de la mariée.
+2|elise|La Lettre à Élise|La Marche turque|Au clair de la lune|Le Beau Danube bleu|Beethoven, encore lui.
+2|joie|L'Ode à la joie|La Marseillaise|Le Boléro|La Petite Musique de nuit|C'est aussi l'hymne européen.
+2|cinquieme|La 5e symphonie de Beethoven|La Marche turque|Les Quatre Saisons|Carmen|
+2|petitenuit|La Petite Musique de nuit|Les Quatre Saisons|Le Beau Danube bleu|La Truite de Schubert|Mozart l'a composée en 1787.
+2|turque|La Marche turque|La Lettre à Élise|Le Vol du bourdon|La Petite Musique de nuit|C'est du Mozart.
+2|printemps|Les Quatre Saisons de Vivaldi|La Petite Musique de nuit|Le Lac des cygnes|Le Boléro de Ravel|C'est le début du Printemps.
+2|bolero|Le Boléro de Ravel|Carmen de Bizet|Le Sacre du printemps|L'Apprenti sorcier|
+2|cygnes|Le Lac des cygnes|Casse-Noisette|La Belle au bois dormant|Roméo et Juliette|
+2|cancan|Le french cancan|La Marche turque|Le Vol du bourdon|La Danse du sabre|Offenbach l'a écrit pour « Orphée aux Enfers ».
+2|danube|Le Beau Danube bleu|La Valse des fleurs|La Valse de l'empereur|La Marche de Radetzky|
+2|tell|L'ouverture de Guillaume Tell|La Chevauchée des Walkyries|La Marche de Radetzky|Carmen|
+2|saints|Oh When the Saints|What a Wonderful World|Oh! Susanna|Amazing Grace|
+2|cucaracha|La Cucaracha|La Bamba|Bella ciao|Besame mucho|En espagnol, une « cucaracha » est un cafard.
+2|bellaciao|Bella ciao|O sole mio|La Cucaracha|Volare|
+2|berceuse|La Berceuse de Brahms|Douce nuit|La Lettre à Élise|La Truite de Schubert|
+2|funebre|La Marche funèbre de Chopin|La Marche nuptiale|Le Requiem de Mozart|La Lettre à Élise|
+2|aurevoir|Ce n'est qu'un au revoir|Amazing Grace|Mon beau sapin|Le Temps des cerises|
+2|amerique|L'hymne des États-Unis|L'hymne du Royaume-Uni|L'hymne allemand|L'hymne italien|
+2|godsave|L'hymne du Royaume-Uni|L'hymne des États-Unis|L'hymne allemand|L'hymne européen|
+2|anges|Les anges dans nos campagnes|Il est né, le divin enfant|Minuit, chrétiens|Douce nuit|
+3|toreador|L'air du Toréador, dans Carmen|La Traviata|Le Barbier de Séville|Aïda|
+3|montagne|Dans l'antre du roi de la montagne|L'Apprenti sorcier|Une nuit sur le mont Chauve|La Danse macabre|C'est du Grieg, tiré de « Peer Gynt ».
+3|canon|Le Canon de Pachelbel|L'Ave Maria de Schubert|L'Adagio d'Albinoni|Une cantate de Bach|
+3|toccata|La Toccata et fugue de Bach|Le Requiem de Mozart|La Danse macabre|Le Messie de Haendel|
+3|donna|La donna è mobile, de Verdi|L'air du Toréador|O sole mio|Le Barbier de Séville|
+3|entertainer|The Entertainer, de Scott Joplin|In the Mood|La Panthère rose|Rhapsody in Blue|On l'entend dans le film « L'Arnaque ».
+3|greensleeves|Greensleeves|Scarborough Fair|Amazing Grace|Danny Boy|
+3|susanna|Oh! Susanna|Yankee Doodle|Oh When the Saints|Alouette, gentille alouette|
+3|grace|Amazing Grace|Greensleeves|Ce n'est qu'un au revoir|Danny Boy|
+3|zarathoustra|Ainsi parlait Zarathoustra|La Chevauchée des Walkyries|La Symphonie du Nouveau Monde|Carmina Burana|Le film « 2001, l'Odyssée de l'espace » l'a rendu célèbre.
+3|matin|Au matin, de Grieg|Le Printemps de Vivaldi|La Truite de Schubert|Le Lac des cygnes|
+3|gymnopedie|Une Gymnopédie de Satie|Un Nocturne de Chopin|Le Clair de lune de Debussy|La Sonate au clair de lune|

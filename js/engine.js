@@ -1,25 +1,32 @@
 // Règles du jeu. Ce fichier ne connaît ni l'écran ni le réseau : il reçoit des actions et prévient quand l'état change.
-import { PROFILS, DIFFICULTES, LONGUEURS, MANCHES, POINTS, MISES, MAIN_MAX, JOUEURS_MAX, TEMPS, CARTES, AVATARS, THEMES, AVANCE_ENFANT, REPLIQUES, VANNES, RIPOSTES, GAGES, VANNES_PAR_PAUSE, TOMATES_PAR_PAUSE, RYTHMES, CARTES_DEPART, TYPES, FINALE, AGES, EXPERT } from './config.js';
+import { PROFILS, DIFFICULTES, MANCHES, POINTS, JOUEURS_MAX, TEMPS, AVATARS, THEMES, AVANCE_ENFANT, REPLIQUES, VANNES, RIPOSTES, GAGES, VANNES_PAR_PAUSE, TOMATES_PAR_PAUSE, RYTHMES, AGES, COURT, FACONS, CRAYONS } from './config.js';
 
-const fx0 = () => ({ encre: 0, melange: 0, chrono: 0, gel: 0, moitie: 0, double: 0 });
-
+const lignes = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(l => l.split('|'));
 export function lireQuestions(theme, texte) {
-  return texte.split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => {
-    const [niv, q, bonne, a, b, c, info, pub = ''] = l.trim().split('|');
+  return lignes(texte).map(([niv, q, bonne, a, b, c, info, pub = '']) => {
     // Public visé : « 40+ » = à partir de 40 ans, « -17 » = jusqu'à 17 ans.
     const min = /^\d+\+$/.test(pub) ? parseInt(pub) : 0, max = /^-\d+$/.test(pub) ? -parseInt(pub) : 999;
     return { id: theme + ':' + q, theme, niv: +niv, q, bonne, autres: [a, b, c], info: info || '', min, max, vise: !!pub };
   }).filter(q => q.autres[2]);
 }
+// Les images et les airs de l'Échauffement. genre : « images » ou « airs ».
+export const lireMysteres = (genre, texte) => lignes(texte).map(([niv, fichier, bonne, a, b, c, info]) => ({ id: genre + ':' + fichier, genre, niv: +niv, fichier, q: genre === 'airs' ? 'Quel est cet air ?' : 'Que voit-on sur cette image ?', bonne, autres: [a, b, c], info: info || '' })).filter(q => q.autres[2]);
+export const lireDuel = (camp, texte) => lignes(texte).map(([q, bonne, a, b, c, info]) => ({ id: camp + ':' + q, camp, q, bonne, autres: [a, b, c], info: info || '' })).filter(q => q.autres[2]);
+export const lireMots = texte => lignes(texte).map(([niv, mot]) => ({ id: 'mots:' + mot, niv: +niv, mot }));
+
+export const CAMPS = { jeunes: 'Les Jeunes', anciens: 'Les Anciens' };
+// Étapes sans chrono : on avance avec « Suivant ».
+const LIBRES = ['intro', 'niveau', 'choixq', 'mot', 'pret', 'solution', 'scores'];
 
 export class Jeu {
-  constructor({ questions, onChange = () => {}, onFx = () => {}, rng = Math.random, vues = new Set(), onVue = () => {}, vitesse = 1 }) {
-    Object.assign(this, { questions, onChange, onFx, rng, vues, onVue, vitesse });
-    this.timer = null; this.buzzTimer = null;
+  constructor({ questions, mysteres = [], duels = [], mots = [], onChange = () => {}, onFx = () => {}, rng = Math.random, vues = new Set(), onVue = () => {}, vitesse = 1 }) {
+    Object.assign(this, { questions, mysteres, duels, mots, onChange, onFx, rng, vues, onVue, vitesse });
+    this.timer = null; this.buzzTimer = null; this.eclair = null; this.cands = [];
     this.g = {
-      phase: 'lobby', n: 0, pause: false, joueurs: [], mode: 'solo', difficulte: 'mixte', longueur: 'courte', rythme: 'pose', type: 'surprise', programme: [], nbq: 0, ordre: [], vedette: null, options: [], votes: {}, tutoVu: false,
-      themes: Object.keys(THEMES), manche: 0, num: 0, theme: null, choixThemes: [], attaques: [], eclairs: [], masque: false, risque: null, ouverture: 0,
-      qs: null, repond: null, exclus: [], vannes: [], cible: null, gage: '', fin: 0, duree: 0, replique: this.phrase('lobby'), resultat: null, seq: 1,
+      phase: 'lobby', n: 0, pause: false, joueurs: [], mode: 'solo', difficulte: 'mixte', rythme: 'pose', themes: Object.keys(THEMES),
+      manche: 0, num: 0, ordre: [], camps: { jeunes: [], anciens: [] }, vedette: null, theme: null, valeur: 0, choix: [], q: null, masque: false, avance: 0, ouverture: 0, repond: null, exclus: [],
+      mot: null, facon: null, change: false, trouve: null, traits: [], serie: { bon: 0, total: 0 }, flash: null, passe: 0, depuis: 0,
+      vannes: [], cible: null, gage: '', fin: 0, duree: 0, replique: this.phrase('lobby'), seq: 1,
     };
   }
 
@@ -29,61 +36,68 @@ export class Jeu {
   melanger(l) { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = this.rand(i + 1); [l[i], l[j]] = [l[j], l[i]]; } return l; }
   phrase(k, nom = '') { return this.pick(REPLIQUES[k]).replaceAll('{nom}', nom); }
   joueur(id) { return this.g.joueurs.find(j => j.id === id); }
-  get manche() { return MANCHES.find(m => m.id === this.g.programme[this.g.manche]) || FINALE; }
-  // Ceux qui répondent à la question : tout le monde, sauf quand un joueur est seul sur le gril.
-  get repondeurs() { return this.manche.type === 'gril' ? this.g.joueurs.filter(j => j.id === this.g.vedette) : this.g.joueurs; }
-  repond(j) { return this.manche.type !== 'gril' || j.id === this.g.vedette; }
+  get manche() { return MANCHES[this.g.manche] || MANCHES[0]; }
+  get regle() { const m = this.manche; return this.g.joueurs.length < 2 ? m.regleSeul : (this.g.mode === 'equipes' && m.regleEquipes) || m.regle; }
+  get seul() { return this.g.joueurs.length < 2; }
+  // Ceux qui répondent à la question en cours.
+  repond(j) {
+    const g = this.g, m = this.manche.id;
+    if (m === 'duel') return this.seul || g.camps[this.campAdverse].includes(j.id);
+    if (m === 'finale') return j.id === g.vedette;
+    return true;
+  }
+  get repondeurs() { return this.g.joueurs.filter(j => this.repond(j)); }
+  // Le camp qui pose la question : les jeunes commencent, puis on alterne.
+  get campPose() { return this.g.num % 2 ? 'anciens' : 'jeunes'; }
+  get campAdverse() { return this.g.num % 2 ? 'jeunes' : 'anciens'; }
   get cle() { return `${this.g.manche}-${this.g.num}-${this.g.phase}`; }
   get actifs() { return this.g.joueurs.filter(j => j.enLigne); }
-  get nbQuestions() { return this.g.nbq; }
-  // Tirage au sort des épreuves : pas de répétition tant qu'il en reste de nouvelles.
-  tirerProgramme() {
-    const g = this.g, pool = TYPES[g.type].epreuves.filter(id => (MANCHES.find(m => m.id === id).min || 1) <= g.joueurs.length), n = LONGUEURS[g.longueur].n; let l = [];
-    while (l.length < n) { let t = this.melanger(pool); if (t.length > 1 && t[0] === l.at(-1)) t.push(t.shift()); l.push(...t); }
-    g.programme = [...l.slice(0, n), 'finale'];
-  }
-  profil(j) { const p = PROFILS[j.profil] || PROFILS.adulte; return { ...p, points: 1, ...(j.expert && p.choix === 4 ? { points: EXPERT.points, temps: p.temps * EXPERT.temps, niveaux: EXPERT.niveaux } : {}) }; }
+  profil(j) { return PROFILS[j.profil] || PROFILS.adulte; }
   estEnfant(j) { return this.profil(j).choix < 4; }
   age(j) { return (AGES[j.age] || AGES.a39).ans; }
+  get plusJeune() { return PROFILS[Object.keys(PROFILS).find(p => this.g.joueurs.some(j => j.profil === p)) || 'adulte']; }
   get mixte() { const p = this.g.joueurs; return p.some(j => this.estEnfant(j)) && p.some(j => !this.estEnfant(j)); }
-  adversaires(j) { return this.g.joueurs.filter(a => a !== j && this.repond(a) && (this.g.mode !== 'equipes' || a.equipe !== j.equipe)); }
+  // Le réglage de difficulté décale tous les niveaux d'un cran.
+  niveaux(l, min = 0, max = 4) { const d = DIFFICULTES[this.g.difficulte].decalage; return l.map(n => Math.min(max, Math.max(min, n + d))); }
   change() { this.g.n++; this.onChange(this.g); }
   restant() { return this.g.pause ? this.g.fin : Math.max(0, this.g.fin - Date.now()); }
+
+  // Le chrono de la manche. Il s'arrête pendant l'annonce, les scores et la pause.
+  get ecoule() { return (this.g.passe + (this.g.depuis ? Date.now() - this.g.depuis : 0)) * this.vitesse; }
+  get resteManche() { return Math.max(0, this.manche.minutes * 60000 - this.ecoule); }
+  chrono(oui) { const g = this.g; if (g.depuis) g.passe += Date.now() - g.depuis; g.depuis = oui ? Date.now() : 0; }
 
   // Lance une phase avec sa durée et ce qui se passe à la fin.
   phase(nom, ms, suite) {
     clearTimeout(this.timer); this.suite = suite;
     ms = ms / this.vitesse;
     Object.assign(this.g, { phase: nom, duree: ms, fin: Date.now() + ms, pause: false });
+    this.chrono(!['lobby', 'intro', 'scores', 'fin'].includes(nom));
     if (ms) this.timer = setTimeout(() => this.suite(), ms);
     this.change();
   }
   finir() { clearTimeout(this.timer); const s = this.suite; if (s) s(); }
   // Le chef de plateau : le premier joueur connecté. S'il décroche, le suivant prend le relais.
   get chef() { return this.g.joueurs.find(j => j.enLigne) || this.g.joueurs[0]; }
-  // Étapes sans chrono : on avance avec « Suivant ».
-  peutAvancer() { return ['intro', 'tuto', 'theme', 'cartes', 'mise', 'solution', 'scores'].includes(this.g.phase) && !this.g.pause; }
+  peutAvancer() { return LIBRES.includes(this.g.phase) && !this.g.pause; }
   avancer() { if (this.peutAvancer()) this.finir(); }
-  // Ceux qui n'ont pas encore choisi.
+  // Ceux qu'on attend.
   attendus() {
-    const g = this.g; if (g.phase === 'cartes') return this.actifs.filter(j => !j.pret || this.menace(j));
-    if (g.phase === 'theme') return this.electeurs.filter(j => !g.votes[j.id]);
-    if (g.phase === 'risque') return this.aveugles;
-    if (g.phase === 'mise') return this.actifs.filter(j => j.mise === null); if (g.phase === 'question') return this.actifs.filter(j => this.repond(j) && !j.rep); return [];
+    const g = this.g; if (['niveau', 'choixq', 'mot', 'pret'].includes(g.phase)) return this.actifs.filter(j => j.id === g.vedette);
+    if (g.phase === 'question') return this.actifs.filter(j => this.repond(j) && !j.rep); return [];
   }
-  get aveugles() { return this.actifs.filter(j => !j.passe); }
-  menace(j) { return this.peutContrer(j) && this.g.attaques.some(a => a.vers === j.id && a.etat === 'attente' && !a.subie); }
   pause(oui = !this.g.pause) {
     const g = this.g;
     if (oui === g.pause || ['lobby', 'fin'].includes(g.phase) || this.buzzTimer) return;
-    if (oui) { clearTimeout(this.timer); g.fin = this.restant(); g.pause = true; }
-    else { const r = g.fin; g.pause = false; g.fin = Date.now() + r; if (g.duree) this.timer = setTimeout(() => this.suite(), r); }
+    if (oui) { clearTimeout(this.timer); g.fin = this.restant(); g.pause = true; this.enCours = !!g.depuis; this.chrono(false); }
+    else { const r = g.fin; g.pause = false; g.fin = Date.now() + r; if (g.duree) this.timer = setTimeout(() => this.suite(), r); if (this.enCours) this.chrono(true); }
     this.change();
   }
-  detruire() { clearTimeout(this.timer); clearTimeout(this.buzzTimer); }
+  detruire() { clearTimeout(this.timer); clearTimeout(this.buzzTimer); clearTimeout(this.eclair); }
 
   // ---------- joueurs ----------
-  rejoindre({ id, nom, avatar, buzz, age, expert }) {
+  neuf() { return { rapide: 99999, bonnes: 0, artiste: 0, devin: 0, serie: 0, lots: 0 }; }
+  rejoindre({ id, nom, avatar, buzz, age }) {
     const g = this.g; let j = this.joueur(id);
     const propre = String(nom || '').replace(/[\u0000-\u001f]/g, '').trim().slice(0, 12) || 'Mystère';
     if (!AVATARS[avatar] || g.joueurs.some(x => x !== j && x.avatar === avatar)) {
@@ -95,19 +109,24 @@ export class Jeu {
       if (g.joueurs.length >= JOUEURS_MAX) return { erreur: 'La partie est complète (6 joueurs).' };
       const min = g.phase === 'lobby' ? 0 : Math.min(...g.joueurs.map(x => x.score), Infinity);
       const e0 = g.joueurs.filter(x => x.equipe === 0).length, e1 = g.joueurs.length - e0;
-      j = { id, score: Number.isFinite(min) ? min : 0, equipe: e0 <= e1 ? 0 : 1, main: [], fx: fx0(), rep: null, mise: null, pret: false, bonnes: 0, gain: 0, nouvelle: null, stats: { rapide: 99999, bonnes: 0, attaques: 0, subies: 0, tapis: 0 } };
+      j = { id, score: Number.isFinite(min) ? min : 0, equipe: e0 <= e1 ? 0 : 1, rep: null, gain: 0, stats: this.neuf() };
       g.joueurs.push(j); this.onFx('arrivee', { id });
     }
     Object.assign(j, { nom: propre, avatar, buzz: String(buzz || 'klaxon').slice(0, 20), enLigne: true });
-    if (g.phase === 'lobby' || !j.profil) Object.assign(j, { age, expert: !!expert, profil: AGES[age].profil });
+    if (g.phase === 'lobby' || !j.profil) Object.assign(j, { age, profil: AGES[age].profil });
+    // Arrivé en cours de partie : il prend son tour après les autres, dans le camp le moins fourni.
+    if (g.phase !== 'lobby' && !g.ordre.includes(id)) { g.ordre.push(id); const c = g.camps; (c.jeunes.length < c.anciens.length ? c.jeunes : c.anciens).push(id); }
     this.change(); return { ok: true };
   }
   enLigne(id, oui) { const j = this.joueur(id); if (j && j.enLigne !== oui) { j.enLigne = oui; if (!oui) this.verifier(); this.change(); } }
-  retirer(id) { if (this.g.cible === id) this.g.cible = null; this.g.joueurs = this.g.joueurs.filter(j => j.id !== id); if (this.g.repond === id || (this.g.vedette === id && this.g.phase === 'question')) this.finir(); else this.verifier(); this.change(); }
+  retirer(id) {
+    const g = this.g; if (g.cible === id) g.cible = null; g.joueurs = g.joueurs.filter(j => j.id !== id); for (const c of Object.values(g.camps)) if (c.includes(id)) c.splice(c.indexOf(id), 1);
+    if (g.repond === id || (g.vedette === id && !['lobby', 'solution', 'scores', 'fin'].includes(g.phase))) this.finir(); else this.verifier(); this.change();
+  }
   reglage(k, v) {
     const g = this.g; if (g.phase !== 'lobby') return;
     if (k === 'themes') { g.themes = g.themes.includes(v) ? g.themes.filter(t => t !== v) : [...g.themes, v]; if (g.themes.length < 3) g.themes = [...g.themes, v]; g.themes = [...new Set(g.themes)]; }
-    else if (['mode', 'difficulte', 'longueur', 'rythme', 'type'].includes(k)) g[k] = v;
+    else if (['mode', 'difficulte', 'rythme'].includes(k)) g[k] = v;
     this.change();
   }
 
@@ -119,213 +138,206 @@ export class Jeu {
   }
   demarrer() {
     const g = this.g; if (!['lobby', 'fin'].includes(g.phase) || this.peutDemarrer()) return;
-    for (const j of g.joueurs) { Object.assign(j, { score: 0, main: [], bonnes: 0, gain: 0, stats: { rapide: 99999, bonnes: 0, attaques: 0, subies: 0, tapis: 0 } }); for (let i = 0; i < CARTES_DEPART; i++) this.piocher(j); j.nouvelle = null; }
-    this.tirerProgramme(); g.tutoVu = false; g.manche = 0; g.num = 0; g.dernierTheme = null; this.introManche();
+    for (const j of g.joueurs) Object.assign(j, { score: 0, gain: 0, stats: this.neuf() });
+    g.manche = 0; g.dernierTheme = null; this.introManche();
   }
   salon() { this.detruire(); this.buzzTimer = null; const g = this.g; g.joueurs = g.joueurs.filter(j => j.enLigne); g.replique = this.phrase('lobby'); this.phase('lobby', 0); }
   introManche() {
-    const g = this.g; g.num = 0; g.nbq = this.manche.q === 'joueurs' ? g.joueurs.length : this.manche.q; g.ordre = this.melanger(g.joueurs.map(j => j.id)); g.replique = this.phrase('intro');
-    for (const j of g.joueurs) this.nettoyer(j);
-    if (this.manche.id === 'finale' && g.joueurs.length > 1) {
-      const tri = [...g.joueurs].sort((a, b) => a.score - b.score).slice(0, Math.floor(g.joueurs.length / 2));
-      for (const j of tri) { if (j.main.length >= MAIN_MAX) j.main.shift(); this.piocher(j, 'double'); }
-    }
-    this.onFx('intro'); this.phase('intro', 0, () => g.tutoVu ? this.preparer() : this.tuto());
+    const g = this.g; g.num = 0; g.passe = 0; g.depuis = 0; g.vedette = null; g.replique = this.phrase('intro'); this.nettoyer();
+    g.ordre = this.melanger(g.joueurs.map(j => j.id));
+    // En Finale, le dernier commence et le premier passe à la fin.
+    if (this.manche.id === 'finale') g.ordre.sort((a, b) => this.joueur(a).score - this.joueur(b).score);
+    g.camps = this.camps(); this.onFx('intro'); this.phase('intro', 0, () => this.tour());
   }
-  tuto() { const g = this.g; g.tutoVu = true; g.replique = this.phrase(g.joueurs.length > 1 ? 'tuto' : 'tutoSeul'); this.onFx('cartes'); this.phase('tuto', 0, () => { g.replique = this.phrase('cartes'); this.preparer(); }); }
-  nettoyer(j) { Object.assign(j, { fx: fx0(), rep: null, mise: null, pret: false, gain: 0, nouvelle: null, perdue: null, joue: false, passe: false, eclair: false, copie: null, oeil: null }); }
+  nettoyer() { const g = this.g; Object.assign(g, { q: null, masque: false, avance: 0, repond: null, exclus: [], mot: null, facon: null, change: false, trouve: null, traits: [], flash: null, valeur: 0, choix: [], serie: { bon: 0, total: 0 } }); for (const j of g.joueurs) Object.assign(j, { rep: null, gain: 0 }); }
 
-  preparer() {
-    const g = this.g; g.attaques = []; g.eclairs = []; g.masque = false; g.risque = null; g.qs = null; g.resultat = null; g.exclus = []; g.repond = null;
-    for (const j of g.joueurs) this.nettoyer(j);
-    const poss = g.themes.filter(t => t !== g.dernierTheme);
-    g.theme = this.pick(poss); g.choixThemes = this.melanger(poss.filter(t => t !== g.theme)).slice(0, 3);
-    g.votes = {}; g.options = []; g.vedette = null; this.sauver?.();
-    if (!this.manche.theme) return this.cartes();
-    // Épreuves où l'on choisit le thème. La vedette est le joueur dont c'est le tour, à défaut un autre joueur connecté.
-    if (this.manche.theme !== 'vote') { const id = g.ordre[g.num % g.ordre.length], v = this.joueur(id); g.vedette = (v?.enLigne ? v : this.pick(this.actifs.length ? this.actifs : g.joueurs)).id; }
-    g.options = this.melanger(poss).slice(0, 4); this.onFx('mise'); this.phase('theme', 0, () => this.verdict());
-  }
-  get electeurs() {
-    const g = this.g, v = this.manche.theme; return this.actifs.filter(j => v === 'vote' || (v === 'joueur' ? j.id === g.vedette : j.id !== g.vedette));
-  }
-  verdict() {
-    const g = this.g, c = g.options.map(t => Object.values(g.votes).filter(v => v === t).length), max = Math.max(...c);
-    g.theme = this.pick(g.options.filter((t, i) => c[i] === max)); this.onFx('jeton'); this.phase('verdict', TEMPS.verdict, () => this.cartes());
-  }
-  cartes() {
-    const g = this.g; for (const j of g.joueurs) j.pret = !this.jouables(j).length;
-    if (this.actifs.every(j => j.pret)) return this.apresCartes();
-    g.replique = this.phrase('cartes'); this.onFx('cartes');
-    this.phase('cartes', 0, () => this.apresCartes());
-  }
-  jouables(j) {
-    return j.main.filter(c => { const t = CARTES[c.k].type; return (t === 'joker' && this.repond(j) && !(c.k === 'theme' && this.manche.theme)) || (t === 'attaque' && this.adversaires(j).length); });
-  }
-  apresCartes() {
-    const g = this.g;
-    for (const a of g.attaques) if (a.etat === 'attente') {
-      a.etat = 'touche'; const c = this.joueur(a.vers), de = this.joueur(a.de); if (!c) continue;
-      c.stats.subies++;
-      if (a.k === 'vol') { const v = Math.min(POINTS.vol, c.score); c.score -= v; if (de) de.score += v; a.montant = v; }
-      else c.fx[a.k] = 1;
+  // Deux camps selon l'âge : les moins de 18 ans contre les autres. Si tout le monde est du même côté, on coupe la table en deux, du plus jeune au plus âgé.
+  camps() {
+    const l = this.melanger(this.g.joueurs).sort((a, b) => this.age(a) - this.age(b)); let n = l.filter(j => this.age(j) < 18).length;
+    if (!n || n === l.length) {
+      n = Math.floor(l.length / 2); let ecart = 0;
+      for (let i = 1; i < l.length; i++) { const e = this.age(l[i]) - this.age(l[i - 1]); if (e > ecart) { ecart = e; n = i; } }
     }
-    g.dernierTheme = g.theme;
-    if (this.manche.type === 'mise') { g.replique = this.phrase('mise'); this.onFx('mise'); this.phase('mise', 0, () => this.lancerQuestion()); }
-    else this.lancerQuestion();
+    return { jeunes: l.slice(0, n).map(j => j.id), anciens: l.slice(n).map(j => j.id) };
+  }
+  // Combien de joueurs doivent passer avant que tout le monde ait joué autant.
+  get cercle() { return this.manche.id === 'duel' ? 2 : this.manche.id === 'echauffement' ? 1 : Math.max(1, this.g.ordre.length); }
+  // Encore une question ? La durée de la manche décide, mais on ne s'arrête jamais au milieu d'un tour de table.
+  encore() {
+    const g = this.g, m = this.manche.id, c = this.cercle;
+    if (m === 'finale') return g.num < c * (c > 2 ? 1 : 2);
+    if (m === 'mime') return g.num < (this.seul ? 5 : c > 2 ? c : 4);
+    if (g.num % c) return true;
+    return this.resteManche > .6 * this.ecoule / (g.num / c);
+  }
+  // Un nouveau tour. Celui qui est absent passe son tour.
+  tour() {
+    const g = this.g, m = this.manche.id; this.nettoyer(); g.vedette = null; this.sauver?.();
+    if (m === 'echauffement') return this.mystere(g.num % 2 ? 'airs' : 'images');
+    if (m === 'mime' && this.seul) return this.mystere('images');
+    if (m === 'duel') return this.duel();
+    const v = this.joueur(g.ordre[g.num % g.ordre.length]);
+    if (!v || (!v.enLigne && this.actifs.length)) return this.suivante();
+    g.vedette = v.id;
+    if (m === 'niveau') {
+      g.theme = this.pick(g.themes.filter(t => t !== g.dernierTheme)); g.dernierTheme = g.theme; g.replique = this.phrase('niveau', v.nom); this.onFx('choix');
+      return this.phase('niveau', 0, () => { g.valeur ||= 1; this.poser(this.tirer(this.niveaux(this.profil(v).points[g.valeur]), [v], [g.theme])); });
+    }
+    if (m === 'mime') { this.nouveauMot(v); g.replique = this.phrase('mot', v.nom); this.onFx('choix'); return this.phase('mot', 0, () => g.facon ? this.deviner() : this.solution()); }
+    g.replique = this.phrase('pret', v.nom); this.onFx('choix'); this.phase('pret', 0, () => this.sprint());
   }
 
-  // « pour » : les joueurs qui auront cette question. Une question de génération doit convenir à tous, et passe alors en priorité.
-  tirer(theme, niveaux, pour) {
-    const ages = pour.map(j => this.age(j)), niv = this.pick(niveaux), l = this.questions.filter(q => q.theme === theme && ages.every(a => a >= q.min && a <= q.max));
-    const libres = l.filter(q => !this.vues.has(q.id));
-    let c = libres.filter(q => q.niv === niv);
-    if (!c.length) c = libres.filter(q => niveaux.includes(q.niv));
-    if (!c.length) { for (const q of l) if (niveaux.includes(q.niv)) this.vues.delete(q.id); c = l.filter(q => niveaux.includes(q.niv)); }
+  // ---------- tirage ----------
+  // Parmi « l », une carte jamais vue d'un des niveaux demandés. Quand tout a été vu, on recommence.
+  neuve(l, niveaux) {
+    const niv = niveaux && this.pick(niveaux), bon = q => !niveaux || niveaux.includes(q.niv), libres = l.filter(q => !this.vues.has(q.id));
+    let c = libres.filter(q => !niveaux || q.niv === niv);
+    if (!c.length) c = libres.filter(bon);
+    if (!c.length) { for (const q of l) if (bon(q)) this.vues.delete(q.id); c = l.filter(bon); }
     if (!c.length) c = l;
-    const vise = c.filter(q => q.vise); const q = this.pick(vise.length && this.rng() < .5 ? vise : c); this.vues.add(q.id); this.onVue(this.vues);
-    const opts = this.melanger([q.bonne, ...q.autres]);
-    return { id: q.id, q: q.q, info: q.info, opts, bon: opts.indexOf(q.bonne) };
+    const vise = c.filter(q => q.vise), q = this.pick(vise.length && this.rng() < .5 ? vise : c); this.vues.add(q.id); this.onVue(this.vues); return q;
   }
-  // Les réponses affichées à un joueur : 3 pour un enfant, 2 après un 50/50.
+  carte(q) { const opts = this.melanger([q.bonne, ...q.autres]); return { id: q.id, genre: q.genre || 'texte', fichier: q.fichier, theme: q.theme, q: q.q, info: q.info, opts, bon: opts.indexOf(q.bonne) }; }
+  // « pour » : ceux qui auront la question. Une question de génération doit convenir à chacun, et passe alors en priorité.
+  tirer(niveaux, pour, themes, courte = false) {
+    const ages = pour.map(j => this.age(j));
+    return this.neuve(this.questions.filter(q => themes.includes(q.theme) && ages.every(a => a >= q.min && a <= q.max) && (!courte || (q.q.length <= COURT.question && [q.bonne, ...q.autres].every(r => r.length <= COURT.reponse)))), niveaux);
+  }
+  // Les réponses proposées à un joueur : 3 pour un enfant, 4 sinon.
   options(j, q) {
-    const n = j.fx.moitie ? 2 : this.profil(j).choix; if (n >= 4) return [0, 1, 2, 3];
+    const n = this.profil(j).choix; if (n >= 4) return [0, 1, 2, 3];
     const graine = [...j.id + q.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
     const faux = [0, 1, 2, 3].filter(i => i !== q.bon); const r = graine % 3;
-    const garde = [...faux.slice(r), ...faux.slice(0, r)].slice(0, n - 1);
-    return [q.bon, ...garde].sort();
-  }
-  questionDe(j) { const q = this.g.qs; return q && this.repond(j) && (q.tous || q[j.profil] || q[this.g.groupes?.[j.profil]] || Object.values(q)[0]); }
-  // Même temps pour tous, celui du joueur le plus lent, pour que le compte à rebours de la télé soit vrai pour chacun.
-  // Deux exceptions voulues : la carte Chrono et « J'aime le défi ».
-  temps(j, base) {
-    const p = this.profil(j), defi = j.expert && p.choix === 4;
-    return base * (defi ? p.temps : Math.max(...this.g.joueurs.filter(x => !x.expert).map(x => this.profil(x).temps), p.temps)) * (j.fx.chrono ? 0.5 : 1) / this.vitesse;
+    return [q.bon, ...[...faux.slice(r), ...faux.slice(0, r)].slice(0, n - 1)].sort();
   }
 
-  lancerQuestion() {
-    const g = this.g, m = this.manche; g.qs = {};
-    if (m.type === 'gril') { const v = this.joueur(g.vedette) || g.joueurs[0]; g.qs[v.profil] = this.tirer(g.theme, this.profil(v).niveaux, [v]); }
-    else if (m.type === 'mise') {
-      for (const j of g.joueurs) if (j.mise === null) j.mise = this.valeurMise(j, MISES[0]);
-      // Trois questions au plus à l'écran : s'il y a quatre profils, les ados jouent avec les 10-12 ans.
-      const pr = [...new Set(g.joueurs.map(j => j.profil))]; g.groupes = Object.fromEntries(pr.map(p => [p, p === 'ado' && pr.length > 3 ? 'enfant' : p]));
-      for (const p of new Set(Object.values(g.groupes))) { const l = g.joueurs.filter(j => g.groupes[j.profil] === p); g.qs[p] = this.tirer(g.theme, l.every(j => j.expert) ? this.profil(l[0]).niveaux : PROFILS[p].niveaux, l); }
-    } else {
-      const jeune = Object.keys(PROFILS).find(p => g.joueurs.some(j => j.profil === p)); // on se cale sur le plus jeune
-      g.qs.tous = this.tirer(g.theme, DIFFICULTES[g.difficulte].niveaux[jeune], g.joueurs);
-    }
-    g.replique = this.phrase('question');
+  // ---------- question posée à tous ou à un camp ----------
+  poser(q) {
+    const g = this.g; g.q = this.carte(q); g.replique = this.phrase('question');
     // On lit la question avant de lancer le chrono. Avec la voix, c'est elle qui dit quand elle a fini (finLecture).
     // Les réponses restent cachées pendant ce temps, puis apparaissent toutes d'un coup.
-    g.masque = true; const l = Object.values(g.qs).map(q => q.q.length).reduce((a, b) => a + b, 0);
-    this.onFx('question');
-    this.phase('lecture', this.voix ? 0 : 3000 + l * 60, () => m.type === 'buzz' ? this.ouvrirRisque() : this.ouvrirReponses());
+    g.masque = true; this.onFx('question');
+    this.phase('lecture', this.voix ? 0 : 3000 + g.q.q.length * 60, () => this.ouvrirReponses());
   }
+  finLecture() { if (this.g.phase === 'lecture' && !this.g.duree && !this.g.pause) this.finir(); }
+  // Même temps pour tous, celui du joueur le plus lent, pour que le compte à rebours de la télé soit vrai pour chacun.
+  temps(l, base) { return base * Math.max(1, ...l.map(x => this.profil(x).temps)); }
   ouvrirReponses() {
-    const g = this.g; g.masque = false; g.ouverture++; const max = Math.max(5000, ...this.repondeurs.map(j => this.temps(j, this.tempsReponse)));
-    this.onFx('top'); this.phase('question', max * this.vitesse, () => this.revelation());
-  }
-  get tempsReponse() { return RYTHMES[this.g.rythme].ms; }
-  // Buzz à l'aveugle : on s'engage avant de voir les réponses.
-  ouvrirRisque() {
-    const g = this.g; if (!this.aveugles.length) return this.devoiler();
-    g.repond = null; g.ouverture++; this.cands = []; g.replique = this.phrase('risque');
-    this.onFx('mise'); this.phase('risque', TEMPS.risque, () => this.devoiler());
-  }
-  // Les réponses apparaissent, avec un instant pour les lire (et pour parier contre celui qui a pris le risque). Ensuite, celui qui a pris le risque répond, sinon le buzzer s'ouvre pour tous.
-  devoiler() {
-    const g = this.g; g.masque = false; g.ouverture++; g.replique = this.phrase('question');
-    this.phase('lecture', TEMPS.devoile, () => { const w = this.joueur(g.repond); if (w?.enLigne) this.repondre(w); else this.decompte(); });
-  }
-  repondre(w) { this.phase('reponse', this.temps(w, TEMPS.reponseBuzz) * this.vitesse, () => this.jugerBuzz(null)); }
-  decompte() {
-    const g = this.g; g.repond = null; g.risque = null; if (!this.actifs.some(j => this.peutBuzzer(j))) return this.solution();
-    this.phase('decompte', TEMPS.decompte, () => this.ouvrirBuzz(TEMPS.buzz));
+    const g = this.g; g.masque = false; g.ouverture++;
+    this.onFx('top'); this.phase('question', this.temps(this.repondeurs, RYTHMES[g.rythme].ms), () => this.revelation());
   }
   // D'abord qui a répondu quoi, ensuite la bonne réponse et les points.
-  revelation() { this.phase('revelation', TEMPS.revelation, () => this.solution()); }
-  finLecture() { if (this.g.phase === 'lecture' && !this.g.duree && !this.g.pause) this.finir(); }
-
-  // ---------- buzzer ----------
-  ouvrirBuzz(ms) {
-    const g = this.g; g.repond = null; g.ouverture++; this.cands = [];
-    this.onFx('top'); this.phase('buzz', ms, () => this.solution());
+  revelation() { this.phase('revelation', TEMPS.revelation, () => { this.compter(); this.solution(); }); }
+  compter() {
+    const g = this.g, m = this.manche.id, ok = j => !!j?.rep && j.rep.i === g.q.bon, l = this.repondeurs, v = this.joueur(g.vedette);
+    if (m === 'niveau') { if (ok(v)) this.gagner(v, g.valeur); else for (const j of l) if (j !== v && ok(j)) { this.gagner(j, POINTS.lot); j.stats.lots++; } }
+    else { for (const j of l) if (ok(j)) this.gagner(j, POINTS.duel); if (v && !l.some(ok)) this.gagner(v, POINTS.duel, false); }
   }
-  peutBuzzer(j) { return !this.g.exclus.includes(j.id) && !(this.g.phase === 'risque' && j.passe); }
-  retardBuzz(j) { return ((this.mixte && !this.estEnfant(j) ? AVANCE_ENFANT : 0) + (j.fx.gel ? 5000 : 0)) / this.vitesse; }
+
+  // ---------- image floue et blind test ----------
+  mystere(genre) {
+    const g = this.g, q = this.neuve(this.mysteres.filter(m => m.genre === genre), this.niveaux(this.plusJeune.mystere, 1, 3));
+    g.q = this.carte(q); g.masque = true; g.replique = this.phrase(genre === 'airs' ? 'air' : 'image'); this.onFx('question');
+    this.phase('lecture', this.voix ? 0 : 2500, () => { this.onFx('top'); this.indice(); });
+  }
+  // L'image devient nette petit à petit (ou l'air se joue). Le buzz arrête tout, une erreur relance pour les autres.
+  indice() {
+    const g = this.g; g.repond = null; g.ouverture++; this.cands = [];
+    if (!this.actifs.some(j => this.peutBuzzer(j))) return this.solution();
+    this.phase('indice', Math.max(8000, TEMPS.mystere - g.avance), () => { g.avance = TEMPS.mystere; this.solution(); });
+  }
+  get progres() { const g = this.g; return Math.min(1, (g.avance + (g.phase === 'indice' ? (g.duree - this.restant()) * this.vitesse : 0)) / TEMPS.mystere); }
+  peutBuzzer(j) { return !this.g.exclus.includes(j.id); }
+  retardBuzz(j) { return this.mixte && !this.estEnfant(j) && !this.g.avance ? AVANCE_ENFANT / this.vitesse : 0; }
   buzzer(j, ms) {
-    const g = this.g, phase = g.phase; if (!['buzz', 'risque'].includes(phase) || g.pause || !this.peutBuzzer(j) || this.cands.some(c => c.id === j.id)) return;
+    const g = this.g; if (g.phase !== 'indice' || g.pause || !this.peutBuzzer(j) || this.cands.some(c => c.id === j.id)) return;
     const reel = g.duree - this.restant();
     // Le téléphone mesure lui-même le temps de réaction : un wifi lent ne pénalise personne.
     const t = Math.min(reel, Math.max(reel - 1500, Number(ms) || 0));
     if (t < this.retardBuzz(j) - 50) return;
     this.cands.push({ id: j.id, t });
     if (this.buzzTimer) return;
-    clearTimeout(this.timer);
+    clearTimeout(this.timer); const avance = Math.min(TEMPS.mystere, g.avance + reel * this.vitesse);
     this.buzzTimer = setTimeout(() => {
-      this.buzzTimer = null; if (g.phase !== phase) return;
-      const c = this.cands.sort((a, b) => a.t - b.t).find(c => this.joueur(c.id)); if (!c) return phase === 'risque' ? this.devoiler() : this.solution();
-      const w = this.joueur(c.id); g.repond = w.id; w.rep = null; this.onFx('buzz', { id: w.id, son: w.buzz });
-      if (phase === 'risque') { g.risque = w.id; this.devoiler(); } else this.repondre(w);
+      this.buzzTimer = null; if (g.phase !== 'indice') return;
+      const c = this.cands.sort((a, b) => a.t - b.t).find(c => this.joueur(c.id)); g.avance = avance; if (!c) return this.solution();
+      const w = this.joueur(c.id); g.repond = w.id; w.rep = null; g.masque = false; g.ouverture++; this.onFx('buzz', { id: w.id, son: w.buzz });
+      this.phase('reponse', this.temps([w], TEMPS.reponseBuzz), () => this.jugerBuzz(null));
     }, 250);
   }
   jugerBuzz(i) {
-    const g = this.g, j = this.joueur(g.repond); clearTimeout(this.timer);
-    if (!j) return this.solution();
-    const q = this.questionDe(j), risque = g.risque === j.id; this.jugerOeil(j.id, i === q.bon);
-    if (i === q.bon) {
-      j.rep = { i, ms: 0 }; this.gagner(j, (risque ? POINTS.risque : POINTS.buzz) * this.profil(j).points * (j.fx.double ? 2 : 1)); this.piocher(j);
-      return this.solution(true);
+    const g = this.g, j = this.joueur(g.repond); clearTimeout(this.timer); if (!j) return this.indice();
+    j.rep = { i, ms: 0 };
+    if (i === g.q.bon) {
+      const t = g.avance / TEMPS.mystere; j.stats.rapide = Math.min(j.stats.rapide, g.avance);
+      this.gagner(j, this.manche.id === 'mime' ? this.enjeu(t) : POINTS.echauffement); return this.solution();
     }
-    this.bouger(j, -(risque ? POINTS.erreurRisque : POINTS.erreurBuzz)); j.rep = { i, ms: 0 };
-    if (risque && j.main.length) { const c = this.pick(j.main); j.main = j.main.filter(x => x !== c); j.perdue = c.k; }
     g.exclus.push(j.id);
     if (g.mode === 'equipes') for (const a of g.joueurs) if (a.equipe === j.equipe && a !== j) g.exclus.push(a.id);
-    g.replique = this.phrase('faux', j.nom); this.onFx('faux', { id: j.id });
-    this.decompte();
+    g.replique = this.phrase('faux', j.nom); this.onFx('faux', { id: j.id }); this.indice();
+  }
+  // 3 points au premier tiers du temps, 2 au deuxième, 1 au dernier.
+  enjeu(t) { return t < 1 / 3 ? 3 : t < 2 / 3 ? 2 : 1; }
+
+  // ---------- duel de générations ----------
+  duel() {
+    const g = this.g, camp = this.campPose, l = this.duels.filter(q => q.camp === camp);
+    if (this.seul) return this.poser(this.neuve(l));
+    const ids = g.camps[camp], la = ids.filter(id => this.joueur(id)?.enLigne), v = this.joueur((la.length ? la : ids)[Math.floor(g.num / 2) % (la.length || ids.length)]);
+    if (!v) return this.poser(this.neuve(l));
+    g.vedette = v.id; const vues = new Set(this.vues); this.duelChoix = [];
+    // Les questions proposées mais pas choisies pourront revenir.
+    while (this.duelChoix.length < 3) { const q = this.neuve(l.filter(q => !this.duelChoix.includes(q))); this.duelChoix.push(q); }
+    for (const q of this.duelChoix) if (!vues.has(q.id)) this.vues.delete(q.id);
+    g.choix = this.duelChoix.map(q => q.q); g.replique = this.phrase('duel', v.nom); this.onFx('choix');
+    this.phase('choixq', 0, () => { const q = this.duelChoix[g.valeur - 1] || this.pick(this.duelChoix); this.vues.add(q.id); this.onVue(this.vues); this.poser(q); });
+  }
+
+  // ---------- mime ou dessin ----------
+  // Des mots plus corsés pour les adultes, sauf quand un enfant doit les deviner.
+  nouveauMot(v) {
+    const enfants = this.g.joueurs.some(j => this.estEnfant(j)), n = this.estEnfant(v) ? [1] : enfants || v.profil === 'ado' ? [1, 2, 2] : [2, 3];
+    this.g.mot = this.neuve(this.mots, this.niveaux(n, 1, 3)).mot;
+  }
+  deviner() { const g = this.g; g.replique = this.phrase('devine'); this.onFx('top'); this.phase('devine', TEMPS.mot, () => this.solution()); }
+  // Ceux qui peuvent trouver : tout le monde, ou son équipe quand on joue en équipes.
+  get devins() {
+    const g = this.g, v = this.joueur(g.vedette), l = g.joueurs.filter(j => j !== v), e = l.filter(j => j.equipe === v?.equipe);
+    return g.mode === 'equipes' && e.length ? e : l;
+  }
+  trait({ n, c, p }) {
+    const g = this.g; if (g.facon !== 'dessin' || !Array.isArray(p) || !p.length || p.length > 400) return;
+    const pts = p.map(x => Math.min(1000, Math.max(0, Math.round(Number(x) || 0)))); if (pts.length % 2) pts.pop();
+    if (g.traits.reduce((s, t) => s + t.p.length, 0) > 20000) return;
+    let t = g.traits.at(-1); if (!t || t.n !== n) g.traits.push(t = { n, c: CRAYONS.includes(c) ? c : CRAYONS[0], p: [] });
+    t.p.push(...pts); this.onFx('trait');
+  }
+
+  // ---------- finale ----------
+  sprint() { const g = this.g; g.serie = { bon: 0, total: 0 }; this.onFx('top'); this.sprintSuite(false); this.phase('sprint', TEMPS.finale, () => { clearTimeout(this.eclair); g.flash = null; this.solution(); }); }
+  sprintSuite(prevenir = true) {
+    const g = this.g, v = this.joueur(g.vedette); if (!v) return; g.flash = null; g.ouverture++; v.rep = null;
+    g.q = this.carte(this.tirer(this.niveaux(this.profil(v).finale), [v], g.themes, true)); if (prevenir) this.change();
+  }
+  sprintReponse(j, i) {
+    const g = this.g, ok = i === g.q.bon; j.rep = { i, ms: 0 }; g.serie.total++; if (ok) { g.serie.bon++; this.gagner(j, POINTS.finale); }
+    j.stats.serie = Math.max(j.stats.serie, g.serie.bon); g.flash = ok ? 'juste' : 'faux'; this.onFx(ok ? 'juste' : 'rouge'); this.change();
+    // Un instant pour voir la bonne réponse, puis on enchaîne.
+    clearTimeout(this.eclair); this.eclair = setTimeout(() => { if (g.phase === 'sprint') this.sprintSuite(); }, (ok ? TEMPS.eclair / 2 : TEMPS.eclair) / this.vitesse);
   }
 
   // ---------- points ----------
-  gagner(j, pts) { pts = Math.round(pts / 5) * 5; j.score += pts; j.gain += pts; j.bonnes++; j.stats.bonnes++; }
-  // Points gagnés ou perdus en dehors des bonnes réponses. Un score ne descend jamais sous zéro.
-  bouger(j, pts) { pts = Math.max(-j.score, pts); j.score += pts; j.gain += pts; return pts; }
-  valeurMise(j, m) { return m === 'tapis' ? Math.max(100, j.score) : Math.min(m, Math.max(100, j.score)); }
-  piocher(j, force) {
-    if (j.main.length >= MAIN_MAX) return;
-    const multi = this.g.joueurs.length > 1;
-    const l = Object.entries(CARTES).filter(([, c]) => multi || c.type === 'joker' || c.solo);
-    let r = this.rng() * l.reduce((s, [, c]) => s + c.poids, 0);
-    const k = force || (l.find(([, c]) => (r -= c.poids) < 0) || l[0])[0];
-    j.main.push({ u: this.g.seq++, k }); j.nouvelle = k;
-  }
-  solution(dejaJuge = false) {
-    const g = this.g, m = this.manche; g.repond = null;
-    if (m.type !== 'buzz') {
-      const bons = [];
-      for (const j of this.repondeurs) {
-        const q = this.questionDe(j), ok = j.rep && j.rep.i === q.bon, p = this.profil(j), x = (j.fx.double ? 2 : 1) * p.points;
-        if (m.type === 'mise') {
-          if (ok) this.gagner(j, j.mise * x);
-          else { const v = Math.min(j.score, j.mise); j.score -= v; j.gain -= v; }
-        } else if (m.type === 'gril') {
-          this.jugerOeil(j.id, ok);
-          if (ok) this.gagner(j, POINTS.gril * x);
-          else for (const a of g.joueurs) if (g.votes[a.id] === g.theme) { a.score += POINTS.piege; a.gain += POINTS.piege; }
-        } else if (ok) this.gagner(j, (POINTS.base + POINTS.vitesse * Math.max(0, 1 - j.rep.ms / this.temps(j, this.tempsReponse))) * m.coef * x);
-        if (ok) { bons.push(j); j.stats.rapide = Math.min(j.stats.rapide, j.rep.ms); if (j.bonnes % 2 === 0) this.piocher(j); }
-      }
-    }
+  gagner(j, pts, bonne = true) { j.score += pts; j.gain += pts; if (bonne) j.stats.bonnes++; }
+  solution() {
+    const g = this.g; g.repond = null; g.masque = false;
     const gagnants = g.joueurs.filter(j => j.gain > 0).map(j => j.id);
-    g.resultat = { gagnants }; g.replique = this.phrase(gagnants.length ? 'bien' : 'rate');
-    this.onFx(gagnants.length ? 'bien' : 'rate', { gagnants });
+    g.replique = this.phrase(gagnants.length ? 'bien' : 'rate'); this.onFx(gagnants.length ? 'bien' : 'rate', { gagnants });
     this.phase('solution', 0, () => this.suivante());
   }
   suivante() {
-    const g = this.g; g.num++;
-    if (g.num < this.nbQuestions) return this.preparer();
-    g.qs = null; g.eclairs = []; for (const j of g.joueurs) this.nettoyer(j);
-    if (g.manche >= g.programme.length - 1) { g.replique = this.phrase('fin'); this.ouvrirVannes(); g.gage = g.cible ? this.pick(GAGES) : ''; this.onFx('fin'); return this.phase('fin', 0); }
+    const g = this.g; g.num++; if (this.encore()) return this.tour();
+    this.nettoyer(); g.vedette = null;
+    if (g.manche >= MANCHES.length - 1) { g.replique = this.phrase('fin'); this.ouvrirVannes(); g.gage = g.cible ? this.pick(GAGES) : ''; this.onFx('fin'); return this.phase('fin', 0); }
     this.ouvrirVannes(); g.replique = g.cible ? this.phrase('dernier', this.joueur(g.cible).nom) : this.phrase('scores'); this.onFx('scores');
     this.phase('scores', 0, () => { g.manche++; this.introManche(); });
   }
@@ -351,133 +363,80 @@ export class Jeu {
 
   // Si tout le monde a fini, inutile d'attendre le chrono.
   verifier() {
-    const g = this.g, a = this.actifs; if (!a.length || g.pause) return;
-    if (g.phase === 'cartes' && !this.attendus().length) this.finir();
-    else if (['mise', 'theme'].includes(g.phase) && !this.attendus().length) this.finir();
-    else if (['question', 'risque'].includes(g.phase) && !this.attendus().length && !this.buzzTimer) this.finir();
+    const g = this.g; if (!this.actifs.length || g.pause) return;
+    if (g.phase === 'question' && !this.attendus().length) this.finir();
     else if (g.phase === 'reponse' && !this.joueur(g.repond)?.enLigne) this.finir();
   }
-  peutContrer(j) { return !!j && j.enLigne && j.main.some(c => CARTES[c.k].type === 'defense'); }
 
   // ---------- actions venues des téléphones ----------
   action(id, m) {
     const g = this.g, j = this.joueur(id); if (!j || !m) return;
-    const chef = this.chef === j;
+    const chef = this.chef === j, vedette = g.vedette === id;
     if (m.a === 'pause' && chef) return this.pause();
     if (m.a === 'demarrer' && chef) return g.phase === 'lobby' ? this.demarrer() : g.phase === 'fin' ? this.salon() : null;
     if (m.a === 'equipe' && g.phase === 'lobby') { j.equipe = m.v ? 1 : 0; return this.change(); }
     if (g.pause) return;
     // La phase voyage avec l'appui : un double appui ne saute pas deux étapes.
     if (m.a === 'suivant' && chef) return m.p === g.phase && m.k === this.cle ? this.avancer() : null;
-    if (m.a === 'subir' && g.phase === 'cartes') { for (const a of g.attaques) if (a.n === m.n && a.vers === id) a.subie = true; this.change(); return this.verifier(); }
     if (m.a === 'vanne') return this.vanner(j, m);
     if (m.a === 'tomate') return this.tomate(j);
-    if (m.a === 'pret' && g.phase === 'cartes') { j.pret = true; this.change(); return this.verifier(); }
-    if (m.a === 'theme' && g.phase === 'theme' && g.options.includes(m.v) && this.electeurs.includes(j) && !g.votes[id]) { g.votes[id] = m.v; this.onFx('valide', { id }); this.change(); return this.verifier(); }
-    if (m.a === 'carte' && g.phase === 'cartes') return this.jouerCarte(j, m);
-    if (m.a === 'contre' && g.phase === 'cartes') return this.contrer(j, m);
-    if (m.a === 'mise' && g.phase === 'mise' && j.mise === null && MISES.includes(m.v)) {
-      j.mise = this.valeurMise(j, m.v); if (m.v === 'tapis') j.stats.tapis++; this.onFx('jeton'); this.change(); return this.verifier();
+    if (m.a === 'niveau' && g.phase === 'niveau' && vedette && [1, 2, 3].includes(m.v)) { g.valeur = m.v; this.onFx('jeton'); return this.finir(); }
+    if (m.a === 'choixq' && g.phase === 'choixq' && vedette && [1, 2, 3].includes(m.v)) { g.valeur = m.v; this.onFx('jeton'); return this.finir(); }
+    if (m.a === 'autre' && g.phase === 'mot' && vedette && !g.change) { g.change = true; this.nouveauMot(j); return this.change(); }
+    if (m.a === 'facon' && g.phase === 'mot' && vedette && FACONS[m.v]) { g.facon = m.v; return this.finir(); }
+    if (g.phase === 'devine' && vedette) {
+      if (m.a === 'trait') return this.trait(m);
+      if (m.a === 'gomme') { g.traits = []; return this.onFx('trait'); }
+      const t = m.a === 'trouve' && this.devins.find(x => x.id === m.v);
+      if (t) { const pts = this.enjeu(1 - this.restant() / g.duree); g.trouve = t.id; this.gagner(t, pts); this.gagner(j, pts, false); t.stats.devin++; j.stats.artiste++; return this.finir(); }
+      return;
     }
-    if (m.a === 'passe' && g.phase === 'risque' && !this.cands.some(c => c.id === id)) { j.passe = true; this.change(); return this.verifier(); }
-    if (m.a === 'eclair') return this.jouerEclair(j, m.u);
+    if (m.a === 'go' && g.phase === 'pret' && vedette) return this.finir();
     if (m.a === 'buzz') return m.o === g.ouverture ? this.buzzer(j, m.ms) : null;
     if (m.a === 'rep') {
-      const q = this.questionDe(j); if (!q || !this.options(j, q).includes(m.i)) return;
+      if (!g.q || g.masque || m.o !== g.ouverture || !this.options(j, g.q).includes(m.i)) return;
       if (g.phase === 'reponse' && g.repond === id) return this.jugerBuzz(m.i);
-      if (g.phase !== 'question' || j.rep || m.o !== g.ouverture) return;
-      const reel = g.duree - this.restant(), ms = Math.min(reel, Math.max(reel - 1500, Number(m.ms) || 0));
-      if (ms > this.temps(j, this.tempsReponse) + 300 || ms < (j.fx.gel ? 4900 / this.vitesse : 0)) return;
-      j.rep = { i: m.i, ms }; this.onFx('valide', { id }); this.change(); return this.verifier();
+      if (g.phase === 'sprint' && vedette && !j.rep) return this.sprintReponse(j, m.i);
+      if (g.phase !== 'question' || j.rep || !this.repond(j)) return;
+      j.rep = { i: m.i, ms: 0 }; this.onFx('valide', { id }); this.change(); return this.verifier();
     }
-  }
-  jouerCarte(j, m) {
-    const g = this.g, c = this.jouables(j).find(c => c.u === m.u); if (!c || j.joue) return;
-    const def = CARTES[c.k];
-    if (def.type === 'attaque') {
-      const v = this.adversaires(j).find(a => a.id === m.vers); if (!v) return;
-      g.attaques.push({ n: g.seq++, k: c.k, de: j.id, vers: v.id, etat: 'attente', rebonds: 0 }); j.stats.attaques++;
-      this.onFx('attaque', { id: v.id, de: j.id, k: c.k });
-    } else {
-      if (c.k === 'theme') { if (!g.choixThemes.includes(m.theme)) return; g.theme = m.theme; }
-      else j.fx[c.k] = 1;
-      this.onFx('joker', { id: j.id, k: c.k });
-    }
-    j.main = j.main.filter(x => x !== c); j.joue = true; j.pret = true; this.change(); this.verifier();
-  }
-  contrer(j, m) {
-    const g = this.g, a = g.attaques.find(a => a.n === m.n && a.vers === j.id && a.etat === 'attente');
-    const c = j.main.find(c => c.u === m.u && CARTES[c.k].type === 'defense'); if (!a || !c) return;
-    j.main = j.main.filter(x => x !== c);
-    if (c.k === 'bouclier') { a.etat = 'bloquee'; this.onFx('bouclier', { id: j.id }); }
-    else { [a.de, a.vers] = [a.vers, a.de]; a.rebonds++; this.onFx('miroir', { id: a.vers }); a.subie = false; }
-    this.change(); this.verifier();
-  }
-
-  // ---------- cartes éclair ----------
-  allies(a, b) { return a === b || (this.g.mode === 'equipes' && a.equipe === b.equipe); }
-  // Sur qui la carte agirait maintenant. Rien si ce n'est pas le bon moment.
-  viseEclair(j, k) {
-    const g = this.g, l = g.joueurs, premier = (c, f) => c.sort((a, b) => f(b) - f(a) || b.score - a.score)[0];
-    if (k === 'copieur') { if (g.phase !== 'question' || j.rep || !this.repond(j)) return; const q = this.questionDe(j), o = this.options(j, q); return premier(l.filter(a => a !== j && a.rep && this.questionDe(a) === q && o.includes(a.rep.i)), a => a.score); }
-    if (k === 'oeil') { const gril = this.manche.type === 'gril' && ['lecture', 'question'].includes(g.phase), id = gril ? g.vedette : ['lecture', 'reponse'].includes(g.phase) ? g.repond : null, c = this.joueur(id); return c && !this.allies(j, c) ? c : undefined; }
-    if (k === 'racket') return g.phase === 'solution' ? premier(l.filter(a => !this.allies(j, a) && a.gain >= 10), a => a.gain) : undefined;
-    if (k === 'assurance') return g.phase === 'solution' && j.gain < 0 ? j : undefined;
-  }
-  // Une seule carte éclair par question et par joueur.
-  eclairs(j) { return j.eclair || this.g.pause ? [] : j.main.filter(c => CARTES[c.k].type === 'eclair' && this.viseEclair(j, c.k)); }
-  jouerEclair(j, u) {
-    const g = this.g, c = this.eclairs(j).find(c => c.u === u); if (!c) return; const v = this.viseEclair(j, c.k), e = { n: g.seq++, k: c.k, de: j.id, vers: v.id, pts: 0 };
-    if (c.k === 'copieur') j.copie = { nom: v.nom, i: v.rep.i };
-    if (c.k === 'oeil') j.oeil = v.id;
-    if (c.k === 'racket') { e.pts = Math.floor(v.gain / 10) * 5; this.bouger(v, -e.pts); this.bouger(j, e.pts); j.stats.attaques++; v.stats.subies++; }
-    if (c.k === 'assurance') { e.pts = -j.gain; this.bouger(j, e.pts); }
-    j.main = j.main.filter(x => x !== c); j.eclair = true; g.eclairs.push(e); this.onFx('eclair', { ...e, id: j.id }); this.change();
-  }
-  jugerOeil(id, reussi) {
-    for (const j of this.g.joueurs) if (j.oeil === id) { j.oeil = null; const e = this.g.eclairs.find(e => e.k === 'oeil' && e.de === j.id); const p = this.bouger(j, reussi ? -POINTS.erreurOeil : POINTS.oeil); if (e) Object.assign(e, { pts: p, juge: true }); }
   }
 
   // ---------- classements ----------
-  scoresEquipes() { return [0, 1].map(e => { const l = this.g.joueurs.filter(j => j.equipe === e); return l.length ? Math.round(l.reduce((s, j) => s + j.score, 0) / l.length) : 0; }); }
+  scoresEquipes() { return [0, 1].map(e => { const l = this.g.joueurs.filter(j => j.equipe === e); return l.length ? Math.round(l.reduce((s, j) => s + j.score, 0) / l.length * 10) / 10 : 0; }); }
   rang(j) { return 1 + this.g.joueurs.filter(a => a.score > j.score).length; }
   prix() {
     const l = this.g.joueurs, r = []; if (l.length < 2) return r;
     const max = (f, titre) => { const b = [...l].sort((a, b) => f(b) - f(a))[0]; if (f(b) > 0) r.push({ titre, id: b.id }); };
-    max(j => j.stats.rapide < 99999 ? 1e6 - j.stats.rapide : 0, 'Réflexes de félin');
-    max(j => j.stats.attaques, 'Le plus fourbe'); max(j => j.stats.subies, 'Souffre-douleur officiel'); max(j => j.stats.tapis, 'Tête brûlée');
-    return r;
+    max(j => j.stats.rapide < 99999 ? 1e6 - j.stats.rapide : 0, 'Réflexes de félin'); max(j => j.stats.artiste, 'Artiste de la soirée'); max(j => j.stats.devin, 'Lit dans les pensées');
+    max(j => j.stats.serie, 'Roi de la minute'); max(j => j.stats.lots, 'Charognard officiel'); return r.slice(0, 4);
   }
 
-  // Ce qu'un téléphone a le droit de savoir. La bonne réponse n'y figure qu'après la solution.
+  // Ce qu'un téléphone a le droit de savoir. La bonne réponse n'y figure qu'après la solution, et le mot à deviner seulement chez celui qui le joue.
   vue(id) {
     const g = this.g, j = this.joueur(id); if (!j) return null;
-    const m = this.manche, montrer = ['question', 'reponse', 'solution', 'lecture', 'decompte', 'buzz', 'revelation'].includes(g.phase), q = montrer && !g.masque ? this.questionDe(j) : null;
-    const base = m.type === 'buzz' ? TEMPS.reponseBuzz : this.tempsReponse;
-    // Le téléphone ne reçoit que les lettres possibles : les textes se lisent sur l'écran.
-    const opts = q ? this.options(j, q) : null;
+    const m = this.manche, vedette = g.vedette === id, montrer = ['question', 'reponse', 'revelation', 'solution', 'sprint'].includes(g.phase) && !g.masque, q = montrer ? g.q : null;
     return {
-      n: g.n, phase: g.phase, pause: g.pause, reste: this.restant(), duree: g.duree, ouverture: g.ouverture, manche: g.phase === 'lobby' ? null : { nom: m.nom, type: m.type, regle: m.regle },
-      vedette: g.vedette, options: g.phase === 'theme' && this.electeurs.includes(j) ? g.options : null, vote: g.votes[id] || null, passif: !this.repond(j),
-      mode: g.mode, theme: g.theme, choixThemes: g.choixThemes, repond: g.repond, chef: this.chef === j, bloque: g.phase === 'lobby' ? this.peutDemarrer() : '',
-      moi: { id, nom: j.nom, avatar: j.avatar, profil: j.profil, equipe: j.equipe, score: j.score, main: j.main, jouables: g.phase === 'cartes' && !j.joue ? this.jouables(j).map(c => c.u) : [], fx: j.fx, pret: j.pret, joue: !!j.joue, mise: j.mise, gain: j.gain, nouvelle: j.nouvelle, perdue: j.perdue, passe: !!j.passe, copie: j.copie ?? null, eclairs: this.eclairs(j).map(c => c.u), rep: j.rep && j.rep.i, rang: this.rang(j), exclu: g.exclus.includes(id) },
+      n: g.n, phase: g.phase, pause: g.pause, reste: this.restant(), duree: g.duree, ouverture: g.ouverture, manche: g.phase === 'lobby' ? null : { id: m.id, nom: m.nom },
+      vedette: g.vedette, passif: !this.repond(j), mode: g.mode, theme: g.theme, repond: g.repond, chef: this.chef === j, bloque: g.phase === 'lobby' ? this.peutDemarrer() : '',
+      moi: { id, nom: j.nom, avatar: j.avatar, profil: j.profil, equipe: j.equipe, score: j.score, gain: j.gain, rep: j.rep && j.rep.i, rang: this.rang(j), exclu: g.exclus.includes(id), camp: m.id === 'duel' && !this.seul ? (g.camps.jeunes.includes(id) ? 'jeunes' : 'anciens') : null },
       joueurs: g.joueurs.map(a => ({ id: a.id, nom: a.nom, avatar: a.avatar, equipe: a.equipe, score: a.score, enLigne: a.enLigne })),
       vanne: ['scores', 'fin'].includes(g.phase) && g.cible ? { cible: g.cible, moi: g.cible === id, choix: (j.choixVannes || []).map(t => t.replaceAll('{nom}', this.joueur(g.cible)?.nom || '')), reste: VANNES_PAR_PAUSE - j.nbVannes, tomates: TOMATES_PAR_PAUSE - j.nbTomates, gage: g.phase === 'fin' ? g.gage : '' } : null,
-      cibles: this.adversaires(j).map(a => a.id),
-      attaques: g.attaques.filter(a => a.vers === id).map(a => ({ n: a.n, k: a.k, de: a.de, etat: a.etat, subie: !!a.subie })),
       cle: this.cle, suivant: this.chef === j && this.peutAvancer(), attendus: this.attendus().map(a => a.id),
-      mises: g.phase === 'mise' ? MISES.map(v => ({ v, pts: this.valeurMise(j, v) })).filter((m, i, l) => l.findIndex(x => x.pts === m.pts) === i || m.v === 'tapis').filter((m, i, l) => m.v === 'tapis' || m.pts !== l[l.length - 1].pts) : null,
-      q: q ? { opts, temps: this.temps(j, base), bon: g.phase === 'solution' ? q.bon : null, niveau: Object.keys(g.qs).length > 1 ? this.profil(j).nom : '' } : null,
-      gel: j.fx.gel ? 5000 / this.vitesse : 0, masque: g.masque, risque: g.risque, retard: ['buzz', 'risque'].includes(g.phase) ? this.retardBuzz(j) : 0,
+      choix: g.phase === 'choixq' && vedette ? g.choix : null, mot: ['mot', 'devine'].includes(g.phase) && vedette ? g.mot : null, change: g.change, facon: g.facon, devins: g.phase === 'devine' && vedette ? this.devins.map(a => a.id) : null,
+      serie: g.serie, flash: g.flash,
+      // Le téléphone ne reçoit que les lettres possibles : les textes se lisent sur l'écran.
+      q: q ? { opts: this.options(j, q), temps: g.duree, bon: g.phase === 'solution' || (g.phase === 'sprint' && g.flash) ? q.bon : null } : null,
+      retard: g.phase === 'indice' ? this.retardBuzz(j) : 0,
     };
   }
 
   // ---------- reprise après un rechargement de page ----------
-  exporter() { return JSON.stringify(this.g); }
+  exporter() { return JSON.stringify({ ...this.g, passe: this.ecoule / this.vitesse, depuis: 0 }); }
   reprendre(json) {
-    Object.assign(this.g, JSON.parse(json)); for (const j of this.g.joueurs) j.enLigne = false;
+    const s = JSON.parse(json); if (!s.camps) return; // partie enregistrée par une ancienne version du jeu
+    Object.assign(this.g, s); for (const j of this.g.joueurs) j.enLigne = false;
     this.g.pause = false; this.g.replique = 'Me revoilà ! On reprend où on en était.'; this.g.cible = null; this.g.vannes = [];
-    if (['lobby', 'fin'].includes(this.g.phase)) this.phase('lobby', 0);
-    else { this.g.ordre = this.g.ordre || []; this.phase('scores', 0, () => this.preparer()); }
+    if (['lobby', 'fin'].includes(this.g.phase)) this.phase('lobby', 0); else this.phase('scores', 0, () => this.tour());
   }
 }

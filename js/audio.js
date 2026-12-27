@@ -46,8 +46,7 @@ const accord = (l, t, d, v = .1) => l.forEach(f => note(f, t, d, { type: 'sawtoo
 const SONS = {
   arrivee: () => [523, 659, 784].forEach((f, i) => note(f, i * .07, .15, { type: 'triangle', v: .3 })),
   intro: () => { [[294, 0], [349, .12], [392, .24], [440, .36]].forEach(([f, t]) => accord([f, f * 1.5], t, .14)); accord([294, 440, 587, 698], .52, .9, .12); bruit(.52, .7, { v: .25, f: 5000 }); },
-  cartes: () => { for (let i = 0; i < 6; i++) bruit(i * .05, .04, { v: .2, f: 2500, type: 'bandpass' }); note(587, .32, .25, { type: 'triangle', v: .25 }); },
-  mise: () => [880, 988, 1175].forEach((f, i) => note(f, i * .09, .2, { type: 'triangle', v: .2 })),
+  choix: () => [880, 988, 1175].forEach((f, i) => note(f, i * .09, .2, { type: 'triangle', v: .2 })),
   jeton: () => { note(1400, 0, .06, { type: 'triangle', v: .25 }); note(1900, .06, .12, { type: 'triangle', v: .2 }); },
   question: () => { note(196, 0, .3, { type: 'triangle', v: .35 }); note(294, .15, .4, { type: 'triangle', v: .3 }); },
   top: () => { note(880, 0, .12, { type: 'square', v: .12 }); note(1175, .1, .25, { type: 'square', v: .12 }); },
@@ -55,12 +54,9 @@ const SONS = {
   valide: () => note(700, 0, .08, { type: 'triangle', v: .25, vers: 1000 }),
   bien: () => { [523, 659, 784, 1047].forEach((f, i) => accord([f, f * 1.25], i * .09, i === 3 ? .7 : .12, .1)); bruit(.27, .9, { v: .08, f: 3000 }); },
   rate: () => { [392, 370, 349].forEach((f, i) => note(f, i * .22, .2, { type: 'sawtooth', v: .2, filtre: 1600 })); note(330, .66, .8, { type: 'sawtooth', v: .22, vers: 240, filtre: 1500 }); },
-  eclair: () => { note(500, 0, .12, { type: 'square', v: .18, vers: 1500 }); note(1800, .1, .25, { type: 'triangle', v: .3, vers: 900 }); },
   faux: () => { note(150, 0, .5, { type: 'sawtooth', v: .3, vers: 110 }); note(158, 0, .5, { type: 'square', v: .2, vers: 112 }); },
-  attaque: () => { bruit(0, .35, { f: 800, vers: 4000, type: 'bandpass', v: .5 }); note(300, .25, .3, { type: 'sawtooth', v: .25, vers: 70 }); },
-  joker: () => [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .05, .2, { type: 'sine', v: .2 })),
-  bouclier: () => { note(220, 0, .6, { type: 'triangle', v: .4 }); note(1320, 0, .5, { type: 'sine', v: .2 }); },
-  miroir: () => { note(500, 0, .2, { type: 'sine', v: .3, vers: 2000 }); note(2000, .2, .3, { type: 'sine', v: .3, vers: 400 }); },
+  juste: () => [784, 1175].forEach((f, i) => note(f, i * .07, .16, { type: 'triangle', v: .3 })),
+  rouge: () => note(185, 0, .28, { type: 'sawtooth', v: .22, vers: 130, filtre: 1200 }),
   tomate: () => { bruit(0, .18, { f: 700, vers: 250, type: 'lowpass', v: .9 }); note(170, .02, .18, { type: 'sine', v: .5, vers: 60 }); },
   vanne: () => { [330, 330, 262].forEach((f, i) => note(f, i * .13, .12, { type: 'square', v: .15 })); bruit(.4, .35, { v: .3, f: 6000 }); },
   scores: () => { for (let i = 0; i < 24; i++) bruit(i * .045, .05, { v: .06 + i * .008, f: 200, type: 'lowpass' }); accord([392, 494, 587], 1.1, .8, .12); },
@@ -101,6 +97,17 @@ export function publicFait(quoi, t = 0, v = 1) {
   if (!ctx || ctx.state !== 'running') return; chargerPublic();
   let l = PUBLIC[quoi].filter(n => pistes[n]); if (l.length > 1) l = l.filter(n => n !== dernier[quoi]); if (!l.length) return;
   const n = dernier[quoi] = l[Math.floor(Math.random() * l.length)], s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = pistes[n]; g.gain.value = v; s.connect(g).connect(salle); s.start(ctx.currentTime + t);
+}
+
+// Les airs du blind test : partitions du domaine public, jouées par des instruments enregistrés. Voir sons/airs/SOURCES.md.
+let lecture = null;
+export function airStop() { if (!lecture) return; const { s, g } = lecture; lecture = null; if (!s) return; g.gain.setTargetAtTime(0, ctx.currentTime, .06); s.stop(ctx.currentTime + .4); }
+export function air(nom, depart = 0) {
+  if (lecture?.nom === nom || !ctx) return; airStop(); const moi = lecture = { nom }, t0 = ctx.currentTime;
+  fetch(`sons/airs/${nom}.mp3`).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => ctx.decodeAudioData(b)).then(b => {
+    if (lecture !== moi) return; const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.loop = true; g.gain.value = .9; s.connect(g).connect(salle);
+    s.start(0, (depart + ctx.currentTime - t0) % b.duration); Object.assign(moi, { s, g });
+  }).catch(() => { /* sans cet air, on peut passer à la suite */ });
 }
 
 // La musique et le public baissent quand le présentateur parle.

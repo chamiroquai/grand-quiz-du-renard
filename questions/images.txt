@@ -1,0 +1,52 @@
+# Échauffement, photos floutées : niveau|fichier dans images/mystere (sans .jpg)|bonne réponse|fausse|fausse|fausse|anecdote
+1|girafe|Une girafe|Un chameau|Un lama|Une autruche|La langue d'une girafe mesure près de 50 centimètres.
+1|elephant|Un éléphant|Un rhinocéros|Un hippopotame|Un mammouth|
+1|zebre|Un zèbre|Un cheval|Un âne|Un okapi|Chaque zèbre a ses propres rayures, comme nos empreintes digitales.
+1|flamant|Un flamant rose|Une cigogne|Un héron|Une autruche|Il doit sa couleur à ce qu'il mange.
+1|ecureuil|Un écureuil|Un hamster|Une marmotte|Une belette|
+1|ananas|Un ananas|Une pomme de pin|Un cactus|Une noix de coco|
+1|eiffel|La tour Eiffel|La tour Montparnasse|La tour de Pise|La tour de Tokyo|Elle a été construite pour l'Exposition universelle de 1889.
+1|montgolfiere|Une montgolfière|Un parachute|Une ampoule|Un ballon de foot|
+1|phare|Un phare|Un moulin|Une fusée|Une cheminée|
+1|tournesol|Un tournesol|Une marguerite|Un soleil couchant|Un pissenlit|
+1|manchot|Un manchot|Un pélican|Une mouette|Un phoque|Le pingouin, lui, vit dans le nord et sait voler.
+1|tortue|Une tortue|Une raie|Un crabe|Un dauphin|
+1|perroquet|Un perroquet|Un coq|Un toucan|Un aigle|
+1|koala|Un koala|Un ourson|Un paresseux|Un panda|Le koala n'est pas un ours : c'est un marsupial.
+1|herisson|Un hérisson|Un porc-épic|Une taupe|Un oursin|
+1|citrouille|Une citrouille|Une orange|Un ballon de basket|Une tomate|
+1|pasteque|Une pastèque|Un melon|Un concombre|Une courgette|
+1|cactus|Un cactus|Un concombre|Un sapin|Un bambou|
+1|tracteur|Un tracteur|Un camion de pompiers|Un quad|Une grue|
+1|coccinelle|Une coccinelle|Une abeille|Une fraise|Une araignée|
+1|renard|Un renard|Un chat|Un loup|Un écureuil|Enfin quelqu'un de beau dans ce jeu.
+1|croissant|Un croissant|Une brioche|Un homard|Une banane|
+2|paon|Un paon|Un faisan|Un papillon|Un dindon|C'est le mâle qui fait la roue.
+2|cameleon|Un caméléon|Un iguane|Une grenouille|Un gecko|
+2|meduse|Une méduse|Une pieuvre|Un parapluie|Un champignon|
+2|poulpe|Une pieuvre|Une étoile de mer|Un calamar|Un homard|La pieuvre a trois cœurs.
+2|dromadaire|Un dromadaire|Un cheval|Un lama|Une antilope|Une seule bosse : dromadaire. Deux bosses : chameau.
+2|sushi|Un sushi|Une crevette|Une langue de chat|Un bonbon|
+2|macaron|Des macarons|Des savons|Des hamburgers|Des boutons|
+2|moulin|Un moulin à vent|Un phare|Une église|Un avion à hélice|
+2|granderoue|Une grande roue|Une roue de vélo|Une horloge|Une toile d'araignée|
+2|echecs|Un jeu d'échecs|Un jeu de dames|Un carrelage de cuisine|Une tablette de chocolat|
+2|accordeon|Un accordéon|Un piano|Un radiateur|Une machine à écrire|
+2|machine|Une machine à écrire|Un piano|Une caisse enregistreuse|Une machine à coudre|
+2|liberte|La statue de la Liberté|La statue du Christ à Rio|La Vénus de Milo|La colonne Vendôme|Elle a été offerte par la France aux États-Unis.
+2|bigben|Big Ben|La cathédrale de Strasbourg|La tour Eiffel|Notre-Dame de Paris|Big Ben est en fait le surnom de la grosse cloche.
+2|pise|La tour de Pise|Le Colisée|Un phare|La tour de Londres|
+2|arc|L'Arc de triomphe|Le Panthéon|La porte de Brandebourg|Le château de Versailles|
+2|colisee|Le Colisée|Les arènes de Nîmes|Le Stade de France|Le Parthénon|
+2|pyramides|Les pyramides d'Égypte|Des tentes de camping|Les Alpes|La pyramide du Louvre|
+2|stmichel|Le Mont-Saint-Michel|Le château de Chambord|La cité de Carcassonne|Le château d'If|
+2|lavande|Un champ de lavande|Un vignoble|Un champ de tulipes|Un champ de betteraves|
+3|artichaut|Des artichauts|Des choux de Bruxelles|Des figues|Des aubergines|Ce qu'on mange est une fleur pas encore ouverte.
+3|grenade|Une grenade|Une framboise|Un fruit de la passion|Une betterave|
+3|gramophone|Un gramophone|Une trompette|Une lampe|Un cor de chasse|
+3|tajmahal|Le Taj Mahal|La Mosquée bleue|Le Sacré-Cœur|Le Capitole|Un empereur l'a fait construire en Inde pour son épouse disparue.
+3|sydney|L'opéra de Sydney|Le port de Marseille|Le port de San Francisco|La baie de Rio|
+3|goldengate|Le Golden Gate|Le pont de Brooklyn|Le viaduc de Millau|Le pont de Normandie|
+3|machupicchu|Le Machu Picchu|La Grande Muraille de Chine|Les ruines de Pompéi|Le puy de Dôme|
+3|stonehenge|Stonehenge|Les alignements de Carnac|L'île de Pâques|L'Acropole d'Athènes|
+3|petra|Pétra|Le temple d'Abou Simbel|Le Grand Canyon|Le mont Rushmore|Cette cité de Jordanie est taillée dans la roche.
