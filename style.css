@@ -186,3 +186,4 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; } legend { font-weigh
 .plateau[data-phase=solution] .panneau { gap: calc(var(--u) * .6); padding-block: calc(var(--u) * .7); } .plateau[data-phase=solution] .propositions:not(.une) { gap: calc(var(--u) * .5); } .plateau[data-phase=solution] .propositions:not(.une) .prop { min-height: calc(var(--u) * 4.1); padding-block: calc(var(--u) * .4); }
 .seul[data-phase=solution] .question { font-size: calc(var(--u) * 2.2); } .seul[data-phase=solution] .info { font-size: calc(var(--u) * 1.4); }
 .plateau:not(.seul)[data-phase=solution] .panneau > .question { font-size: calc(var(--u) * 2.75); }
+.seul .programme, .seul .invite p { display: none; }
