@@ -110,5 +110,13 @@ export function air(nom, depart = 0) {
   }).catch(() => { /* sans cet air, on peut passer à la suite */ });
 }
 
+// Une phrase enregistrée du renard. « fin » est appelé quand elle est finie, et la fonction rendue l'arrête.
+export const lireSon = b => ctx ? ctx.decodeAudioData(b) : Promise.reject(new Error('son fermé'));
+export const sonPret = () => ctx?.state === 'running';
+export function parole(son, fin) {
+  const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = son; g.gain.value = 1.5; s.connect(g).connect(sortie); s.onended = fin; s.start();
+  return () => { s.onended = null; try { s.stop(); } catch { /* déjà finie */ } };
+}
+
 // La musique et le public baissent quand le présentateur parle.
 export function baisser(oui) { salle?.gain.setTargetAtTime(oui ? .3 : .8, ctx.currentTime, .15); musique?.gain.setTargetAtTime(oui ? .09 : .32, ctx.currentTime, .12); }

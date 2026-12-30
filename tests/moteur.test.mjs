@@ -119,7 +119,7 @@ test('Mime ou dessin : 3, 2 ou 1 point selon la vitesse, pour celui qui joue et 
 });
 test('Finale : le dernier commence, questions courtes, 2 points par bonne réponse', async () => {
   const j = pret('a39', 'a12'); j.joueur('j0').score = 9; j.vitesse = 40; aller(j, 'finale'); assert.equal(j.g.vedette, 'j1'); j.action('j1', { a: 'go' }); assert.equal(j.g.phase, 'sprint');
-  for (let i = 0; i < 4; i++) { const q = j.g.q; assert.ok(q.q.length <= COURT.question); assert.ok(niv(q.id) <= 2); const o = j.g.ouverture; j.action('j0', { a: 'rep', o, i: q.bon }); j.action('j1', { a: 'rep', o, i: i ? q.bon : (q.bon + 1) % 4 }); j.action('j1', { a: 'rep', o, i: q.bon }); await new Promise(r => setTimeout(r, 60)); }
+  for (let i = 0; i < 4; i++) { const q = j.g.q; assert.ok(q.q.length <= COURT.question); assert.ok(niv(q.id) <= 2); const o = j.g.ouverture; j.action('j0', { a: 'rep', o, i: q.bon }); j.action('j1', { a: 'rep', o, i: i ? q.bon : j.options(j.joueur('j1'), q).find(x => x !== q.bon) }); j.action('j1', { a: 'rep', o, i: q.bon }); await new Promise(r => setTimeout(r, 60)); }
   const s = j.joueur('j1'); j.finir(); assert.equal(j.g.phase, 'solution'); assert.equal(s.score, 6); assert.deepEqual(j.g.serie, { bon: 3, total: j.g.serie.total }); assert.equal(j.joueur('j0').score, 9); j.detruire();
 });
 test('les questions de Finale ne manquent à aucun niveau', () => { for (const a of Object.keys(AGES)) { const j = pret(a), v = new Set(); for (let i = 0; i < 60; i++) v.add(j.tirer(j.profil(j.g.joueurs[0]).finale, j.g.joueurs, j.g.themes, true).id); assert.equal(v.size, 60, a); } });
@@ -141,4 +141,18 @@ test('les questions de génération ne vont qu\'aux bons âges, et aucune ne rev
   const j = pret('a12', 'a59'), vu = new Set();
   for (let i = 0; i < 300; i++) for (const p of j.g.joueurs) { const q = j.tirer([1, 2, 3], [p], [Object.keys(THEMES)[i % 15]]); assert.ok(j.age(p) >= q.min && j.age(p) <= q.max); }
   const k = pret('a59'); for (let i = 0; i < 40; i++) { const r = k.tirer([1, 2, 3], k.g.joueurs, ['sport']); assert.ok(!vu.has(r.id)); vu.add(r.id); }
+});
+
+test('le renard appelle les joueurs par leur animal, avec les bons articles', async () => {
+  const { avecAnimal, P, cle, toutes } = await import('../js/paroles.js');
+  assert.equal(avecAnimal('À {nom} de jouer.', 'panda'), 'Au Panda de jouer.'); assert.equal(avecAnimal('À {nom} de jouer.', 'loutre'), 'À la Loutre de jouer.');
+  assert.equal(avecAnimal(P.victoire, 'ours'), 'Victoire de l\'Ours !'); assert.equal(avecAnimal(P.victoire, 'hibou'), 'Victoire du Hibou !'); assert.equal(avecAnimal('{nom} dort.', 'chat'), 'Le Chat dort.');
+  const l = toutes({ questions: [{ q: 'Oui ?', bonne: 'Non', info: '' }], mots: [{ mot: 'chat' }] });
+  assert.equal(new Set(l.map(x => x[0])).size, l.length); assert.ok(l.every(([k, t]) => k === cle(t) && !t.includes('{nom}') && !/undefined/.test(t)));
+});
+
+test('chaque phrase du renard a son enregistrement', async () => {
+  const { execFileSync } = await import('node:child_process'), { existsSync, readFileSync } = await import('node:fs'); const ici = f => new URL('../' + f, import.meta.url);
+  const cles = execFileSync('node', [ici('outils/lister-paroles.mjs').pathname], { encoding: 'utf8', maxBuffer: 1e7 }).trim().split('\n').map(l => l.split('\t')[0]), liste = new Set(readFileSync(ici('sons/renard/liste.txt'), 'utf8').split(/\s+/));
+  assert.deepEqual(cles.filter(k => !liste.has(k) || !existsSync(ici(`sons/renard/${k}.mp3`))), []);
 });

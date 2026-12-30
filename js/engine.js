@@ -1,5 +1,6 @@
 // Règles du jeu. Ce fichier ne connaît ni l'écran ni le réseau : il reçoit des actions et prévient quand l'état change.
 import { PROFILS, DIFFICULTES, MANCHES, POINTS, JOUEURS_MAX, TEMPS, AVATARS, THEMES, AVANCE_ENFANT, REPLIQUES, VANNES, RIPOSTES, GAGES, VANNES_PAR_PAUSE, TOMATES_PAR_PAUSE, RYTHMES, AGES, COURT, FACONS, CRAYONS } from './config.js';
+import { avecAnimal, P } from './paroles.js';
 
 const lignes = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(l => l.split('|'));
 export function lireQuestions(theme, texte) {
@@ -34,7 +35,8 @@ export class Jeu {
   rand(n) { return Math.floor(this.rng() * n); }
   pick(l) { return l[this.rand(l.length)]; }
   melanger(l) { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = this.rand(i + 1); [l[i], l[j]] = [l[j], l[i]]; } return l; }
-  phrase(k, nom = '') { return this.pick(REPLIQUES[k]).replaceAll('{nom}', nom); }
+  // Le renard appelle les joueurs par leur animal (voir paroles.js).
+  phrase(k, j) { const t = this.pick(REPLIQUES[k]); return j ? avecAnimal(t, j.avatar) : t; }
   joueur(id) { return this.g.joueurs.find(j => j.id === id); }
   get manche() { return MANCHES[this.g.manche] || MANCHES[0]; }
   get regle() { const m = this.manche; return this.g.joueurs.length < 2 ? m.regleSeul : (this.g.mode === 'equipes' && m.regleEquipes) || m.regle; }
@@ -180,11 +182,11 @@ export class Jeu {
     if (!v || (!v.enLigne && this.actifs.length)) return this.suivante();
     g.vedette = v.id;
     if (m === 'niveau') {
-      g.theme = this.pick(g.themes.filter(t => t !== g.dernierTheme)); g.dernierTheme = g.theme; g.replique = this.phrase('niveau', v.nom); this.onFx('choix');
+      g.theme = this.pick(g.themes.filter(t => t !== g.dernierTheme)); g.dernierTheme = g.theme; g.replique = this.phrase('niveau', v); this.onFx('choix');
       return this.phase('niveau', 0, () => { g.valeur ||= 1; this.poser(this.tirer(this.niveaux(this.profil(v).points[g.valeur]), [v], [g.theme])); });
     }
-    if (m === 'mime') { this.nouveauMot(v); g.replique = this.phrase('mot', v.nom); this.onFx('choix'); return this.phase('mot', 0, () => g.facon ? this.deviner() : this.solution()); }
-    g.replique = this.phrase('pret', v.nom); this.onFx('choix'); this.phase('pret', 0, () => this.sprint());
+    if (m === 'mime') { this.nouveauMot(v); g.replique = this.phrase('mot', v); this.onFx('choix'); return this.phase('mot', 0, () => g.facon ? this.deviner() : this.solution()); }
+    g.replique = this.phrase('pret', v); this.onFx('choix'); this.phase('pret', 0, () => this.sprint());
   }
 
   // ---------- tirage ----------
@@ -274,7 +276,7 @@ export class Jeu {
     }
     g.exclus.push(j.id);
     if (g.mode === 'equipes') for (const a of g.joueurs) if (a.equipe === j.equipe && a !== j) g.exclus.push(a.id);
-    g.replique = this.phrase('faux', j.nom); this.onFx('faux', { id: j.id }); this.indice();
+    g.replique = this.phrase('faux', j); this.onFx('faux', { id: j.id }); this.indice();
   }
   // 3 points au premier tiers du temps, 2 au deuxième, 1 au dernier.
   enjeu(t) { return t < 1 / 3 ? 3 : t < 2 / 3 ? 2 : 1; }
@@ -289,7 +291,7 @@ export class Jeu {
     // Les questions proposées mais pas choisies pourront revenir.
     while (this.duelChoix.length < 3) { const q = this.neuve(l.filter(q => !this.duelChoix.includes(q))); this.duelChoix.push(q); }
     for (const q of this.duelChoix) if (!vues.has(q.id)) this.vues.delete(q.id);
-    g.choix = this.duelChoix.map(q => q.q); g.replique = this.phrase('duel', v.nom); this.onFx('choix');
+    g.choix = this.duelChoix.map(q => q.q); g.replique = this.phrase('duel', v); this.onFx('choix');
     this.phase('choixq', 0, () => { const q = this.duelChoix[g.valeur - 1] || this.pick(this.duelChoix); this.vues.add(q.id); this.onVue(this.vues); this.poser(q); });
   }
 
@@ -338,7 +340,7 @@ export class Jeu {
     const g = this.g; g.num++; if (this.encore()) return this.tour();
     this.nettoyer(); g.vedette = null;
     if (g.manche >= MANCHES.length - 1) { g.replique = this.phrase('fin'); this.ouvrirVannes(); g.gage = g.cible ? this.pick(GAGES) : ''; this.onFx('fin'); return this.phase('fin', 0); }
-    this.ouvrirVannes(); g.replique = g.cible ? this.phrase('dernier', this.joueur(g.cible).nom) : this.phrase('scores'); this.onFx('scores');
+    this.ouvrirVannes(); g.replique = g.cible ? this.phrase('dernier', this.joueur(g.cible)) : this.phrase('scores'); this.onFx('scores');
     this.phase('scores', 0, () => { g.manche++; this.introManche(); });
   }
   // ---------- la minute vannes ----------
@@ -352,8 +354,8 @@ export class Jeu {
     const g = this.g; if (!g.cible || !['scores', 'fin'].includes(g.phase) || j.nbVannes >= VANNES_PAR_PAUSE) return;
     const c = this.joueur(g.cible); let t = j.choixVannes?.[m.i];
     if (typeof m.texte === 'string') t = m.texte.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 80);
-    if (!t || !c) return; t = t.replaceAll('{nom}', c.nom); j.nbVannes++;
-    g.vannes = [...g.vannes, { n: g.seq++, de: j.id, texte: t }].slice(-3); this.onFx('vanne', { id: j.id, texte: t });
+    if (!t || !c) return; const dit = avecAnimal(t, c.avatar); t = t.replaceAll('{nom}', c.nom); j.nbVannes++;
+    g.vannes = [...g.vannes, { n: g.seq++, de: j.id, texte: t, dit }].slice(-3); this.onFx('vanne', { id: j.id, texte: t });
     this.change();
   }
   tomate(j) {
@@ -436,7 +438,7 @@ export class Jeu {
   reprendre(json) {
     const s = JSON.parse(json); if (!s.camps) return; // partie enregistrée par une ancienne version du jeu
     Object.assign(this.g, s); for (const j of this.g.joueurs) j.enLigne = false;
-    this.g.pause = false; this.g.replique = 'Me revoilà ! On reprend où on en était.'; this.g.cible = null; this.g.vannes = [];
+    this.g.pause = false; this.g.replique = P.retour; this.g.cible = null; this.g.vannes = [];
     if (['lobby', 'fin'].includes(this.g.phase)) this.phase('lobby', 0); else this.phase('scores', 0, () => this.tour());
   }
 }

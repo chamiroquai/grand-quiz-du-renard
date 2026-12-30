@@ -91,7 +91,7 @@ export const AVATARS = {
 
 export const EQUIPES = [{ nom: 'Les Oranges', couleur: '#ff8a2b' }, { nom: 'Les Turquoises', couleur: '#25c7b7' }];
 
-// Vannes proposées sur les téléphones contre le dernier du classement. {nom} est remplacé par son nom.
+// Vannes proposées sur les téléphones contre le dernier du classement. {nom} est remplacé par son nom à l'écran, et par son animal dans la bouche du renard.
 export const VANNES = [
   '{nom}, même une moule a de meilleurs réflexes.', '{nom} joue les yeux fermés, ou c\'est une stratégie ?', 'Quelqu\'un peut réveiller {nom} ?',
   '{nom}, le buzzer, c\'est le gros bouton rouge.', 'Mon grille-pain a un meilleur score que {nom}.', '{nom} a révisé... pour le quiz de l\'année prochaine.',
@@ -104,6 +104,7 @@ export const VANNES_PAR_PAUSE = 2, TOMATES_PAR_PAUSE = 6;
 // Gage tiré au sort pour le dernier à la fin de la partie.
 export const GAGES = ['imite la poule qui vient de pondre', 'sert à boire à tout le monde', 'dit un compliment sincère à chaque vainqueur', 'parle comme un pirate pendant cinq minutes', 'fait la danse de la loutre', 'chante le refrain de son choix, avec la chorégraphie', 'tient un discours de remerciement comme aux Oscars', 'miaule à chaque fois qu\'on dit son nom, jusqu\'à la prochaine partie'];
 
+// Ce que dit le renard. {nom} devient l'animal du joueur : « le Panda », « la Loutre »... Une phrase changée ici perd son enregistrement (voir LISEZMOI.md).
 export const REPLIQUES = {
   lobby: ['Bienvenue ! Je suis votre animateur. Un renard. Pas un chat.', 'Scannez le code, je ne mords pas. Je ne griffe pas non plus : je suis un RENARD.', 'Quelqu\'un a dit « minou » ? J\'ai très bien entendu.'],
   intro: ['Nouvelle manche ! Et non, je ne ronronne pas.', 'On passe à la suite. Oreilles pointues, queue touffue : renard.', 'Accrochez-vous à vos pupitres !'],
@@ -118,7 +119,7 @@ export const REPLIQUES = {
   bien: ['Joli ! Même un renard applaudit.', 'Bravo ! Ça mérite un poulet.', 'Quelle truffe !'],
   rate: ['Aïe. Même un chat aurait trouvé. Et je ne les aime pas beaucoup.', 'Personne ? Vraiment personne ?', 'Je préfère ne pas commenter.'],
   faux: ['{nom} a buzzé avant d\'allumer son cerveau.', 'Non, {nom}. Mais quelle assurance !', 'Raté, {nom} ! Le doigt est rapide, le reste suit.', '{nom} vient d\'inventer une réponse. Bel effort.'],
-  dernier: ['{nom} ferme la marche. Quelqu\'un a une vanne ?', 'Et bon dernier : {nom} ! Allez-y, défoulez-vous.', '{nom}, je t\'ai gardé une place près du radiateur. Des commentaires, les autres ?'],
+  dernier: ['{nom} ferme la marche. Quelqu\'un a une vanne ?', 'Et en dernière place : {nom} ! Allez-y, défoulez-vous.', '{nom}, je t\'ai gardé une place près du radiateur. Des commentaires, les autres ?'],
   scores: ['Voyons qui a la queue la plus touffue...', 'Les comptes sont bons.', 'Rien n\'est joué !'],
   fin: ['Quel match ! Et maintenant, appelez-moi un taxi. Pas un panier.'],
 };

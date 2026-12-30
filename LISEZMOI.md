@@ -3,7 +3,7 @@
 Un quiz télé de 1 à 6 joueurs. L'écran (PC branché à la télé, ou iPad) fait le plateau, les téléphones font les buzzers.
 
 ## Jouer
-1. Sur le PC, ouvre la page avec **Microsoft Edge** (c'est lui qui a les voix françaises les plus naturelles) et clique sur « Ouvrir le plateau ».
+1. Sur le PC, ouvre la page avec Microsoft Edge ou Chrome et clique sur « Ouvrir le plateau ».
 2. Chacun scanne le code avec son téléphone, puis choisit nom, animal, bruit de buzz et tranche d'âge (elle sert à choisir ses questions).
 3. Le premier arrivé est chef de plateau : il peut lancer la partie, la mettre en pause, et passer à la suite avec le bouton « Suivant » de son téléphone. Le même bouton existe sur l'écran (ou la barre d'espace).
 4. On lit la télé. Le téléphone sert à buzzer, à répondre avec quatre boutons de couleur, à choisir (points, question, mot) et à dessiner.
@@ -39,6 +39,7 @@ Exemple : `images/avatars/lapin.png`. Les personnages du plateau sont les dessin
   Quinze thèmes de 86 questions. Le contenu vise une tablée familiale : culture populaire de toutes les générations, vie quotidienne, France ; éviter les sujets de spécialistes.
 - **Images et airs** : `questions/images.txt` (photos dans `images/mystere/`) et `questions/airs.txt` (MP3 dans `sons/airs/`), une ligne par indice : `niveau|fichier|bonne réponse|fausse|fausse|fausse|anecdote`.
 - **Duel** : `questions/duel-jeunes.txt` et `questions/duel-anciens.txt`, `question|bonne réponse|fausse|fausse|fausse|anecdote`. **Mime** : `questions/mots.txt`, `niveau|mot`.
+- **Voix du renard** : ses phrases sont enregistrées dans `sons/renard/`, un MP3 par phrase, nommé d'après son texte. C'est pour cela qu'il appelle les joueurs par leur animal. Les vannes tapées au téléphone sont lues par la voix du navigateur, comme toute phrase que tu changes ou ajoutes dans `questions/` ou `js/config.js`, tant que son enregistrement n'est pas refait (outils dans `outils/`). Dans le salon, on peut aussi choisir une voix du navigateur pour tout.
 - **Règles, points, durées, répliques du renard** : `js/config.js`.
 - **Sons** : les bruitages et la musique sont fabriqués par le code dans `js/audio.js`. Le public vient de vrais enregistrements CC0, dans `sons/` (origines dans `sons/SOURCES.md`). Origine des airs et des photos : `sons/airs/SOURCES.md` et `images/mystere/SOURCES.md`. Pour en changer un, remplace le MP3 en gardant son nom.
 

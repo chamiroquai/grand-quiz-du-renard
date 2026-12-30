@@ -4,6 +4,7 @@ import { Jeu, lireQuestions, lireMysteres, lireDuel, lireMots, CAMPS } from './e
 import { Salle, nouveauCode } from './net.js';
 import { jouer, publicFait, chargerPublic, ambiance, reveiller, couper, muet, baisser, air, airStop } from './audio.js';
 import * as V from './voix.js';
+import { P, avecAnimal } from './paroles.js';
 import { esc, LETTRE, nb, pts, dessin, poser, stock, surDessin } from './ui.js';
 import { creerScene } from './scene.js';
 import { creerManette, formulaire } from './manette.js';
@@ -55,7 +56,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (nom === 'trait') return peindre();
     if (nom === 'buzz') { jouer(d.son); scene?.animer(d.id, 'saut'); return; }
     jouer(nom);
-    if (nom === 'arrivee') { scene?.animer(d.id, 'saut'); setTimeout(() => { if (jeu.g.phase === 'lobby' && !muet) V.dire([`Bienvenue ${jeu.joueur(d.id)?.nom || ''} !`]); }, 500); }
+    if (nom === 'arrivee') { scene?.animer(d.id, 'saut'); setTimeout(() => { if (jeu.g.phase === 'lobby' && !muet) jeu.joueur(d.id) && V.dire([avecAnimal(P.bienvenue, jeu.joueur(d.id).avatar)]); }, 500); }
     if (['intro', 'choix', 'scores'].includes(nom)) scene?.animer('renard', 'parle');
     if (nom === 'juste') scene?.animer(jeu.g.vedette, 'saut'); if (nom === 'rouge') scene?.animer(jeu.g.vedette, 'choc');
     if (nom === 'faux') scene?.animer(d.id, 'triste');
@@ -86,7 +87,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   }).join('')}</div>`;
   const suivant = t => `<button class="bouton suivant-tele" data-r="suivant">${t || 'Suivant'} ▸</button>`;
   const attente = () => { const l = jeu.attendus(); return l.length ? `<p class="attente">On attend ${l.map(j => esc(j.nom)).join(', ')}</p>` : ''; };
-  const choixVoix = () => { const l = V.voix(), c = V.choisie(); return `<label class="voix">Voix du présentateur ${l.length ? `<select data-voix>${l.slice(0, 14).map(v => `<option value="${esc(v.name)}" ${v === c ? 'selected' : ''}>${esc(V.nomVoix(v))}</option>`).join('')}</select>` : '<span>aucune voix française sur ce navigateur</span>'}</label>`; };
+  const choixVoix = () => { const l = V.voix(), c = V.enregistree() ? null : V.choisie(); return `<label class="voix">Voix du présentateur ${l.length || V.catalogue ? `<select data-voix>${V.catalogue ? `<option value="${V.RENARD}" ${c ? '' : 'selected'}>Le renard</option>` : ''}${l.slice(0, 14).map(v => `<option value="${esc(v.name)}" ${v === c ? 'selected' : ''}>${esc(V.nomVoix(v))}</option>`).join('')}</select>` : '<span>aucune voix française sur ce navigateur</span>'}</label>`; };
   const ecrans = {
     lobby(g) {
       const err = jeu.peutDemarrer();
@@ -163,25 +164,26 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
   let cleDite = '';
   function parler() {
     const g = jeu.g, cle = g.pause ? 'pause' : `${g.phase}:${g.manche}:${g.num}:${g.phase === 'sprint' ? '' : g.ouverture}:${['scores', 'fin'].includes(g.phase) ? g.vannes.at(-1)?.n || '' : ''}`;
-    if (cle === cleDite) return; const avant = cleDite; cleDite = cle; const q = g.q, n = id => jeu.joueur(id)?.nom || '', v = n(g.vedette), m = jeu.manche.id;
+    if (cle === cleDite) return; const avant = cleDite; cleDite = cle; const q = g.q, m = jeu.manche.id, de = (t, id) => jeu.joueur(id) ? avecAnimal(t, jeu.joueur(id).avatar) : '';
+    if (q && m !== 'finale') V.preparerPhrases([q.genre === 'texte' && q.q, P.reponse(q.opts[q.bon]), q.info, g.replique]);
     if (g.pause || !avant) return V.taire();
     if (avant === 'pause' && g.phase !== 'lecture') return;
-    if (['scores', 'fin'].includes(g.phase) && g.vannes.length) { const x = g.vannes.at(-1); if (!muet) V.dire([`${n(x.de)} a dit : ${x.texte}`]); return; }
+    if (['scores', 'fin'].includes(g.phase) && g.vannes.length) { const x = g.vannes.at(-1); if (!muet) V.dire([de(P.aDit, x.de), x.dit]); return; }
     const t = {
-      lobby: () => [g.replique], intro: () => [`${g.manche === MANCHES.length - 1 ? 'Dernière manche' : `Manche ${g.manche + 1}`} : ${jeu.manche.nom}.`, jeu.regle],
-      niveau: () => [`${THEMES[g.theme].nom}.`, g.replique], choixq: () => [g.replique], mot: () => [g.replique], pret: () => [g.replique], sprint: () => ['C\'est parti !'],
-      lecture: () => [q.genre !== 'texte' ? g.replique : m === 'duel' && jeu.seul ? `L'univers des ${jeu.campPose}.` : '', q.genre === 'texte' ? q.q : ''],
-      question: () => [m === 'duel' && !jeu.seul ? `${CAMPS[jeu.campAdverse]}, à vous !` : m === 'niveau' && !jeu.seul ? `À vous ! Et surtout à toi, ${v}.` : 'À vous !'],
-      indice: () => g.exclus.length ? [g.replique] : [], reponse: () => [`${n(g.repond)} !`], devine: () => [g.replique], revelation: () => ['Voyons vos réponses.'],
-      solution: () => m === 'finale' ? [`${g.serie.bon} bonne${g.serie.bon > 1 ? 's' : ''} réponse${g.serie.bon > 1 ? 's' : ''} pour ${v} !`] : g.mot ? [g.trouve ? `Bravo ${n(g.trouve)} !` : '', `Le mot était : ${g.mot}.`] : [`La bonne réponse : ${q.opts[q.bon]}.`, q.info || g.replique],
-      scores: () => { const l = [...g.joueurs].sort((a, b) => b.score - a.score); return [g.replique, !g.cible && l.length > 1 && l[0].score > l[1].score ? `${l[0].nom} est en tête.` : '']; },
-      fin: () => { const l = g.joueurs.filter(j => jeu.rang(j) === 1); return [g.mode === 'equipes' ? 'La partie est terminée !' : l.length === 1 ? `Victoire de ${l[0].nom} !` : 'Égalité !', g.cible ? `Et le gage : ${n(g.cible)} ${g.gage}.` : g.replique]; },
+      lobby: () => [g.replique], intro: () => [P.manche(g.manche), jeu.regle],
+      niveau: () => [P.theme(g.theme), g.replique], choixq: () => [g.replique], mot: () => [g.replique], pret: () => [g.replique], sprint: () => [P.parti],
+      lecture: () => [q.genre !== 'texte' ? g.replique : m === 'duel' && jeu.seul ? P.univers(jeu.campPose) : '', q.genre === 'texte' ? q.q : ''],
+      question: () => [m === 'duel' && !jeu.seul ? P.campAVous(CAMPS[jeu.campAdverse]) : m === 'niveau' && !jeu.seul ? de(P.surtoutToi, g.vedette) : P.aVous],
+      indice: () => g.exclus.length ? [g.replique] : [], reponse: () => [de(P.buzz, g.repond)], devine: () => [g.replique], revelation: () => [P.voyons],
+      solution: () => m === 'finale' ? [de(P.finiPour, g.vedette), P.bilan(g.serie.bon)] : g.mot ? [g.trouve ? de(P.bravo, g.trouve) : '', P.mot(g.mot)] : [P.reponse(q.opts[q.bon]), q.info || g.replique],
+      scores: () => { const l = [...g.joueurs].sort((a, b) => b.score - a.score); return [g.replique, !g.cible && l.length > 1 && l[0].score > l[1].score ? de(P.enTete, l[0].id) : '']; },
+      fin: () => { const l = g.joueurs.filter(j => jeu.rang(j) === 1); return [g.mode === 'equipes' || jeu.seul ? P.terminee : l.length === 1 ? de(P.victoire, l[0].id) : P.egalite, ...(g.cible ? [de(P.gagePour, g.cible), P.gage(g.gage)] : [g.replique])]; },
     }[g.phase]?.();
     const fini = () => { if (cleDite === cle) jeu.finLecture(); };
     if (g.phase === 'lecture' && !jeu.voix) return;
     if (!t?.length || muet || !V.dire(t, fini)) { if (g.phase === 'lecture') setTimeout(fini, 6000 + q.q.length * 60); }
   }
-  const majVoix = () => { jeu.voix = V.active && !muet && !!V.choisie(); };
+  const majVoix = () => { jeu.voix = V.active && !muet && V.prete(); };
   V.surVoix(() => { majVoix(); dessiner(); }); V.surParole(oui => { baisser(oui); scene?.parler(oui); }); majVoix();
   // Compte à rebours affiché, avec un « tic » sur les dernières secondes.
   let derniere = 0;
@@ -222,7 +224,7 @@ export async function lancerPlateau(racine, { reprise = null, seul = false } = {
     if (r === 'plein') { const d = document, x = d.documentElement; (d.fullscreenElement || d.webkitFullscreenElement) ? (d.exitFullscreen || d.webkitExitFullscreen).call(d) : (x.requestFullscreen || x.webkitRequestFullscreen).call(x); }
     if (r === 'quitter') { if (!quitte) { quitte = true; dessiner(); setTimeout(() => { quitte = false; dessiner(); }, 3000); } else { stock('partie', null); location.href = location.pathname; } }
   };
-  racine.onchange = e => { if (e.target.matches('[data-voix]')) { V.choisir(e.target.value); V.activer(true); majVoix(); V.dire(['Bonsoir, je suis votre présentateur. Un renard, pas un chat.']); dessiner(); } };
+  racine.onchange = e => { if (e.target.matches('[data-voix]')) { V.choisir(e.target.value); V.activer(true); majVoix(); V.dire([P.essai]); dessiner(); } };
   // Empêche l'écran de s'endormir tant que le plateau est ouvert.
   const eveil = async () => { try { if (!document.hidden) veille = await navigator.wakeLock?.request('screen'); } catch { /* pas grave */ } }; eveil();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { eveil(); reveiller(); } });
