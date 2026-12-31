@@ -20,12 +20,13 @@ def oral(t):
     t=re.sub(r'\s+',' ',re.sub(r' ([,.])',r'\1',t)).strip()
     return re.sub(r'(^|[.!?] )([a-zàéê])',lambda m:m[1]+m[2].upper(),t)
 def lire(): return [l.split('\t') for l in subprocess.run(['node','outils/lister-paroles.mjs'],capture_output=True,text=True,encoding='utf8',check=True).stdout.splitlines()]
-def ecrire(k,w,sr):
+def ecrire(k,w,sr,t):
     a=np.abs(w); on=np.where(a>.012)[0]
     if len(on)==0: return
     w=w[max(0,on[0]-int(.04*sr)):on[-1]+int(.12*sr)]
     w=w*min(.11/np.sqrt(np.mean(w[np.abs(w)>.012]**2)),.95/np.abs(w).max()); n=int(.03*sr); w[-n:]*=np.linspace(1,0,n)
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-b:a','40k',f'{D}/{k}.mp3'],input=w.astype(np.float32).tobytes(),check=True)
+    v=len(t)/(len(w)/sr); lent=['-af',f'atempo={max(.84,21.5/v):.3f}'] if v>22 else [] # une phrase dite trop vite est ralentie
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-',*lent,'-b:a','40k',f'{D}/{k}.mp3'],input=w.astype(np.float32).tobytes(),check=True)
 GARDE=4
 def charger():
     a,sr=sf.read(REF,dtype='float32'); court=a[:int(4.95*sr)]
@@ -47,7 +48,7 @@ if T: m,p=charger()
 for i in range(0,len(T),8):
     B=T[i:i+8]; g=max(len(t) for _,t in B)
     w,sr=m.generate_voice_clone(text=[t for _,t in B],language=['French']*len(B),voice_clone_prompt=p,max_new_tokens=int(12.5*(g/9+2.5)))
-    for (k,_),x in zip(B,w): ecrire(k,x,sr)
+    for (k,t),x in zip(B,w): ecrire(k,x,sr,t)
     print(min(i+8,len(T)),'/',len(T),flush=True)
 cles={k for k,_ in L}
 for f in os.listdir(D):
